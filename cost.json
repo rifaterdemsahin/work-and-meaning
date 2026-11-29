@@ -14,7 +14,7 @@
   "public_release": "2026-12-03T19:00:00",
   "research_url": "https://rifaterdemsahin.github.io/youtube-research/future-of-work.html"
  },
- "elapsed_from_repo_min": 139.8,
+ "elapsed_from_repo_min": 147.3,
  "runtime_s": 307.65,
  "by_category": [
   {
@@ -144,16 +144,16 @@
    "rounds": [
     "release"
    ],
-   "agent_min": 1.9,
+   "agent_min": 9.4,
    "machine_min": 0.5,
    "usd": 0,
    "done": true,
    "unknown": false,
-   "elapsed_min": 139.8,
-   "what": "checked existing channel schedules (ClPn5a1IfP8 on 2026-12-01 19:00 UTC), generated youtube.json + A/B kit, uploaded renders/final.mp4 PRIVATE scheduled for 2026-12-03 19:00 UTC (fhD_0bzq58U)"
+   "elapsed_min": 147.3,
+   "what": "checked existing channel schedules (ClPn5a1IfP8 on 2026-12-01 19:00 UTC), applied S01 & S15 visual polish, uploaded updated renders/final.mp4 PRIVATE scheduled for 2026-12-03 19:00 UTC (RJZX44-IFBs), and permanently deleted old upload fhD_0bzq58U"
   }
  ],
- "agent_minutes": 92.2,
+ "agent_minutes": 99.7,
  "review_wait_minutes": 46,
  "previous": {
   "Video": 0.7,

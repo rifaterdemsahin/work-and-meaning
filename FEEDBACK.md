@@ -46,3 +46,10 @@ Carried-over rules and review rounds for the video. Process: [MASTER_SPEC.md](MA
 - **Hero clip reuse:** Reused cockpit above clouds at dusk on `s16` CTA close from `november-2026-last-video` (`$0.00`, saved `$0.78`).
 - **Single music track:** Generated one 180 s documentary underscore with `cassetteai/music-generator` (`$0.06`), looped with a 6 s crossfade and side-chain ducked under the voice (`assets/music.mp3`, 305.0 s).
 - **Output:** `renders/draft-v3.mp4` (`5:07.65`, 307.65 s). Waiting for Stage 4 polish review.
+
+### Draft v4 / Final (2026-11-29) — Your 3 polish notes on draft-v3
+
+1. **[00:07.0] S01 · visual · SHOULD**: The boxes in the middle need a background → **Done**: added solid dark navy background (`rgba(10,16,32,.92)` + deep shadow) to both cards and the middle arrow connector pill in `s01` (and `#s01 .card, #s09 .card, #s16 .card` in `composition.css`) so the hero background footage never bleeds through the card text.
+2. **[00:12.3] S01 · visual · SHOULD**: Both boxes need backgrounds → **Done**: both `q1` (left orange-bordered card) and `q2` (right teal-bordered card) plus the center connector box now have opaque `rgba(10,16,32,.92)` backgrounds (`$0.00` layout change).
+3. **[04:45.3] S15 · visual · SHOULD**: Use graphics at each rule → **Done**: added custom `116×116` SVG graphics inside each of the 4 rule cards in `s15` (Rule 1 exponential velocity vector curve, Rule 2 `>_` deployed code terminal, Rule 3 ascending retool bar chart, Rule 4 gear & wrench repair emblem).
+4. **[YouTube Replacement]**: Rendered new delivery `renders/final.mp4` (`draft-v4.mp4`), uploaded the updated video to YouTube scheduled for `2026-12-03 19:00 UTC`, verified processing, and permanently deleted the old YouTube video (`fhD_0bzq58U`) via `publish_youtube.py delete fhD_0bzq58U --go`.

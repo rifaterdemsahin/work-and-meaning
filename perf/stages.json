@@ -113,8 +113,8 @@
     {
      "id": "release",
      "start": "2026-11-29T11:42:34",
-     "end": "2026-11-29T11:44:30",
-     "what": "checked existing channel schedules (ClPn5a1IfP8 on 2026-12-01 19:00 UTC), generated youtube.json + A/B kit, uploaded renders/final.mp4 PRIVATE scheduled for 2026-12-03 19:00 UTC (fhD_0bzq58U)",
+     "end": "2026-11-29T11:52:00",
+     "what": "checked existing channel schedules (ClPn5a1IfP8 on 2026-12-01 19:00 UTC), applied S01 & S15 visual polish, uploaded updated renders/final.mp4 PRIVATE scheduled for 2026-12-03 19:00 UTC (RJZX44-IFBs), and permanently deleted old upload fhD_0bzq58U",
      "machine": {
       "YouTube upload + captions + thumbnail": 28
      }

@@ -165,6 +165,7 @@ svg{overflow:visible}
 .dark .chip{background:transparent;border-color:rgba(234,242,245,.5);color:#EAF2F5}
 .chip.gap{border-color:var(--orange);color:#C2410C;font-family:'JetBrains Mono',monospace;letter-spacing:.08em}
 .dark .chip.gap{color:var(--orange);border-color:var(--orange)}
+#s01 .card,#s09 .card,#s16 .card{background:rgba(10,16,32,.90);box-shadow:0 24px 60px rgba(0,0,0,.55)}
 .chip.cav{max-width:744px}
 
 /* work-and-meaning v3: full-frame hero media behind these dark scenes (media kind "bg") */

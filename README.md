@@ -6,7 +6,7 @@
 | ▶️ **Player** | [http://localhost:31000/player.html](http://localhost:31000/player.html) |
 | 🎙️ **Interactive Script & Diff** | [http://localhost:31000/script.html](http://localhost:31000/script.html) · [FINAL_SCRIPT.md](FINAL_SCRIPT.md) |
 | 🎬 **Final & Draft MP4s** | [renders/final.mp4](http://localhost:31000/renders/final.mp4) (`5:08`, 96.2 MB delivery) · [renders/draft-v3.mp4](http://localhost:31000/renders/draft-v3.mp4) · [renders/draft-v2.mp4](http://localhost:31000/renders/draft-v2.mp4) · [renders/draft-v1.mp4](http://localhost:31000/renders/draft-v1.mp4) |
-| 📺 **Scheduled YouTube Upload** | [https://youtu.be/fhD_0bzq58U](https://youtu.be/fhD_0bzq58U) · [Studio Edit](https://studio.youtube.com/video/fhD_0bzq58U/edit) · [Studio Claims](https://studio.youtube.com/video/fhD_0bzq58U/claims) (**Scheduled: 2026-12-03 19:00 UTC**) |
+| 📺 **Scheduled YouTube Upload** | [https://youtu.be/RJZX44-IFBs](https://youtu.be/RJZX44-IFBs) · [Studio Edit](https://studio.youtube.com/video/RJZX44-IFBs/edit) · [Studio Claims](https://studio.youtube.com/video/RJZX44-IFBs/claims) (**Scheduled: 2026-12-03 19:00 UTC**) |
 | 🧪 **A/B Test Kit** | [pipeline.html#ab](http://localhost:31000/pipeline.html#ab) · [docs/AB_TEST.md](docs/AB_TEST.md) · [perf/ab.json](perf/ab.json) (`thumb-A.jpg`, `thumb-B.jpg`, `thumb-C.jpg` + 3 titles) |
 | 📺 **Source Video** | [Why 2027 Will Break Traditional Careers \| Tony Robbins](https://youtu.be/wc6-X5Z4hpk) |
 | 🧭 **Master Spec** | [MASTER_SPEC.md](MASTER_SPEC.md) |
@@ -41,7 +41,7 @@ Core message embedded across all stages:
 | **Stage 3: Free Voiceover (Kokoro)** | ✅ Complete | Synthesized voiceover lines with Kokoro TTS (`bm_george`), measured exact scene durations. | `assets/vo-*.wav`, `assets/vo.durations.json` |
 | **Stage 4: Composition & Design System** | ✅ Complete | Built scenes in `scripts/scenes.py` using chart-paper & cockpit design system. | `index.html`, [player.html](player.html), `scenes.json` |
 | **Stage 5: QA & Initial Draft Render** | ✅ Complete | Passed `hyperframes check` (0 errors, 57/57 WCAG AA contrast). Rendered 1080p draft MP4s (`draft-v1`, `draft-v2`). | [renders/draft-v2.mp4](http://localhost:31000/renders/draft-v2.mp4) |
-| **Stage 6: Paid Build, Delivery & Scheduled Release** | ✅ Complete | Stage 3 Paid Build (`$1.35 / $4.00`), Delivery render (`final.mp4`), A/B test kit (3 thumbnails + 3 titles), and scheduled YouTube release (`fhD_0bzq58U`, **2026-12-03 19:00 UTC**). | [renders/final.mp4](http://localhost:31000/renders/final.mp4), [pipeline.html](http://localhost:31000/pipeline.html), [cost.html](http://localhost:31000/cost.html), [docs/AB_TEST.md](docs/AB_TEST.md) |
+| **Stage 6: Paid Build, Delivery & Scheduled Release** | ✅ Complete | Stage 3 Paid Build (`$1.35 / $4.00`), Delivery render (`final.mp4`), A/B test kit (3 thumbnails + 3 titles), and scheduled YouTube release (`RJZX44-IFBs`, **2026-12-03 19:00 UTC**). | [renders/final.mp4](http://localhost:31000/renders/final.mp4), [pipeline.html](http://localhost:31000/pipeline.html), [cost.html](http://localhost:31000/cost.html), [docs/AB_TEST.md](docs/AB_TEST.md) |
 
 ---
 
@@ -51,7 +51,7 @@ Spaced ≥ 2 days apart in the UK evening slot (`19:00 UTC`):
 
 | Video ID | Privacy / State | Uploaded (UTC) | Scheduled Public (`publishAt`) | Title |
 |---|---|---|---|---|
-| **[`fhD_0bzq58U`](https://youtu.be/fhD_0bzq58U)** | ◷ **Private (Scheduled)** | `2026-11-29 11:42:52Z` | **`2026-12-03 19:00:00Z`** | **Why 2027 Will Break Traditional Careers: Tony Robbins' 4 Survival Rules** *(this repo)* |
+| **[`RJZX44-IFBs`](https://youtu.be/RJZX44-IFBs)** | ◷ **Private (Scheduled)** | `2026-11-29 11:42:52Z` | **`2026-12-03 19:00:00Z`** | **Why 2027 Will Break Traditional Careers: Tony Robbins' 4 Survival Rules** *(this repo)* |
 | **[`ClPn5a1IfP8`](https://youtu.be/ClPn5a1IfP8)** | ◷ **Private (Scheduled)** | `2026-11-29 07:50:09Z` | **`2026-12-01 19:00:00Z`** | **The Remix Engine: What Ben Affleck Got Right About AI** (`transformers`) |
 | [`mJn4_SS80xc`](https://youtu.be/mJn4_SS80xc) | ✅ Public | `2026-11-28 22:30:45Z` | Live | The 4 New Rules of the AI Economy (`november-2026-last-video`) |
 | [`6aq1oz-cKhQ`](https://youtu.be/6aq1oz-cKhQ) | ✅ Public | `2026-11-23 21:15:20Z` | Live | Reverse Engineer Any Video Into an AI-Ready Template \| Delivery Pilot |

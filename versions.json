@@ -57,12 +57,24 @@
    "date": "2026-11-29",
    "runtime": "5:08",
    "mp4": "/renders/final.mp4",
-   "scenes": "/renders/draft-v3.scenes.json",
-   "vo": "/renders/draft-v3.vo.json",
+   "scenes": "/renders/draft-v4.scenes.json",
+   "vo": "/renders/draft-v4.vo.json",
    "changes": [
-    "Stage 5 & 6 Delivery Render & YouTube Scheduled Release: renders/final.mp4 (96.2 MB, -q delivery)",
-    "Uploaded PRIVATE to YouTube (https://youtu.be/fhD_0bzq58U), scheduled public for 2026-12-03 19:00 UTC (2 days after ClPn5a1IfP8 on 2026-12-01 19:00 UTC)",
-    "Built free A/B test kit: 3 thumbnails (renders/ab/thumb-{A,B,C}.jpg) + 3 alternative titles in perf/ab.json, docs/AB_TEST.md, and /pipeline.html#ab"
+    "Stage 4 Polish + Stage 5/6 Delivery Render & YouTube Replacement: S01 opaque dark navy card & connector backgrounds over background video; S15 custom SVG graphics on each of the 4 rules",
+    "Replaced old YouTube upload (deleted fhD_0bzq58U) with new scheduled PRIVATE release RJZX44-IFBs (https://youtu.be/RJZX44-IFBs) for 2026-12-03 19:00 UTC",
+    "Free A/B test kit: 3 thumbnails (renders/ab/thumb-{A,B,C}.jpg) + 3 alternative titles in perf/ab.json, docs/AB_TEST.md, and /pipeline.html#ab"
+   ]
+  },
+  {
+   "id": "draft-v4",
+   "date": "2026-11-29",
+   "runtime": "5:08",
+   "mp4": "/renders/draft-v4.mp4",
+   "scenes": "/renders/draft-v4.scenes.json",
+   "vo": "/renders/draft-v4.vo.json",
+   "changes": [
+    "S01: Added solid dark navy background (rgba(10,16,32,.92)) and shadow to both boxes and the middle arrow badge over the hero background video",
+    "S15: Added custom 116×116 SVG graphics to each of the 4 rule cards (1 Velocity curve, 2 Agent terminal, 3 Retool bars, 4 System repair)"
    ]
   },
   {

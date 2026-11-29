@@ -633,3 +633,6 @@ Lessons from later videos built on this kit. Each entry says whether this repo's
 - **Why `npx hyperframes` hung & Key Vault secret rotation (`fal-key-liquidation`):**
   1. Running `npx hyperframes check` without `-y` prompted interactively (`Need to install hyperframes@0.9.106? Ok to proceed? (y)`) and hung in the background for 34 minutes until canceled. **Always invoke the local skill launcher directly** (`node ~/.claude/skills/hyperframes/scripts/plugin-cli.mjs <cmd>`) instead of `npx hyperframes`.
   2. In Azure Key Vault `dp-kv-deliverypilot`, `FAL-AI-KEY` and `fal-key` were rotated out; the active key is **`fal-key-liquidation`** (§1.4).
+- **Cards over hero background video (`media={"kind":"bg"}`) & Recap rule graphics (`draft-v4` polish):**
+  1. In dark scenes with full-frame background video (`media={"kind":"bg"}`), the default `.dark .card{background:rgba(255,255,255,.05)}` lets moving background monitors/lines bleed through the card text. **Always give cards (and middle connector boxes) over background video an opaque dark fill**: `background:rgba(10,16,32,.92); box-shadow:0 24px 60px rgba(0,0,0,.55)`.
+  2. In the 4-rule recap grid (`s15`), always pair each rule card with a distinct custom SVG graphic (`116×116` badge: exponential curve, terminal icon, ascending bar chart, repair wrench/gear) rather than plain text-only cards.

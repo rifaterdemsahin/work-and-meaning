@@ -11,7 +11,7 @@
 
 | Version | Date | Runtime | Spend | What changed |
 |---|---|---|---|---|
-| **final** | 2026-11-29 | 5:08 (307.7 s) | **$1.35** / $4.00 | Delivery render (`renders/final.mp4`, 96.2 MB), A/B test kit (`renders/ab/thumb-{A,B,C}.jpg` + 3 titles in `perf/ab.json`), uploaded PRIVATE to YouTube (`https://youtu.be/fhD_0bzq58U`) scheduled for **2026-12-03 19:00 UTC** (+2 days after `ClPn5a1IfP8`). |
+| **final** | 2026-11-29 | 5:08 (307.7 s) | **$1.35** / $4.00 | Delivery render (`renders/final.mp4`, 96.2 MB), A/B test kit (`renders/ab/thumb-{A,B,C}.jpg` + 3 titles in `perf/ab.json`), uploaded PRIVATE to YouTube (`https://youtu.be/RJZX44-IFBs`) scheduled for **2026-12-03 19:00 UTC** (+2 days after `ClPn5a1IfP8`). |
 | **draft-v3** | 2026-11-29 | 5:08 (307.7 s) | **$1.35** / $4.00 | Stage 3 paid build: trimmed VO (4,322 chars, 674 words), ElevenLabs `George` voice + exact word cues ($0.43), 2 Nano Banana 2 stills ($0.16), 2 × 5 s Kling 2.5 Turbo Pro clips on `s01` & `s09` + free `--extend` ($0.70), reused cockpit clip on `s16` ($0.00), 1 CassetteAI music track looped & ducked ($0.06), word-timed `captions/en.srt`. |
 | **draft-v2** | 2026-11-29 | 6:09 (369.4 s) | $0.00 | Applied 5 creator notes + script page: S03 creator photo (`assets/rifat erdem sahin.jpeg`), S08 Skool courses banner, S16 Skool CTA (`https://www.skool.com/delivery-pilot-8938`), JKL + Space playback controls, timecode-independent note option, and interactive `/script.html` page in top menu. |
 | **draft-v1** | 2026-11-29 | 6:07 (367.7 s) | $0.00 | Initial draft: 16 scenes, Kokoro voiceover, HyperFrames chart-paper & cockpit composition, full data sourcing and review tools. |
@@ -20,7 +20,7 @@
 
 | Video ID | Privacy / State | Uploaded (UTC) | Scheduled Public (`publishAt`) | Title |
 |---|---|---|---|---|
-| **`fhD_0bzq58U`** | ◷ **Private (Scheduled)** | `2026-11-29T11:42:52Z` | **`2026-12-03T19:00:00Z`** | **Why 2027 Will Break Traditional Careers: Tony Robbins' 4 Survival Rules** |
+| **`RJZX44-IFBs`** | ◷ **Private (Scheduled)** | `2026-11-29T11:42:52Z` | **`2026-12-03T19:00:00Z`** | **Why 2027 Will Break Traditional Careers: Tony Robbins' 4 Survival Rules** |
 | **`ClPn5a1IfP8`** | ◷ **Private (Scheduled)** | `2026-11-29T07:50:09Z` | **`2026-12-01T19:00:00Z`** | **The Remix Engine: What Ben Affleck Got Right About AI** |
 | `mJn4_SS80xc` | ✅ Public | `2026-11-28T22:30:45Z` | Live | The 4 New Rules of the AI Economy |
 | `6aq1oz-cKhQ` | ✅ Public | `2026-11-23T21:15:20Z` | Live | Reverse Engineer Any Video Into an AI-Ready Template \| Delivery Pilot |

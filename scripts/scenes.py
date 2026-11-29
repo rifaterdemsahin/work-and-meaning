@@ -17,15 +17,16 @@ S = []
 S.append(dict(id="s01", dark=True, rule=0, kick="2027 CAREER SHOCK", media={"kind": "bg"}, html="""
 <div class="bgshade"></div>
 <div class="h">By <strong>2027</strong>, the traditional career ladder fractures.</div>
-<div class="card q1" style="left:96px;top:340px;width:760px;height:490px;border-color:#E5470E">
+<div class="card q1" style="left:96px;top:340px;width:760px;height:490px;border-color:#E5470E;background:rgba(10,16,32,.92);box-shadow:0 24px 60px rgba(0,0,0,.6)">
   <div class="mono or" style="font-size:28px">⚠️ TONY ROBBINS WARNING</div>
   <h3 style="margin-top:28px;font-size:52px;line-height:1.2">“Jobs are not just money.<br>Jobs are human meaning.”</h3>
   <p style="margin-top:24px;font-size:28px;color:#8FA3B0">Machines are moving into cognitive territory.</p>
 </div>
 <svg width="220" height="120" viewBox="0 0 220 120" style="position:absolute;left:876px;top:525px">
-  <path class="arr" pathLength="1" d="M20 60 L190 60 M160 36 L190 60 L160 84" fill="none" stroke="#0BB5A4" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="8" y="18" width="204" height="84" rx="20" fill="#0A1020" fill-opacity="0.92" stroke="#0BB5A4" stroke-width="3"/>
+  <path class="arr" pathLength="1" d="M36 60 L182 60 M154 38 L182 60 L154 82" fill="none" stroke="#0BB5A4" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
-<div class="card q2" style="left:1116px;top:340px;width:708px;height:490px;border-color:#0BB5A4">
+<div class="card q2" style="left:1116px;top:340px;width:708px;height:490px;border-color:#0BB5A4;background:rgba(10,16,32,.92);box-shadow:0 24px 60px rgba(0,0,0,.6)">
   <div class="mono tl" style="font-size:28px">📉 PREVIOUS CRASH vs NOW</div>
   <div class="num tl c1" style="font-size:140px;margin-top:20px;line-height:1">8.7M</div>
   <p style="font-size:28px;margin-top:16px;color:#EAF2F5">Jobs lost in 2008. The coming AI transition outpaces it in both speed and scope.</p>
@@ -277,26 +278,58 @@ S.append(dict(id="s14", dark=True, rule=4, kick="THE ULTIMATE MOAT", html=rule_b
 # 15 ── CENTRED RECAP: four rules (paper) ──────────────────────────────────────
 S.append(dict(id="s15", dark=False, rule=5, kick="THE 2027 PLAYBOOK", html="""
 <div class="h" style="text-align:center;width:100%;left:0">Four rules to navigate <strong>2027 with confidence</strong>:</div>
-<div class="rules center" style="top:330px;width:1728px;left:50%;transform:translateX(-50%);display:grid;grid-template-columns:1fr 1fr;gap:28px" data-layout-allow-overlap>
-  <div class="card rcard r1" style="position:relative;height:230px;border-color:#08897C">
-    <div class="mono tl" style="font-size:28px" data-layout-ignore>RULE 1 · VELOCITY</div>
-    <div style="font-size:38px;font-weight:800;margin-top:8px;color:#0E1626">Master the Acceleration</div>
-    <p style="font-size:28px;color:#5F6A7D;margin-top:6px">Ride the trillion-dollar capital wave instead of fighting it.</p>
+<div class="rules center" style="top:310px;width:1728px;left:50%;transform:translateX(-50%);display:grid;grid-template-columns:1fr 1fr;gap:28px" data-layout-allow-overlap>
+  <div class="card rcard r1" style="position:relative;height:250px;border-color:#08897C;display:flex;align-items:center;gap:28px;padding:30px 36px">
+    <svg width="116" height="116" viewBox="0 0 116 116" style="flex:0 0 116px">
+      <rect width="116" height="116" rx="24" fill="rgba(8,137,124,.10)" stroke="#08897C" stroke-width="3"/>
+      <path d="M22 90 Q58 84 92 24" fill="none" stroke="#08897C" stroke-width="7" stroke-linecap="round"/>
+      <path d="M72 24 L92 24 L92 44" fill="none" stroke="#08897C" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="92" cy="24" r="6" fill="#E5470E"/>
+    </svg>
+    <div style="flex:1;min-width:0">
+      <div class="mono tl" style="font-size:28px" data-layout-ignore>🚀 RULE 1 · VELOCITY</div>
+      <div style="font-size:38px;font-weight:800;margin-top:6px;color:#0E1626">Master the Acceleration</div>
+      <p style="font-size:28px;color:#5F6A7D;margin-top:6px">Ride the $1T+ wave instead of fighting it.</p>
+    </div>
   </div>
-  <div class="card rcard r2" style="position:relative;height:230px;border-color:#08897C">
-    <div class="mono tl" style="font-size:28px" data-layout-ignore>RULE 2 · REPUTATION</div>
-    <div style="font-size:38px;font-weight:800;margin-top:8px;color:#0E1626">Build Agency, Not Degrees</div>
-    <p style="font-size:28px;color:#5F6A7D;margin-top:6px">Proof of shipped work beats static paper diplomas.</p>
+  <div class="card rcard r2" style="position:relative;height:250px;border-color:#08897C;display:flex;align-items:center;gap:28px;padding:30px 36px">
+    <svg width="116" height="116" viewBox="0 0 116 116" style="flex:0 0 116px">
+      <rect width="116" height="116" rx="24" fill="rgba(8,137,124,.10)" stroke="#08897C" stroke-width="3"/>
+      <rect x="20" y="24" width="76" height="68" rx="12" fill="#0E1626"/>
+      <path d="M36 48 L48 58 L36 68" fill="none" stroke="#0BB5A4" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <line x1="56" y1="68" x2="78" y2="68" stroke="#0BB5A4" stroke-width="6" stroke-linecap="round"/>
+    </svg>
+    <div style="flex:1;min-width:0">
+      <div class="mono tl" style="font-size:28px" data-layout-ignore>📜 RULE 2 · REPUTATION</div>
+      <div style="font-size:38px;font-weight:800;margin-top:6px;color:#0E1626">Build Agency, Not Degrees</div>
+      <p style="font-size:28px;color:#5F6A7D;margin-top:6px">Shipped agents beat static paper diplomas.</p>
+    </div>
   </div>
-  <div class="card rcard r3" style="position:relative;height:230px;border-color:#E5470E">
-    <div class="mono or" style="font-size:28px" data-layout-ignore>RULE 3 · TIMING</div>
-    <div style="font-size:38px;font-weight:800;margin-top:8px;color:#0E1626">Retool Before the Shock</div>
-    <p style="font-size:28px;color:#5F6A7D;margin-top:6px">Upgrade your operational toolkit before restructuring hits.</p>
+  <div class="card rcard r3" style="position:relative;height:250px;border-color:#E5470E;display:flex;align-items:center;gap:28px;padding:30px 36px">
+    <svg width="116" height="116" viewBox="0 0 116 116" style="flex:0 0 116px">
+      <rect width="116" height="116" rx="24" fill="rgba(229,71,14,.10)" stroke="#E5470E" stroke-width="3"/>
+      <rect x="24" y="64" width="16" height="30" rx="4" fill="#E5470E" opacity="0.45"/>
+      <rect x="50" y="46" width="16" height="48" rx="4" fill="#E5470E" opacity="0.75"/>
+      <rect x="76" y="24" width="16" height="70" rx="4" fill="#08897C"/>
+    </svg>
+    <div style="flex:1;min-width:0">
+      <div class="mono or" style="font-size:28px" data-layout-ignore>🛠️ RULE 3 · TIMING</div>
+      <div style="font-size:38px;font-weight:800;margin-top:6px;color:#0E1626">Retool Before the Shock</div>
+      <p style="font-size:28px;color:#5F6A7D;margin-top:6px">Automate workflows before restructuring hits.</p>
+    </div>
   </div>
-  <div class="card rcard r4" style="position:relative;height:230px;border-color:#08897C">
-    <div class="mono tl" style="font-size:28px" data-layout-ignore>RULE 4 · THE MOAT</div>
-    <div style="font-size:38px;font-weight:800;margin-top:8px;color:#0E1626">Learn to Build and Fix AI</div>
-    <p style="font-size:28px;color:#5F6A7D;margin-top:6px">Master architecture, testing, and production recovery.</p>
+  <div class="card rcard r4" style="position:relative;height:250px;border-color:#08897C;display:flex;align-items:center;gap:28px;padding:30px 36px">
+    <svg width="116" height="116" viewBox="0 0 116 116" style="flex:0 0 116px">
+      <rect width="116" height="116" rx="24" fill="rgba(8,137,124,.10)" stroke="#08897C" stroke-width="3"/>
+      <circle cx="46" cy="58" r="18" fill="none" stroke="#0E1626" stroke-width="6" stroke-dasharray="18 8"/>
+      <path d="M62 42 L88 68 M88 42 L62 68" stroke="#08897C" stroke-width="7" stroke-linecap="round"/>
+      <circle cx="88" cy="68" r="7" fill="#08897C"/>
+    </svg>
+    <div style="flex:1;min-width:0">
+      <div class="mono tl" style="font-size:28px" data-layout-ignore>🔧 RULE 4 · THE MOAT</div>
+      <div style="font-size:38px;font-weight:800;margin-top:6px;color:#0E1626">Learn to Build and Fix AI</div>
+      <p style="font-size:28px;color:#5F6A7D;margin-top:6px">Master architecture and production recovery.</p>
+    </div>
   </div>
 </div>
 """, anims=[(".r1", "pop", 0.15, None), (".r2", "pop", 0.35, None), (".r3", "pop", 0.55, None), (".r4", "pop", 0.75, None)]))
