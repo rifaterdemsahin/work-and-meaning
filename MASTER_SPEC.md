@@ -185,7 +185,7 @@ az keyvault secret show --vault-name dp-kv-deliverypilot --name <SECRET-NAME> --
 
 | Purpose | Secret name(s) | Env var used by scripts |
 |---|---|---|
-| fal.ai (voice, music, SFX, media, thumbnails) | `FAL-AI-KEY` (also `fal-key`) | `FAL_KEY` |
+| fal.ai (voice, music, SFX, media, thumbnails) | `fal-key-liquidation` (active, updated 2026-11-18; older `FAL-AI-KEY` / `fal-key` were rotated) | `FAL_KEY` |
 | Cloudflare Browser Rendering (B-roll rung 2) | `CLOUDFLARE-BROWSER-TOKEN` + `cloudflare-account-id` | `CF_BROWSER_TOKEN`, `CF_ACCOUNT_ID` |
 | YouTube OAuth desktop client (used to mint channel tokens) | `youtube-client-secret` (JSON, `installed` client) | read directly by `scripts/youtube_auth.py` |
 | YouTube upload token, **rifaterdemsahin** channel | `youtube-token-rifaterdemsahin` (JSON: client_id, client_secret, refresh_token) | read directly by `scripts/publish_youtube.py` |
@@ -630,3 +630,6 @@ Lessons from later videos built on this kit. Each entry says whether this repo's
 - **Creator photo reference (`assets/rifat erdem sahin.jpeg` → `assets/me.jpg`):** Reference photo lives at `https://github.com/rifaterdemsahin/work-and-meaning/blob/main/assets/rifat%20erdem%20sahin.jpeg` (2.3 MB). Resize to `assets/me.jpg` (800×800, ~78 KB) so it stays under HyperFrames' 2 MB inline bundle limit (§3.5, §4 rule 10).
 - **Skool banner in Rule 2 (`s08`) & Skool CTA in `s16`:** Added the Delivery Pilot Skool courses banner (`skool.com/delivery-pilot-8938`) to `s08` and updated the final CTA card and voiceover in `s16` from GitHub to `https://www.skool.com/delivery-pilot-8938`.
 - **Interactive Script page (`/script.html`) in every top menu:** Added `scripts/make_script.py` (run automatically by `build_composition.py`) and placed `🎙️ Script` in the top navigation bar across all pages. It shows the active version, the version changelog, inline word diffs vs the previous version, clean read-through mode, and a synced feedback panel.
+- **Why `npx hyperframes` hung & Key Vault secret rotation (`fal-key-liquidation`):**
+  1. Running `npx hyperframes check` without `-y` prompted interactively (`Need to install hyperframes@0.9.106? Ok to proceed? (y)`) and hung in the background for 34 minutes until canceled. **Always invoke the local skill launcher directly** (`node ~/.claude/skills/hyperframes/scripts/plugin-cli.mjs <cmd>`) instead of `npx hyperframes`.
+  2. In Azure Key Vault `dp-kv-deliverypilot`, `FAL-AI-KEY` and `fal-key` were rotated out; the active key is **`fal-key-liquidation`** (§1.4).

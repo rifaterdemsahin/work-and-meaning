@@ -45,6 +45,19 @@
      }
     }
    ]
+  },
+  {
+   "n": 2,
+   "name": "Spend gate",
+   "rounds": [
+    {
+     "id": "gate",
+     "start": "2026-11-29T11:01:40",
+     "end": "2026-11-29T11:04:00",
+     "what": "loaded fal-key-liquidation from Key Vault into session-only env file, verified live fal.ai pricing API, estimated Stage 3 paid build at $1.45 (under $4.00 cap)",
+     "machine": {}
+    }
+   ]
   }
  ],
  "review_waits": [

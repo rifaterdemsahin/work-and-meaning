@@ -1,7 +1,7 @@
 {
  "title": "Why 2027 Will Break Traditional Careers | Tony Robbins Explainer",
  "version": "draft-v2",
- "cap": null,
+ "cap": 4.0,
  "total": 0,
  "calls": 0,
  "per_minute": 0.0,
@@ -13,7 +13,7 @@
   "agent_started": "2026-11-29T09:27:00",
   "research_url": "https://rifaterdemsahin.github.io/youtube-research/future-of-work.html"
  },
- "elapsed_from_repo_min": 95.3,
+ "elapsed_from_repo_min": 99.3,
  "runtime_s": 369.42,
  "by_category": [],
  "stages": [
@@ -47,14 +47,16 @@
   {
    "n": 2,
    "stage": "Spend gate",
-   "rounds": [],
-   "agent_min": 0.0,
+   "rounds": [
+    "gate"
+   ],
+   "agent_min": 2.3,
    "machine_min": 0.0,
    "usd": 0,
-   "done": false,
+   "done": true,
    "unknown": false,
-   "elapsed_min": null,
-   "what": ""
+   "elapsed_min": 99.3,
+   "what": "loaded fal-key-liquidation from Key Vault into session-only env file, verified live fal.ai pricing API, estimated Stage 3 paid build at $1.45 (under $4.00 cap)"
   },
   {
    "n": 3,
@@ -105,7 +107,7 @@
    "what": ""
   }
  ],
- "agent_minutes": 70.5,
+ "agent_minutes": 72.8,
  "review_wait_minutes": 25,
  "previous": {
   "Video": 0.7,
@@ -116,13 +118,13 @@
  "previous_total": 1.39,
  "savings": [
   [
-   "Phase 1 free draft first (Kokoro TTS)",
-   "All 16 scenes voiced locally with Kokoro bm_george before any paid fal.ai call.",
-   0.47
+   "Phase 1 & 2 free drafts first (Kokoro TTS)",
+   "All 16 scenes voiced and refined across draft-v1 and draft-v2 locally with Kokoro bm_george before any paid fal.ai call.",
+   0.53
   ],
   [
    "HTML/SVG data cards in Phase 1",
-   "Zero paid image or Kling video spend until script, pacing, and layout pass the spend gate.",
+   "Zero paid image or Kling video spend until script, pacing, and layout passed the Stage 2 spend gate.",
    0.92
   ]
  ],
