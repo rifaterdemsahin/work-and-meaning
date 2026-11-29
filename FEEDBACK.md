@@ -28,3 +28,12 @@ Carried-over rules and review rounds for the video. Process: [MASTER_SPEC.md](MA
   3. Retool Before the Shock (proactive automation before enterprise downsizing)
   4. Learn to Build and Fix What Breaks (the enduring human moat)
 - **Status:** Shipped to local preview player and review tool; waiting at the spend gate.
+
+### Draft v2 (2026-11-29) — Your notes on draft-v1
+
+1. **[00:00.0] S01 · other · SHOULD**: `jkl` buttons should work in the review tool → **Done**: added `J` (−5 s), `K` (play/pause), and `L` (+5 s) shortcuts to both `/review.html` and `/player.html`.
+2. **[00:52.0] S03 · visual · SHOULD**: Creator photo `assets/rifat erdem sahin.jpeg` → **Done**: checked out from repo, resized `assets/me.jpg` (78 KB under 2 MB HyperFrames inline limit), rendered circular photo avatar in `s03`, and documented in `MASTER_SPEC.md`.
+3. **[02:51.3] S08 · visual · SHOULD**: Mention our Skool courses as a banner here → **Done**: added full-width teal Delivery Pilot Skool courses banner (`skool.com/delivery-pilot-8938`) at the bottom of `s08`.
+4. **[04:13.8] S12 · other · SHOULD**: Space bar should start and stop play in the player and review tool, and add to `MASTER_SPEC.md` → **Done**: fixed `Space` in both `review.html` and `player.template.html` (works even when the `<video>` or a button has focus) and documented in `MASTER_SPEC.md`.
+5. **[05:56.3] S16 · visual · SHOULD**: Update CTA to Skool (`https://www.skool.com/delivery-pilot-8938`) instead of GitHub, plus timecode-independent note option in the review tool → **Done**: updated `s16` visual and voiceover to `https://www.skool.com/delivery-pilot-8938`, and added `🌐 No timecode` checkbox (`G` shortcut) in `review.html`.
+6. **[Additional] Top Menu Script Page (`/script.html`)**: Added `🎙️ Script` (`/script.html`) to the top navigation bar across all pages (`review.html`, `player.html`, `script.html`, `pipeline.html`, `claims.html`, `cost.html`), showing the latest version, what changed, scene-level word diffs against the previous draft, clean read-through mode, and a synced feedback panel.

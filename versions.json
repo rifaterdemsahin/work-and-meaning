@@ -1,6 +1,6 @@
 {
- "current": "draft-v1",
- "stage": 1,
+ "current": "draft-v2",
+ "stage": 2,
  "stages": [
   {
    "n": 1,
@@ -52,6 +52,21 @@
   }
  ],
  "versions": [
+  {
+   "id": "draft-v2",
+   "date": "2026-11-29",
+   "runtime": "6:09",
+   "mp4": "/renders/draft-v2.mp4",
+   "scenes": "/renders/draft-v2.scenes.json",
+   "vo": "/renders/draft-v2.vo.json",
+   "changes": [
+    "S03: Added creator photo (assets/rifat erdem sahin.jpeg / assets/me.jpg) and Turkish pronunciation (Şahin)",
+    "S08: Added Delivery Pilot Skool courses banner (skool.com/delivery-pilot-8938)",
+    "S16: Updated CTA card and voiceover from GitHub to Skool (https://www.skool.com/delivery-pilot-8938)",
+    "Review tool & Player: J/K/L (−5s, play/pause, +5s) and Space bar playback controls, plus 🌐 No timecode (general) note option",
+    "Top menu: Added interactive 🎙️ Script page (/script.html) showing latest version, word diffs vs previous version, and synced feedback panel"
+   ]
+  },
   {
    "id": "draft-v1",
    "date": "2026-11-29",

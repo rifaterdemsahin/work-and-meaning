@@ -1,6 +1,6 @@
 {
  "title": "Why 2027 Will Break Traditional Careers | Tony Robbins Explainer",
- "version": "draft-v1",
+ "version": "draft-v2",
  "cap": null,
  "total": 0,
  "calls": 0,
@@ -13,7 +13,7 @@
   "agent_started": "2026-11-29T09:27:00",
   "research_url": "https://rifaterdemsahin.github.io/youtube-research/future-of-work.html"
  },
- "elapsed_from_repo_min": 24.9,
+ "elapsed_from_repo_min": 95.3,
  "runtime_s": 369.42,
  "by_category": [],
  "stages": [
@@ -33,15 +33,16 @@
    "n": 1,
    "stage": "Draft rounds",
    "rounds": [
-    "draft-v1"
+    "draft-v1",
+    "draft-v2"
    ],
-   "agent_min": 24.9,
-   "machine_min": 6.0,
+   "agent_min": 70.5,
+   "machine_min": 8.8,
    "usd": 0,
    "done": true,
    "unknown": false,
-   "elapsed_min": 24.9,
-   "what": "repo created + prompt \u2192 download + whisper (wc6-X5Z4hpk), verify 8 claims, script 16 scenes, Kokoro voice (bm_george), compose, QA check (0 errors, -21.9 dB), render draft-v1.mp4 (6:07), build review/cost/claims/pipeline suite"
+   "elapsed_min": 95.3,
+   "what": "repo created + prompt \u2192 download + whisper (wc6-X5Z4hpk), verify 8 claims, script 16 scenes, Kokoro voice (bm_george), compose, QA check (0 errors, -21.9 dB), render draft-v1.mp4 (6:07), build review/cost/claims/pipeline suite \u00b7 5 review notes + interactive /script.html page: S03 creator photo, S08 Skool banner, S16 Skool CTA, JKL + Space playback controls, timecode-independent note option, re-voice s03 + s16, render draft-v2.mp4 (6:09)"
   },
   {
    "n": 2,
@@ -104,8 +105,8 @@
    "what": ""
   }
  ],
- "agent_minutes": 24.9,
- "review_wait_minutes": 0,
+ "agent_minutes": 70.5,
+ "review_wait_minutes": 25,
  "previous": {
   "Video": 0.7,
   "Voice": 0.47,

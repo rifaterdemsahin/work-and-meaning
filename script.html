@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>🎙️ Script · Why 2027 Will Break Traditional Careers | Tony Robbins Explainer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Outfit:wght@700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#070b14;--panel:#0e1626;--panel2:#121c30;--border:rgba(11,181,164,.25);--teal:#0bb5a4;--orange:#e5470e;--amber:#f2c14e;--ink:#eaf2f5;--muted:#8fa3b0;--line:rgba(255,255,255,.1)}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;line-height:1.5}
+  body{display:flex;flex-direction:column;height:100vh;overflow:hidden}
+  header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 20px;background:rgba(14,22,38,.92);border-bottom:1px solid var(--border);flex-shrink:0;flex-wrap:wrap}
+  .brand{font:800 16px Outfit,sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .links{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+  .links a,.links select{color:var(--ink);text-decoration:none;font:500 12px 'JetBrains Mono',monospace;padding:6px 12px;border-radius:8px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.04)}
+  .links a:hover,.links select:hover{border-color:var(--teal)}
+  .links a.on{border-color:var(--teal);background:rgba(11,181,164,.12)}
+  main{flex:1;display:grid;grid-template-columns:minmax(0,1fr) 420px;min-height:0}
+  .left{display:flex;flex-direction:column;min-height:0;padding:20px 24px 60px;gap:16px;overflow:auto}
+  .top-card{background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:16px 20px;display:flex;flex-direction:column;gap:10px}
+  .top-row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+  .top-row h1{font:800 24px Outfit,sans-serif}
+  .meta-pills{display:flex;gap:8px;flex-wrap:wrap}
+  .pill{font:600 11px 'JetBrains Mono',monospace;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--muted)}
+  .pill.tl{background:rgba(11,181,164,.14);border-color:var(--teal);color:var(--teal)}
+  .pill.or{background:rgba(229,71,14,.14);border-color:var(--orange);color:var(--orange)}
+  .chg-box{background:var(--panel2);border-left:4px solid var(--teal);border-radius:10px;padding:10px 14px;font-size:13px}
+  .chg-box b{color:var(--teal);font-family:'JetBrains Mono',monospace;font-size:12px}
+  .chg-box ul{margin:6px 0 0 18px;color:var(--ink)}
+  .toolbar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+  .tabs{display:flex;gap:8px;flex-wrap:wrap}
+  .tab{font:600 12px 'JetBrains Mono',monospace;padding:7px 14px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+  .tab.on{background:var(--teal);color:#070b14;border-color:var(--teal)}
+  .read-box{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px 26px;display:flex;flex-direction:column;gap:14px}
+  .read-p{padding:10px 14px;border-radius:10px;border:1px solid transparent;cursor:pointer;transition:background .15s,border-color .15s;font-size:16px;line-height:1.65}
+  .read-p:hover{background:var(--panel2);border-color:var(--border)}
+  .read-p.changed{border-left:4px solid var(--amber);background:rgba(242,193,78,.05)}
+  .read-p .r-head{display:flex;justify-content:space-between;align-items:center;font:600 11px 'JetBrains Mono',monospace;color:var(--muted);margin-bottom:4px}
+  .read-p .r-head b{color:var(--teal)}
+  .scenes-box{display:flex;flex-direction:column;gap:12px}
+  .sc-card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 20px;display:flex;flex-direction:column;gap:10px;transition:border-color .15s}
+  .sc-card:hover{border-color:var(--border)}
+  .sc-card.changed{border-left:4px solid var(--amber)}
+  .sc-card.active{box-shadow:0 0 0 2px var(--teal)}
+  .sc-top{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .sc-id{font:700 13px 'JetBrains Mono',monospace;color:#070b14;background:var(--teal);padding:2px 8px;border-radius:6px}
+  .sc-title{font:700 17px Outfit,sans-serif}
+  .sc-tc{font:500 12px 'JetBrains Mono',monospace;color:var(--muted)}
+  .sc-tag{font:600 10px 'JetBrains Mono',monospace;padding:2px 8px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+  .sc-tag.chg{border-color:var(--amber);color:var(--amber);background:rgba(242,193,78,.1)}
+  .sc-acts{margin-left:auto;display:flex;gap:6px}
+  .btn{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:8px;padding:6px 11px;font:600 12px 'JetBrains Mono',monospace;color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:4px}
+  .btn:hover{border-color:var(--teal)}
+  .btn.primary{background:var(--teal);color:#070b14;border-color:var(--teal)}
+  .btn.danger:hover{border-color:var(--orange);color:var(--orange)}
+  .sc-onscreen{font-size:13px;color:var(--muted);background:var(--panel2);padding:8px 12px;border-radius:8px;border:1px solid var(--line)}
+  .sc-onscreen b{color:var(--ink);font-family:'JetBrains Mono',monospace;font-size:11px}
+  .sc-vo{font-size:16px;line-height:1.6;color:var(--ink);padding:4px 0}
+  .sc-diff{font-size:13px;background:rgba(242,193,78,.08);border:1px dashed rgba(242,193,78,.4);border-radius:8px;padding:8px 12px;color:var(--muted)}
+  .sc-diff del{color:#ff7a7a;text-decoration:line-through}
+  .sc-diff ins{color:var(--teal);text-decoration:none;font-weight:600}
+  .sc-notes{display:flex;flex-direction:column;gap:6px;margin-top:4px}
+  .sc-note-chip{font-size:12px;background:rgba(11,181,164,.1);border:1px solid var(--border);border-radius:8px;padding:6px 10px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+  /* Feedback sidebar */
+  aside{background:var(--panel);border-left:1px solid var(--border);display:flex;flex-direction:column;min-height:0}
+  .form{padding:16px;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+  .form-top{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+  .stamp{font:600 13px 'JetBrains Mono',monospace;color:#070b14;background:var(--teal);border-radius:6px;padding:4px 8px;white-space:nowrap}
+  .stamp.indep{background:rgba(255,255,255,.12);color:var(--ink);border:1px dashed var(--teal)}
+  .indep-lbl{display:inline-flex;align-items:center;gap:5px;font:600 12px 'JetBrains Mono',monospace;color:var(--muted);cursor:pointer;user-select:none;padding:4px 8px;border-radius:6px;border:1px solid var(--line);background:var(--panel2)}
+  select,textarea{font:inherit;color:var(--ink);background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:6px 8px;font-size:13px}
+  textarea{padding:10px;font-size:14px;line-height:1.45;resize:vertical;min-height:92px}
+  textarea:focus,select:focus{outline:2px solid var(--teal);outline-offset:-1px}
+  .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+  .list-head{display:flex;justify-content:space-between;align-items:center;padding:12px 16px 6px;font:600 12px 'JetBrains Mono',monospace;color:var(--muted);letter-spacing:.08em}
+  .list{flex:1;overflow:auto;padding:4px 12px 12px;display:flex;flex-direction:column;gap:8px}
+  .note{background:var(--panel2);border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:10px;padding:10px 12px;cursor:pointer}
+  .note:hover{border-color:var(--teal)}
+  .note .meta{display:flex;gap:8px;align-items:center;font:600 12px 'JetBrains Mono',monospace;color:var(--muted);margin-bottom:6px}
+  .note .meta .t{color:var(--teal)}
+  .note .meta .cat{border:1px solid var(--line);border-radius:999px;padding:1px 8px;font-size:11px}
+  .note .meta .x{margin-left:auto;display:flex;gap:4px}
+  .note .meta .x button{background:none;border:none;color:var(--muted);cursor:pointer;font-size:13px;padding:0 4px}
+  .note .txt{font-size:14px;line-height:1.45;white-space:pre-wrap}
+  .c-visual{border-left-color:#0bb5a4}.c-voice{border-left-color:#7aa2ff}.c-script{border-left-color:#f2c14e}.c-timing{border-left-color:#e5470e}.c-fact{border-left-color:#ff7ab6}.c-other{border-left-color:#8fa3b0}
+  .empty{color:var(--muted);font-size:13px;text-align:center;padding:24px 10px;line-height:1.6}
+  .foot{padding:12px 16px;border-top:1px solid var(--line);display:flex;gap:8px;flex-wrap:wrap}
+  .toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:var(--teal);color:#070b14;font:600 13px 'JetBrains Mono',monospace;padding:10px 16px;border-radius:8px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:100}
+  .toast.show{opacity:1}
+  details.hist{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+  details.hist summary{cursor:pointer;font:700 14px Outfit,sans-serif}
+  details.hist .v{margin-top:8px;padding-top:8px;border-top:1px solid var(--line);font-size:13px}
+  details.hist .v ul{margin:4px 0 0 18px}
+  @media (max-width:980px){main{grid-template-columns:1fr;overflow:auto}aside{border-left:none;border-top:1px solid var(--border);min-height:60vh}body{overflow:auto;height:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">🎙️ Script &amp; Changes · Why 2027 Will Break Traditional Careers | Tony Robbins Explainer</div>
+  <div class="links">
+    <select id="vsel" title="Switch version"></select>
+    <a href="/">📝 Review</a>
+    <a href="/player.html">▶️ Player</a>
+    <a class="on" href="/script.html">🎙️ Script</a>
+    <a href="/pipeline.html">🛤️ Pipeline</a>
+    <a href="/claims.html">🔎 Claims</a>
+    <a href="/cost.html">💸 Cost</a>
+    <a href="/SPEC.md" target="_blank">📐 Spec</a>
+    <a href="/FINAL_SCRIPT.md" target="_blank">📄 Raw .md</a>
+  </div>
+</header>
+
+<main>
+  <section class="left">
+    <div class="top-card">
+      <div class="top-row">
+        <h1 id="verTitle">🎙️ Script · draft-v2</h1>
+        <div class="meta-pills">
+          <span class="pill tl" id="metaVer">★ draft-v2 (latest)</span>
+          <span class="pill" id="metaDur">⏱️ 06:09.4</span>
+          <span class="pill" id="metaWords">✍️ 792 words (16 scenes)</span>
+          <span class="pill" id="metaEng">🗣️ kokoro · bm_george</span>
+          <span class="pill or" id="metaDiffCount" hidden>0 scenes changed</span>
+        </div>
+      </div>
+      <div class="chg-box" id="chgBox"></div>
+    </div>
+
+    <details class="hist" id="histBox"><summary>🕘 Version history &amp; all changes across drafts</summary><div id="hist"></div></details>
+
+    <div class="toolbar">
+      <div class="tabs">
+        <button class="tab on" id="tabScenes">🎬 Shooting Script (Scene by Scene)</button>
+        <button class="tab" id="tabRead">📖 Clean Read-Through (Narration Only)</button>
+        <button class="tab" id="tabChanged" hidden>⚡ Changed Scenes Only</button>
+      </div>
+      <label class="indep-lbl"><input type="checkbox" id="showDiff" checked> Show word diff vs previous version</label>
+    </div>
+
+    <div class="scenes-box" id="scenesView"></div>
+    <div class="read-box" id="readView" hidden></div>
+  </section>
+
+  <aside>
+    <div class="form">
+      <div class="form-top">
+        <span class="stamp" id="formTc">S01 · 00:00.0</span>
+        <select id="scenePick" title="Target scene for feedback"></select>
+        <label class="indep-lbl" title="Timecode-independent general note"><input type="checkbox" id="noTc"> 🌐 General</label>
+      </div>
+      <div class="form-top">
+        <select id="cat">
+          <option value="script" selected>✍️ Script</option>
+          <option value="voice">🎙️ Voice</option>
+          <option value="visual">🎨 Visual</option>
+          <option value="fact">🔎 Fact</option>
+          <option value="timing">⏱️ Timing</option>
+          <option value="other">💬 Other</option>
+        </select>
+        <select id="prio">
+          <option value="must">Must fix</option>
+          <option value="should" selected>Should</option>
+          <option value="nice">Nice to have</option>
+        </select>
+      </div>
+      <textarea id="txt" placeholder="Click any scene (or '+ Feedback on SNN') to comment on its narration, visual note, or facts..."></textarea>
+      <div class="row">
+        <button class="btn primary" id="saveBtn">＋ Add script feedback</button>
+        <button class="btn" id="cancelBtn" hidden>Cancel edit</button>
+      </div>
+    </div>
+    <div class="list-head"><span id="count">0 NOTES</span><span>shared with 📝 Review</span></div>
+    <div class="list" id="list"></div>
+    <div class="foot">
+      <button class="btn primary" id="copyBtn">📋 Copy for Claude</button>
+      <button class="btn" id="copyPromptBtn" title="Copy full stage prompt with these notes">🗺️ Copy Stage Prompt</button>
+      <button class="btn" id="dlBtn">⬇ JSON</button>
+      <button class="btn danger" id="clearBtn">Clear</button>
+    </div>
+  </aside>
+</main>
+<div class="toast" id="toast"></div>
+
+<script>
+const DEFAULT_SCENES = [{"n": 1, "id": "s01", "label": "Hook: the twenty twenty-seven career cliff", "visual": "Dark cockpit. Top kicker: '2027 CAREER SHOCK'. A line graph plunges in orange: 'TRADITIONAL LADDERS'. Big statistic: '8 MILLION JOBS' pops up. A pulsing teal compass highlights 'MEANING OVER PAYCHECK'.", "text": "By twenty twenty seven, the traditional career ladder will fracture. Tony Robbins warned that the coming wave of artificial intelligence will not just eliminate payrolls, it will dismantle human identity. When machines outpace human cognition, your degree and your title can no longer protect you.", "words": 45, "start": 0.0, "end": 19.39, "dur": 19.0, "kick": "2027 CAREER SHOCK", "head": "By 2027, the traditional career ladder fractures.", "dark": true}, {"n": 2, "id": "s02", "label": "Reframe: work is meaning, not just payroll", "visual": "Chart paper. Left card: 'PAYCHECK ONLY' struck through in orange. Right card in teal: 'AGENCY & PURPOSE'. Below: 'The Bar Rises: 🛠️ Build with AI · 🔧 Fix it when it fails'. A badge promises '4 SURVIVAL RULES'.", "text": "Most analysts ask how many jobs will vanish. That is the wrong question. Jobs are not merely about money; jobs are the anchor of modern dignity. Because artificial intelligence is moving so fast, it is raising the bar for everyone. We must build with artificial intelligence, and learn to fix it when it breaks.", "words": 54, "start": 20.39, "end": 40.82, "dur": 20.0, "kick": "THE REFRAME", "head": "Stop asking if AI will replace you. Ask: how high does the bar rise?", "dark": false}, {"n": 3, "id": "s03", "label": "Creator Intro: Hi, I'm Rifat", "visual": "Friendly intro card: 'Hi, I'm Rifat 👋', UK badge, tech emblems (IBM, Microsoft, Goldman Sachs, Accenture, Capgemini), core mission 'BUILD & FIX AI SYSTEMS', footer note 'VIEWS ARE MY OWN'.", "text": "Quick intro before we begin. I am Rifat Erdem Şahin, based in the United Kingdom. Over twenty years, I have worked with IBM, Microsoft, Goldman Sachs, Accenture, and Capgemini. My mission is helping professionals master agentic systems and take command of their careers. The views here are entirely my own.", "words": 50, "start": 41.82, "end": 62.96, "dur": 20.7, "kick": "QUICK INTRO", "head": "Hi, I'm Rifat 👋", "dark": false}, {"n": 4, "id": "s04", "label": "Historical data: when transitions move too fast", "visual": "Chart paper. Dual historical panels: '1812 LUDDITE REVOLT' and '1830 SWING RIOTS'. Orange warning: 'MACHINES DESTROYED'. Teal threshold line: 'TIME COMPRESSION = SOCIAL SHOCK'. Data callout: '100 YEARS vs 3 YEARS'.", "text": "History proves what happens when technological transitions outrun human adaptation. In eighteen twelve, British textile workers smashed mechanical frames. In eighteen thirty, agricultural laborers destroyed threshing machines. When economic displacement strikes overnight, social panic follows. Our current revolution is compressed into just three years.", "words": 44, "start": 63.96, "end": 87.19, "dur": 22.8, "kick": "HISTORICAL PRECEDENTS", "head": "When revolutions move too fast, disruption turns violent.", "dark": false}, {"n": 5, "id": "s05", "label": "Rule 1: Master the Acceleration", "visual": "Dark cockpit. Large header 'RULE 1: MASTER THE ACCELERATION'. Split graphic: left 'THE CARROT: 1 TRILLION DOLLAR UPSIDE' in teal; right 'THE STICK: GEOPOLITICAL AI RACE' in orange. Bottom banner: 'NO BRAKES ON FRONTIER COMPUTE'.", "text": "Rule one: master the acceleration. Two uncontrollable forces drive this transformation. The first is a trillion dollar commercial prize. The second is an unforgiving global geopolitical race. Neither corporations nor superpowers will tap the brakes on frontier compute. You cannot freeze the clock, so you must learn to navigate the speed.", "words": 51, "start": 88.19, "end": 110.5, "dur": 21.9, "kick": "FOUNDATION LAW", "head": "RULE 1Master the Acceleration 🚀", "dark": true}, {"n": 6, "id": "s06", "label": "The white-collar reality: cognitive inversion", "visual": "Chart paper. Comparison pyramid: 'EXPECTED: BLUE COLLAR FIRST' (gray base); 'REALITY: WHITE COLLAR COGNITIVE CODE & FINANCE FIRST' (highlighted in orange). Data card: '5,000 CUSTOMER SUPPORT REPLACED BY AGENTS'.", "text": "We were told robots would replace manual muscle first, and intellectual jobs would remain safe. The reality is the exact opposite. Code generation, legal drafting, customer triage, and financial quantitative analysis are being automated at marginal software cost. The desk jobs that defined twentieth century success are eroding first.", "words": 49, "start": 111.5, "end": 134.58, "dur": 22.7, "kick": "COGNITIVE INVERSION", "head": "We expected physical labor to fall first. Cognitive labor fell first.", "dark": false}, {"n": 7, "id": "s07", "label": "Fleet learning: the instant capability multiplier", "visual": "Chart paper. Network diagram with robot nodes and cloud core: 'ROBOT A LEARNS TASK → GLOBAL WEIGHT SYNC'. Big callout: '0 DELAY KNOWLEDGE TRANSFER'. Contrast card: 'HUMAN TRAINING: 10 YEARS · ROBOT SYNC: 1 SECOND'.", "text": "Here is why robotics will explode even faster. When a human learns to cook or operate machinery, that knowledge stays inside one mind. But in modern fleet robotics, when a single unit masters a physical task, every robot across the planet inherits that capability instantaneously. The learning curve is exponential.", "words": 50, "start": 135.58, "end": 157.19, "dur": 21.2, "kick": "EXPONENTIAL MULTIPLIER", "head": "Robotics isn't bound by human learning speeds. Weights sync instantly.", "dark": false}, {"n": 8, "id": "s08", "label": "Rule 2: Build Agency, Not Credentials", "visual": "Dark cockpit. Bold banner 'RULE 2: BUILD AGENCY, NOT CREDENTIALS'. Struck through in orange: '4-YEAR DEGREE SYLLABUS'. Rising in teal: 'DEPLOYED AGENTS & WORKING CODE'. Bottom banner: 'DELIVERY PILOT SKOOL COURSES: skool.com/delivery-pilot-8938'.", "text": "Rule two: build agency, not credentials. A four year university degree cannot update as fast as weekly model releases. For the first time in fifty years, young hands-on builders are outpacing credentialed graduates. Value no longer belongs to who memorizes theory, but to who can deploy functional systems that deliver results.", "words": 51, "start": 158.19, "end": 180.46, "dur": 21.9, "kick": "THE REPUTATION SHIFT", "head": "RULE 2Build Agency, Not Credentials 📜", "dark": true}, {"n": 9, "id": "s09", "label": "Pattern Interrupt: the post-work illusion", "visual": "Dark cockpit interrupter. Stark contrast visual: 'THE UTOPIAN DREAM: UNLIMITED LEISURE' dissolving into orange static: 'THE REALITY: LOSS OF AGENCY, ISOLATION & APATHY'. Stat: 'PRIME AGE DISENGAGEMENT AT RECORD HIGHS'.", "text": "Technologists often promise a leisure utopia where machines do everything and humans simply consume. Do not fall for this illusion. Passive comfort without challenge produces isolation and despair. Human beings need agency, responsibility, and the satisfaction of solving difficult problems. We are built to create, not to become spectators.", "words": 49, "start": 181.46, "end": 203.73, "dur": 21.9, "kick": "THE PSYCHOLOGICAL PITFALL", "head": "The “Post-Work Leisure Utopia” is a dangerous illusion.", "dark": true}, {"n": 10, "id": "s10", "label": "Timeline convergence: the thirty-six month window", "visual": "Chart paper. Timeline 2024 → 2029. Milestones: 'ELON MUSK: 2025-2026' · 'RAY KURZWEIL: 2029 AGI' · 'GEOFFREY HINTON: 5 TO 20 YEARS'. Highlighted target bracket: '2027 TIPPING POINT'.", "text": "Consider the timeline. Ray Kurzweil has accurately predicted technological milestones for decades, and he targets twenty twenty-nine for human level machine intelligence. Elon Musk points to twenty twenty-six. Geoffrey Hinton warns of sudden breakthroughs. Across all forecasters, the consensus window gives us less than thirty-six months to prepare.", "words": 48, "start": 204.73, "end": 227.51, "dur": 22.4, "kick": "THE FORECASTER CONSENSUS", "head": "Every credible forecaster points to the same narrow window.", "dark": false}, {"n": 11, "id": "s11", "label": "Rule 3: Retool Before the Shock", "visual": "Dark cockpit. Header 'RULE 3: RETOOL BEFORE THE SHOCK'. Split pathway: 'PATH A: WAIT FOR CORPORATE DOWNSIZING' (orange drop); 'PATH B: SELF-DIRECTED AGENT MASTERY' (teal ascent). Metric: '8.7M JOBS LOST IN 2008'.", "text": "Rule three: retool before the shock arrives. In the two thousand and eight financial crash, eight point seven million jobs disappeared before workers had time to retrain. You cannot wait for corporate leadership or government committees to rescue your livelihood. You must proactively upgrade your technical and operational literacy today.", "words": 50, "start": 228.51, "end": 250.31, "dur": 21.4, "kick": "EXECUTION STRATEGY", "head": "RULE 3Retool Before the Shock 🛠️", "dark": true}, {"n": 12, "id": "s12", "label": "Autonomous systems: black boxes and hallucinations", "visual": "Chart paper. System architecture diagram: 'AUTONOMOUS MULTI-AGENT SWARM'. Red alert box: 'BLACK BOX EMERGENCE & HALLUCINATIONS'. Teal checkpoint: 'HUMAN-IN-THE-LOOP AUDIT & REPAIR'.", "text": "Autonomous agents are rapidly taking over production pipelines, but they are far from infallible. They hallucinate, misinterpret edge cases, and drift from initial instructions. As systems become more complex, the most vital professionals in any organization will be the ones who understand how the architecture behaves and where it breaks.", "words": 50, "start": 251.31, "end": 273.81, "dur": 22.1, "kick": "SYSTEM RELIABILITY", "head": "Autonomous agents drift. Humans who inspect them hold the leverage.", "dark": false}, {"n": 13, "id": "s13", "label": "The human bridge: purpose through craftsmanship", "visual": "Chart paper. Visual bridge graphic connecting 'HERITAGE CRAFT & TASTE' to 'AI SUPERCHARGED OUTPUT'. Key insight card: 'MACHINES PROVIDE CHEAP VOLUME · HUMANS PROVIDE TASTE AND INTEGRITY'.", "text": "Governments talk about social safety nets, but money alone cannot buy purpose. For four thousand years before the industrial era, human significance came from wisdom, tribal contribution, storytelling, and craftsmanship. Artificial intelligence makes raw output cheap, which makes human discernment, integrity, and taste infinitely more valuable.", "words": 46, "start": 274.81, "end": 297.1, "dur": 21.9, "kick": "THE TIMELESS MOAT", "head": "When raw output becomes free, human taste becomes invaluable.", "dark": false}, {"n": 14, "id": "s14", "label": "Rule 4: Learn to Build and Fix What Breaks", "visual": "Dark cockpit. Header 'RULE 4: LEARN TO BUILD AND FIX WHAT BREAKS'. Blueprint view: 'THE BUILDER'S MOAT: ARCHITECTURE · PROMPT COMPOSITION · RUNTIME DEBUGGING'. Seal of quality: 'RELIABILITY OVER HYPE'.", "text": "Rule four: learn to build and fix what artificial intelligence breaks. Anyone can type a basic prompt, but prompting alone is not a moat. The true enduring advantage belongs to those who design robust agentic workflows, diagnose system failures, inspect the code, and ensure continuous reliability under pressure.", "words": 48, "start": 298.1, "end": 319.81, "dur": 21.3, "kick": "THE ULTIMATE MOAT", "head": "RULE 4Learn to Build and Fix What Breaks 🔧", "dark": true}, {"n": 15, "id": "s15", "label": "Recap: the four rules of the twenty twenty-seven shift", "visual": "Chart paper. 2x2 grid of four rules in teal and orange: '1 MASTER SPEED' · '2 CHOOSE AGENCY' · '3 RETOOL EARLY' · '4 FIX THE MACHINE'. Centre badge: 'NAVIGATE 2027 WITH CONFIDENCE'.", "text": "Here is your roadmap for twenty twenty-seven. Rule one: master the acceleration of commercial and geopolitical incentives. Rule two: build demonstrable agency rather than relying on credentials. Rule three: retool your workflow before enterprise restructuring strikes. And rule four: become the builder who diagnoses and fixes broken systems.", "words": 48, "start": 320.81, "end": 343.95, "dur": 22.7, "kick": "THE 2027 PLAYBOOK", "head": "Four rules to navigate 2027 with confidence:", "dark": false}, {"n": 16, "id": "s16", "label": "CTA Close: take the pilot seat", "visual": "Dark cockpit finish. Large title: 'TAKE THE PILOT SEAT'. Call to action: 'DELIVERY PILOT ON SKOOL · FREE FOR STUDENTS'. Link: 'https://www.skool.com/delivery-pilot-8938'.", "text": "The coming years will challenge everything we took for granted about work and meaning, but the opportunity to create has never been greater. Join our Delivery Pilot courses on Skool, free for students, with the link in the description. Step into the pilot seat, start building and fixing AI systems today, and I will see you in the cockpit.", "words": 59, "start": 344.95, "end": 365.42, "dur": 20.1, "kick": "START TODAY", "head": "Step up and take the pilot seat.", "dark": true}];
+let VERSION = new URLSearchParams(location.search).get("v") || "draft-v2";
+let V = null, KEY = "", notes = [], curScenes = DEFAULT_SCENES, prevVoMap = {};
+let editingId = null, selectedSid = "s01", viewMode = "scenes";
+const $ = id => document.getElementById(id);
+const esc = s => String(s || "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const fmt = t => { t = Math.max(0, t || 0); const m = Math.floor(t / 60), s = t - m * 60; return String(m).padStart(2, "0") + ":" + s.toFixed(1).padStart(4, "0"); };
+const toast = m => { const el = $("toast"); el.textContent = m; el.classList.add("show"); clearTimeout(toast.t); toast.t = setTimeout(() => el.classList.remove("show"), 1700); };
+const catIcon = {visual:"🎨", voice:"🎙️", script:"✍️", timing:"⏱️", fact:"🔎", other:"💬"};
+const prioLabel = {must:"MUST", should:"SHOULD", nice:"NICE"};
+
+// Simple word-level diff highlighter
+function diffText(oldStr, newStr) {
+  if (!oldStr || oldStr === newStr) return "";
+  const a = oldStr.split(/(\s+)/), b = newStr.split(/(\s+)/);
+  if (a.join("") === b.join("")) return "";
+  return `<div class="sc-diff"><b>Previous version narration:</b><br><del>${esc(oldStr)}</del><br><b>Updated to:</b><br><ins>${esc(newStr)}</ins></div>`;
+}
+
+fetch("/versions.json").then(r => r.json()).then(async d => {
+  V = d;
+  if (!d.versions.some(v => v.id === VERSION)) VERSION = d.current;
+  $("vsel").innerHTML = d.versions.map(v => `<option value="${v.id}">${v.id === d.current ? "★ " : ""}${v.id} · ${v.runtime}</option>`).join("");
+  $("vsel").value = VERSION;
+  $("vsel").onchange = e => { location.search = "?v=" + e.target.value; };
+  $("hist").innerHTML = d.versions.map(v => `<div class="v"><b>${esc(v.id)}${v.id === d.current ? " (latest)" : ""}</b> · ${esc(v.date)} · ${esc(v.runtime)} · <a href="?v=${encodeURIComponent(v.id)}" style="color:var(--teal)">open</a><ul>${v.changes.map(c => `<li>${esc(c)}</li>`).join("")}</ul></div>`).join("");
+  await loadVersion();
+}).catch(() => {
+  initScenePicker();
+  renderScript();
+  renderList();
+});
+
+async function loadVersion() {
+  const idx = V.versions.findIndex(x => x.id === VERSION);
+  const v = V.versions[idx] || V.versions[0];
+  const prevV = V.versions[idx + 1] || null;
+  KEY = "remixEngineReview:" + VERSION;
+  notes = JSON.parse(localStorage.getItem(KEY) || "[]");
+  $("verTitle").textContent = "🎙️ Script · " + VERSION;
+  $("metaVer").textContent = (VERSION === V.current ? "★ " : "") + VERSION + (VERSION === V.current ? " (latest)" : " (older version)");
+  $("metaDur").textContent = "⏱️ " + (v.runtime || "");
+  $("chgBox").innerHTML = `<b>What changed in ${esc(VERSION)} (${esc(v.date)}):</b><ul>${(v.changes || []).map(c => `<li>${esc(c)}</li>`).join("")}</ul>`;
+
+  // Load version's vo & scenes if viewing a specific version
+  try {
+    const [scData, voData] = await Promise.all([
+      fetch(v.scenes).then(r => r.json()),
+      fetch(v.vo).then(r => r.json())
+    ]);
+    const stMap = {}; (scData.scenes || []).forEach(s => stMap[s.id] = s.start);
+    const defMap = {}; DEFAULT_SCENES.forEach(s => defMap[s.id] = s);
+    curScenes = voData.map((item, i) => {
+      const df = defMap[item.id] || {};
+      const t0 = stMap[item.id] ?? df.start ?? 0;
+      const nx = (scData.scenes && scData.scenes[i + 1]) ? scData.scenes[i + 1].start : (scData.total || df.end || t0 + 20);
+      return {
+        n: i + 1, id: item.id, label: item.label, visual: item.visual || df.visual || "",
+        text: item.text, words: item.text.split(/\s+/).filter(Boolean).length,
+        start: +t0.toFixed(2), end: +nx.toFixed(2), dur: +(nx - t0).toFixed(1),
+        kick: df.kick || "", head: df.head || "", dark: !!df.dark
+      };
+    });
+    const wsum = curScenes.reduce((acc, s) => acc + s.words, 0);
+    $("metaWords").textContent = `✍️ ${wsum} words (${curScenes.length} scenes)`;
+  } catch (_) {
+    curScenes = DEFAULT_SCENES;
+  }
+
+  prevVoMap = {};
+  if (prevV && prevV.vo) {
+    try {
+      const pvo = await fetch(prevV.vo).then(r => r.json());
+      pvo.forEach(x => prevVoMap[x.id] = x);
+    } catch (_) {}
+  }
+  const chgCount = curScenes.filter(s => prevVoMap[s.id] && (prevVoMap[s.id].text !== s.text || prevVoMap[s.id].visual !== s.visual)).length;
+  if (chgCount > 0) {
+    $("metaDiffCount").hidden = false;
+    $("metaDiffCount").textContent = `⚡ ${chgCount} scene${chgCount === 1 ? "" : "s"} updated vs ${prevV.id}`;
+    $("tabChanged").hidden = false;
+  } else {
+    $("metaDiffCount").hidden = true;
+    $("tabChanged").hidden = true;
+  }
+  initScenePicker();
+  renderScript();
+  renderList();
+}
+
+function initScenePicker() {
+  $("scenePick").innerHTML = curScenes.map(s => `<option value="${s.id}">${s.id.toUpperCase()} · ${esc(s.label.slice(0, 36))}</option>`).join("");
+  $("scenePick").value = selectedSid;
+  syncStamp();
+}
+
+function syncStamp() {
+  const indep = $("noTc").checked;
+  const s = curScenes.find(x => x.id === selectedSid) || curScenes[0] || {id:"s01", start:0};
+  $("formTc").textContent = indep ? "🌐 GENERAL" : `${s.id.toUpperCase()} · ${fmt(s.start)}`;
+  $("formTc").classList.toggle("indep", indep);
+  $("scenePick").disabled = indep;
+}
+$("noTc").onchange = syncStamp;
+$("scenePick").onchange = e => { selectedSid = e.target.value; $("noTc").checked = false; syncStamp(); };
+
+function pickSceneForFeedback(sid) {
+  selectedSid = sid;
+  $("noTc").checked = false;
+  $("scenePick").value = sid;
+  syncStamp();
+  document.querySelectorAll(".sc-card").forEach(el => el.classList.toggle("active", el.dataset.sid === sid));
+  $("txt").focus();
+}
+
+function renderScript() {
+  const showD = $("showDiff").checked;
+  const list = viewMode === "changed"
+    ? curScenes.filter(s => prevVoMap[s.id] && (prevVoMap[s.id].text !== s.text || prevVoMap[s.id].visual !== s.visual))
+    : curScenes;
+
+  $("scenesView").innerHTML = list.map(s => {
+    const pv = prevVoMap[s.id];
+    const textChanged = pv && pv.text !== s.text;
+    const visChanged = pv && pv.visual !== s.visual;
+    const changed = textChanged || visChanged;
+    const scNotes = notes.filter(n => !n.noTc && n.scene === s.id);
+    return `<div class="sc-card ${changed ? "changed" : ""} ${s.id === selectedSid ? "active" : ""}" id="card-${s.id}" data-sid="${s.id}">
+      <div class="sc-top">
+        <span class="sc-id">${s.id.toUpperCase()}</span>
+        <span class="sc-title">${s.n.toString().padStart(2, "0")} · ${esc(s.label)}</span>
+        <span class="sc-tc">${fmt(s.start)} → ${fmt(s.end)} (${s.dur}s · ${s.words} words)</span>
+        <span class="sc-tag">${s.dark ? "🌑 Dark Cockpit" : "📄 Chart Paper"}</span>
+        ${changed ? '<span class="sc-tag chg">⚡ UPDATED</span>' : ''}
+        <div class="sc-acts">
+          <a class="btn" href="/?v=${encodeURIComponent(VERSION)}#${s.id}" onclick="localStorage.setItem('seekTo','${s.start}')" title="Open at this timecode in Review">▶ Review</a>
+          <button class="btn primary" data-feed="${s.id}">＋ Feedback on ${s.id.toUpperCase()}</button>
+        </div>
+      </div>
+      <div class="sc-onscreen">
+        ${s.kick || s.head ? `<div><b>ON SCREEN:</b> ${esc(s.kick)} ${s.head ? "· <em>" + esc(s.head) + "</em>" : ""}</div>` : ""}
+        ${s.visual ? `<div style="margin-top:4px"><b>VISUAL NOTE:</b> ${esc(s.visual)}</div>` : ""}
+      </div>
+      <div class="sc-vo">“${esc(s.text)}”</div>
+      ${showD && textChanged ? diffText(pv.text, s.text) : ""}
+      ${showD && visChanged && !textChanged ? `<div class="sc-diff"><b>Visual updated from:</b> <del>${esc(pv.visual)}</del></div>` : ""}
+      ${scNotes.length ? `<div class="sc-notes">${scNotes.map(n => `<div class="sc-note-chip"><span><b>${catIcon[n.cat] || ""} ${n.cat.toUpperCase()} (${prioLabel[n.prio]}):</b> ${esc(n.text)}</span></div>`).join("")}</div>` : ""}
+    </div>`;
+  }).join("");
+
+  $("readView").innerHTML = curScenes.map(s => {
+    const pv = prevVoMap[s.id];
+    const changed = pv && pv.text !== s.text;
+    return `<div class="read-p ${changed ? "changed" : ""}" data-sid="${s.id}" title="Click to leave feedback on ${s.id.toUpperCase()}">
+      <div class="r-head"><span><b>${s.id.toUpperCase()} · ${esc(s.label)}</b> (${fmt(s.start)} · ${s.words}w)</span><span>${changed ? "⚡ UPDATED · " : ""}＋ Click to comment</span></div>
+      <div>${esc(s.text)}</div>
+    </div>`;
+  }).join("");
+
+  $("scenesView").querySelectorAll("[data-feed]").forEach(b => b.onclick = e => { e.stopPropagation(); pickSceneForFeedback(b.dataset.feed); });
+  $("readView").querySelectorAll(".read-p").forEach(p => p.onclick = () => pickSceneForFeedback(p.dataset.sid));
+}
+
+$("showDiff").onchange = renderScript;
+$("tabScenes").onclick = () => { viewMode = "scenes"; $("tabScenes").classList.add("on"); $("tabRead").classList.remove("on"); $("tabChanged").classList.remove("on"); $("scenesView").hidden = false; $("readView").hidden = true; renderScript(); };
+$("tabRead").onclick = () => { viewMode = "read"; $("tabRead").classList.add("on"); $("tabScenes").classList.remove("on"); $("tabChanged").classList.remove("on"); $("scenesView").hidden = true; $("readView").hidden = false; renderScript(); };
+$("tabChanged").onclick = () => { viewMode = "changed"; $("tabChanged").classList.add("on"); $("tabScenes").classList.remove("on"); $("tabRead").classList.remove("on"); $("scenesView").hidden = false; $("readView").hidden = true; renderScript(); };
+
+function save() { localStorage.setItem(KEY, JSON.stringify(notes)); }
+function saveNote() {
+  const text = $("txt").value.trim();
+  if (!text) { $("txt").focus(); return; }
+  const noTc = $("noTc").checked;
+  const s = curScenes.find(x => x.id === selectedSid) || curScenes[0] || {id:"s01", label:"", start:0};
+  const entry = {
+    noTc,
+    t: noTc ? null : +s.start.toFixed(2),
+    scene: noTc ? "all" : s.id,
+    sceneLabel: noTc ? "General (timecode-independent)" : s.label,
+    cat: $("cat").value,
+    prio: $("prio").value,
+    text
+  };
+  if (editingId) {
+    const n = notes.find(x => x.id === editingId);
+    if (n) Object.assign(n, entry);
+    editingId = null; $("cancelBtn").hidden = true; $("saveBtn").textContent = "＋ Add script feedback";
+    toast("Feedback updated");
+  } else {
+    notes.push(Object.assign({id: Date.now().toString(36), created: new Date().toISOString()}, entry));
+    toast(noTc ? "General feedback added" : `Feedback added on ${s.id.toUpperCase()}`);
+  }
+  $("txt").value = ""; $("noTc").checked = false; save(); renderList(); renderScript(); syncStamp();
+}
+$("saveBtn").onclick = saveNote;
+$("cancelBtn").onclick = () => { editingId = null; $("txt").value = ""; $("noTc").checked = false; $("cancelBtn").hidden = true; $("saveBtn").textContent = "＋ Add script feedback"; syncStamp(); };
+$("txt").addEventListener("keydown", e => { if (e.key === "Enter" && (e.metaKey || e.ctrlKey)) { e.preventDefault(); saveNote(); } });
+
+function renderList() {
+  notes.sort((a, b) => (a.noTc ? -1 : (a.t || 0)) - (b.noTc ? -1 : (b.t || 0)));
+  $("count").textContent = notes.length + (notes.length === 1 ? " NOTE" : " NOTES");
+  const list = $("list");
+  if (!notes.length) {
+    list.innerHTML = '<div class="empty">No feedback notes yet.<br>Click <b>＋ Feedback on SNN</b> on any scene (or tick <b>🌐 General</b>), type your script or visual change, and press <b>⌘/Ctrl+Enter</b>.<br><br>Notes sync automatically with the <b>📝 Review</b> player.</div>';
+    return;
+  }
+  list.innerHTML = notes.map(n => `<div class="note c-${n.cat}" data-id="${n.id}">
+    <div class="meta"><span class="t">${n.noTc ? "🌐 GENERAL" : fmt(n.t)}</span><span>${(n.scene || "ALL").toUpperCase()}</span><span class="cat">${catIcon[n.cat] || ""} ${n.cat}</span><span class="cat">${prioLabel[n.prio] || ""}</span>
+    <span class="x"><button data-act="edit" title="Edit">✎</button><button data-act="del" title="Delete">✕</button></span></div>
+    <div class="txt">${esc(n.text)}</div></div>`).join("");
+}
+
+$("list").addEventListener("click", e => {
+  const card = e.target.closest(".note"); if (!card) return;
+  const n = notes.find(x => x.id === card.dataset.id); if (!n) return;
+  const act = e.target.dataset.act;
+  if (act === "del") { notes = notes.filter(x => x !== n); save(); renderList(); renderScript(); toast("Deleted"); return; }
+  if (act === "edit") {
+    editingId = n.id; $("noTc").checked = !!n.noTc; if (!n.noTc && n.scene) selectedSid = n.scene;
+    $("scenePick").value = selectedSid; syncStamp(); $("cat").value = n.cat; $("prio").value = n.prio; $("txt").value = n.text;
+    $("cancelBtn").hidden = false; $("saveBtn").textContent = "✔ Update feedback"; $("txt").focus(); return;
+  }
+  if (!n.noTc && n.scene) {
+    const el = document.getElementById("card-" + n.scene);
+    if (el) el.scrollIntoView({behavior: "smooth", block: "center"});
+    pickSceneForFeedback(n.scene);
+  }
+});
+
+function toMarkdown() {
+  const linesMap = {}; curScenes.forEach(s => linesMap[s.id] = s.text);
+  const out = [`## Feedback on ${VERSION} (${notes.length} notes)`, ""];
+  notes.forEach((n, i) => {
+    const loc = n.noTc ? `[GENERAL] ALL` : `[${fmt(n.t)}] ${(n.scene || "?").toUpperCase()}`;
+    out.push(`${i + 1}. **${loc} · ${n.cat} · ${prioLabel[n.prio]}**: ${n.text.replace(/\n+/g, " / ")}`);
+    if (!n.noTc) { const line = linesMap[n.scene]; if (line) out.push(`   > scene line: "${line.slice(0, 140)}${line.length > 140 ? "…" : ""}"`); }
+  });
+  return out.join("\n");
+}
+
+async function copyText(t, msg) {
+  try { await navigator.clipboard.writeText(t); }
+  catch { const ta = document.createElement("textarea"); ta.value = t; document.body.appendChild(ta); ta.select(); document.execCommand("copy"); ta.remove(); }
+  toast(msg);
+}
+$("copyBtn").onclick = () => {
+  if (!notes.length) return toast("No notes yet");
+  copyText(toMarkdown(), "Feedback copied: paste it in the chat");
+};
+$("copyPromptBtn").onclick = () => {
+  if (!V || !V.stages) return copyText(toMarkdown(), "Copied");
+  const s = V.stages.find(x => x.n === V.stage) || V.stages[0];
+  const m = (V.current || "").match(/^(.*?)(\d+)$/);
+  const next = m ? m[1] + (+m[2] + 1) : V.current + "-next";
+  const own = notes.length ? toMarkdown() : "[no notes]";
+  const p = (s.prompt || "").replaceAll("{current}", V.current).replaceAll("{next}", next).replaceAll("{site}", V.site || location.origin + "/").replaceAll("{notes}", own);
+  copyText(p, "Stage prompt + notes copied");
+};
+$("dlBtn").onclick = () => {
+  const blob = new Blob([JSON.stringify({version: VERSION, exported: new Date().toISOString(), notes}, null, 2)], {type: "application/json"});
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = `script-feedback-${VERSION}.json`; a.click(); URL.revokeObjectURL(a.href);
+};
+$("clearBtn").onclick = () => {
+  if (!notes.length) return;
+  if ($("clearBtn").dataset.armed) { notes = []; save(); renderList(); renderScript(); delete $("clearBtn").dataset.armed; $("clearBtn").textContent = "Clear"; toast("Cleared"); }
+  else { $("clearBtn").dataset.armed = 1; $("clearBtn").textContent = "Confirm?"; setTimeout(() => { delete $("clearBtn").dataset.armed; $("clearBtn").textContent = "Clear"; }, 2500); }
+};
+</script>
+</body>
+</html>

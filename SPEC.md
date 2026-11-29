@@ -11,7 +11,8 @@
 
 | Version | Date | Runtime | What changed |
 |---|---|---|---|
-| **draft-v1** | 2026-11-29 | ~5:15 (315 s) | Initial draft: 16 scenes, Kokoro voiceover, HyperFrames chart-paper & cockpit composition, full data sourcing and review tools. |
+| **draft-v2** | 2026-11-29 | 6:09 (369.4 s) | Applied 5 creator notes + script page: S03 creator photo (`assets/rifat erdem sahin.jpeg`), S08 Skool courses banner, S16 Skool CTA (`https://www.skool.com/delivery-pilot-8938`), JKL + Space playback controls, timecode-independent note option, and interactive `/script.html` page in top menu. |
+| **draft-v1** | 2026-11-29 | 6:07 (367.7 s) | Initial draft: 16 scenes, Kokoro voiceover, HyperFrames chart-paper & cockpit composition, full data sourcing and review tools. |
 
 ---
 

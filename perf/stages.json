@@ -32,11 +32,27 @@
       "Kokoro voice (16 scenes)": 115,
       "Draft render (6:07 1080p)": 125
      }
+    },
+    {
+     "id": "draft-v2",
+     "start": "2026-11-29T10:14:28",
+     "end": "2026-11-29T11:00:01",
+     "what": "5 review notes + interactive /script.html page: S03 creator photo, S08 Skool banner, S16 Skool CTA, JKL + Space playback controls, timecode-independent note option, re-voice s03 + s16, render draft-v2.mp4 (6:09)",
+     "machine": {
+      "Kokoro re-voice (s03, s16)": 18,
+      "Snapshots + QA check": 22,
+      "Draft render (6:09 1080p)": 131
+     }
     }
    ]
   }
  ],
- "review_waits": [],
+ "review_waits": [
+  {
+   "after": "draft-v1",
+   "minutes": 25
+  }
+ ],
  "origin": {
   "repo": "rifaterdemsahin/work-and-meaning",
   "repo_created": "2026-11-29T09:24:41",

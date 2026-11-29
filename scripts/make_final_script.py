@@ -9,12 +9,14 @@ start = {s["id"]: s["start"] for s in sc["scenes"]}
 def tc(t): return f"{int(t//60):02d}:{t%60:04.1f}"
 def strip(s): return html.unescape(re.sub(r"<[^>]+>", "", s)).strip()
 words = sum(len(v["text"].split()) for v in vo)
+_vers = json.load(open(root / "versions.json")) if (root / "versions.json").exists() else {"current": "draft-v1"}
+cur_ver = _vers.get("current", "draft-v1")
 _e = json.load(open(root / "assets/vo.engine.json")) if (root / "assets/vo.engine.json").exists() else {"engine": "kokoro", "voice": "bm_george"}
 eng = f"{_e['engine']} · {_e['voice']}"
 out = [
  "# 🎙️ FINAL SCRIPT: Why 2027 Will Break Traditional Careers | Tony Robbins Explainer",
  "",
- f"**Version:** draft-v1 · **Runtime:** {tc(sc['total'])} · **Scenes:** {len(vo)} · **Narration:** {words} words · **Voice:** {eng}",
+ f"**Version:** {cur_ver} · **Runtime:** {tc(sc['total'])} · **Scenes:** {len(vo)} · **Narration:** {words} words · **Voice:** {eng}",
  "",
  "**Based on:** Tony Robbins on The Diary of A CEO, via the clip https://youtu.be/wc6-X5Z4hpk, expanded with verified context. Style and process: [MASTER_SPEC.md](MASTER_SPEC.md) · sources: [SPEC.md](SPEC.md).",
  "",

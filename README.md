@@ -4,10 +4,11 @@
 |---|---|
 | 📝 **Review + versions (local preview)** | [http://localhost:31000/](http://localhost:31000/) · [review.html](http://localhost:31000/review.html) |
 | ▶️ **Player** | [http://localhost:31000/player.html](http://localhost:31000/player.html) |
-| 🎬 **Draft MP4** | [renders/draft-v1.mp4](http://localhost:31000/renders/draft-v1.mp4) |
+| 🎙️ **Interactive Script & Diff** | [http://localhost:31000/script.html](http://localhost:31000/script.html) · [FINAL_SCRIPT.md](FINAL_SCRIPT.md) |
+| 🎬 **Draft MP4s** | [renders/draft-v2.mp4](http://localhost:31000/renders/draft-v2.mp4) (`6:09`, latest) · [renders/draft-v1.mp4](http://localhost:31000/renders/draft-v1.mp4) (`6:07`) |
 | 📺 **Source Video** | [Why 2027 Will Break Traditional Careers \| Tony Robbins](https://youtu.be/wc6-X5Z4hpk) |
-| 🧭 **Master Spec** | [MASTER_SPEC.md](https://github.com/rifaterdemsahin/transformers/blob/main/MASTER_SPEC.md) |
-| 📐 **Video Spec** | [SPEC.md](SPEC.md) · 🎙️ [FINAL_SCRIPT.md](FINAL_SCRIPT.md) · 📝 [FEEDBACK.md](FEEDBACK.md) |
+| 🧭 **Master Spec** | [MASTER_SPEC.md](MASTER_SPEC.md) |
+| 📐 **Video Spec** | [SPEC.md](SPEC.md) · 📝 [FEEDBACK.md](FEEDBACK.md) |
 | 📊 **Pipeline & Claims** | [pipeline.html](http://localhost:31000/pipeline.html) · [claims.html](http://localhost:31000/claims.html) · [cost.html](http://localhost:31000/cost.html) |
 
 ---
