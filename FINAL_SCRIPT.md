@@ -1,6 +1,6 @@
 # 🎙️ FINAL SCRIPT: Why 2027 Will Break Traditional Careers | Tony Robbins Explainer
 
-**Version:** draft-v3 · **Runtime:** 05:07.6 · **Scenes:** 16 · **Narration:** 674 words · **Voice:** elevenlabs · George
+**Version:** final · **Runtime:** 05:07.6 · **Scenes:** 16 · **Narration:** 674 words · **Voice:** elevenlabs · George
 
 **Based on:** Tony Robbins on The Diary of A CEO, via the clip https://youtu.be/wc6-X5Z4hpk, expanded with verified context. Style and process: [MASTER_SPEC.md](MASTER_SPEC.md) · sources: [SPEC.md](SPEC.md).
 

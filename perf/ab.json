@@ -1,0 +1,41 @@
+{
+ "video_id": "fhD_0bzq58U",
+ "thumbnails": [
+  {
+   "id": "A",
+   "file": "renders/ab/thumb-A.jpg",
+   "angle": "Idea / warning: “The 2027 Career CLIFF.” over the dark night office floor",
+   "hypothesis": "High-contrast 2027 deadline + Tony Robbins hook; strongest curiosity and urgency click",
+   "default": true
+  },
+  {
+   "id": "B",
+   "file": "renders/ab/thumb-B.jpg",
+   "angle": "Number / proof: “36 Months to RETOOL or BREAK.” over the dark studio workstation",
+   "hypothesis": "Concrete 36-month countdown + 8.7M 2008 crash comparison; appeals to analytical viewers"
+  },
+  {
+   "id": "C",
+   "file": "renders/ab/thumb-C.jpg",
+   "angle": "Identity / benefit: “Build AI. Fix AI. Lead It.” over the cockpit above clouds",
+   "hypothesis": "Direct builder call-to-action and Delivery Pilot identity; highest intent for engineers and operators"
+  }
+ ],
+ "titles": [
+  {
+   "id": 1,
+   "title": "Why 2027 Will Break Traditional Careers: Tony Robbins' 4 Survival Rules",
+   "current": true
+  },
+  {
+   "id": 2,
+   "title": "36 Months Before the AI Career Cliff: 4 Rules to Build and Fix It"
+  },
+  {
+   "id": 3,
+   "title": "Jobs Are Meaning, Not Just Paychecks: How to Survive the 2027 AI Shift"
+  }
+ ],
+ "pairings": "Title 1 + Thumbnail A (the 2027 career cliff + 4 survival rules) · Title 2 + Thumbnail B (both anchor the 36-month compression window) · Title 3 + Thumbnail C (meaning/agency paired with the builder cockpit).",
+ "how": "YouTube Studio → Content → the video → Details → A/B testing (Test & Compare: Title and thumbnail) → slot 1 (A + Title 1), slot 2 (B + Title 2), slot 3 (C + Title 3) → Set test → Save. Runs automatically once the scheduled video goes public on 2026-12-03 19:00 UTC."
+}

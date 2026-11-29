@@ -1,6 +1,6 @@
 {
- "current": "draft-v3",
- "stage": 4,
+ "current": "final",
+ "stage": 6,
  "stages": [
   {
    "n": 1,
@@ -52,6 +52,19 @@
   }
  ],
  "versions": [
+  {
+   "id": "final",
+   "date": "2026-11-29",
+   "runtime": "5:08",
+   "mp4": "/renders/final.mp4",
+   "scenes": "/renders/draft-v3.scenes.json",
+   "vo": "/renders/draft-v3.vo.json",
+   "changes": [
+    "Stage 5 & 6 Delivery Render & YouTube Scheduled Release: renders/final.mp4 (96.2 MB, -q delivery)",
+    "Uploaded PRIVATE to YouTube (https://youtu.be/fhD_0bzq58U), scheduled public for 2026-12-03 19:00 UTC (2 days after ClPn5a1IfP8 on 2026-12-01 19:00 UTC)",
+    "Built free A/B test kit: 3 thumbnails (renders/ab/thumb-{A,B,C}.jpg) + 3 alternative titles in perf/ab.json, docs/AB_TEST.md, and /pipeline.html#ab"
+   ]
+  },
   {
    "id": "draft-v3",
    "date": "2026-11-29",

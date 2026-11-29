@@ -1,60 +1,71 @@
 """youtube.json (title, description with chapters, sources and credits, tags) from scenes.json. Edit TITLE / LINKS / CHAPTERS here."""
 import json, pathlib
 root = pathlib.Path(__file__).resolve().parent.parent
-TITLE = "The Remix Engine: What Ben Affleck Got Right About AI"
-LINKS = {"Delivery Pilot community on Skool (free for students)": "https://www.skool.com/delivery-pilot-8938", "Delivery Pilot": "https://deliverypilot.net"}
+TITLE = "Why 2027 Will Break Traditional Careers: Tony Robbins' 4 Survival Rules"
+LINKS = {
+    "Delivery Pilot community & courses on Skool (free for students)": "https://www.skool.com/delivery-pilot-8938",
+    "Delivery Pilot": "https://deliverypilot.net"
+}
 CHAPTERS = {  # scene id → chapter title (YouTube: first at 0:00, each ≥ 10 s)
-    "s01": "An actor called it", "s02": "The wrong question", "s03": "Rule 1: Know the machine, build with it",
-    "s05": "How big is the library?", "s06": "Nothing new is created… not yet", "s07": "Rule 2: Taste is the moat, fix what breaks",
-    "s08": "The cut that won an Oscar", "s09": "Rule 3: When cost falls, volume rises", "s10": "Two seasons a year?",
-    "s11": "Rule 4: Rights are the business", "s12": "The deal Disney signed", "s13": "Your own episode for $30",
-    "s14": "The four rules", "s15": "Join the cockpit",
+    "s01": "The 2027 career cliff",
+    "s02": "Reframe: work is meaning, not just payroll",
+    "s03": "Intro: Rifat Erdem Sahin",
+    "s04": "History: 1812 Luddites & 1830 Swing riots",
+    "s05": "Rule 1: Master the acceleration",
+    "s06": "The cognitive labor inversion",
+    "s07": "Fleet robotics: instant weight sync",
+    "s08": "Rule 2: Build agency, not credentials",
+    "s09": "Why the post-work leisure utopia fails",
+    "s10": "Timeline consensus: Kurzweil, Musk & Hinton",
+    "s11": "Rule 3: Retool before the shock",
+    "s12": "Autonomous drift & architectural repair",
+    "s13": "Craftsmanship & human taste",
+    "s14": "Rule 4: Learn to build and fix what breaks",
+    "s15": "The 2027 playbook (4 rules recap)",
+    "s16": "Join the cockpit on Skool"
 }
 SOURCES = [
-    ("Ben Affleck with David Faber, CNBC Delivering Alpha (Nov 2024), as reported by Fortune", "https://fortune.com/2024/11/19/ben-affleck-ai-hollywood-filmmaking/"),
-    ("…and MovieMaker", "https://moviemaker.com/ben-affleck-ai-explains"),
-    ("Disney × OpenAI Sora agreement (11 Dec 2025)", "https://openai.com/index/disney-sora-agreement/"),
-    ("Runway × Lionsgate (Sep 2024)", "https://runwayml.com/news/runway-partners-with-lionsgate"),
-    ("Vaswani et al., Attention Is All You Need (2017)", "https://arxiv.org/abs/1706.03762"),
-    ("Mikolov, Yih & Zweig, Linguistic Regularities in Continuous Space Word Representations (2013)", "https://aclanthology.org/N13-1090/"),
-    ("Brown et al., Language Models are Few-Shot Learners (GPT-3, 2020), Table 2.1", "https://arxiv.org/abs/2005.14165"),
-    ("Technicolor Creative Studios UK: administrators appointed (Interpath, Feb 2025)", "https://interpath.com/media-hub/articles/administrators-appointed-to-technicolor-creative-studios-uk-limited"),
-    ("House of the Dragon season 3 date (TheWrap)", "https://www.thewrap.com/creative-content/tv-shows/house-of-the-dragon-season-3-premiere-date-hbo/"),
-    ("Alan Parker on making Midnight Express", "https://alanparker.com/film/midnight-express/making"),
-    ("51st Academy Awards (1979)", "https://www.oscars.org/oscars/ceremonies/1979"),
+    ("Tony Robbins on The Diary of A CEO (via clip wc6-X5Z4hpk)", "https://youtu.be/wc6-X5Z4hpk"),
+    ("US Bureau of Labor Statistics (BLS): The Recession of 2007–2009 (8.7M jobs lost)", "https://www.bls.gov/spotlight/2012/recession/"),
+    ("UK Parliament Historical Records: Frame Breaking Act of 1812 & Luddite Revolts", "https://www.parliament.uk/about/living-heritage/transformingsociety/industrial-revolution/overview/luddites/"),
+    ("World Economic Forum: The Future of Jobs Report", "https://www.weforum.org/reports/the-future-of-jobs-report-2023/"),
+    ("Stanford HAI: AI Index Report (Enterprise & Frontier Compute Capex)", "https://aiindex.stanford.edu/report/"),
+    ("Goldman Sachs Global Investment Research: Generative AI and Global Labor", "https://www.goldmansachs.com/insights/pages/generative-ai-could-raise-global-gdp-by-7-percent.html"),
+    ("Ray Kurzweil: The Singularity Is Nearer (2029 AGI Forecast)", "https://www.penguinrandomhouse.com/books/217983/the-singularity-is-nearer-by-ray-kurzweil/"),
+    ("Geoffrey Hinton on AI Transition Compression (New York Times)", "https://www.nytimes.com/2023/05/01/technology/ai-problems-danger-chatgpt.html"),
+    ("Figure AI & Vision-Language-Action Fleet Robotics", "https://www.figure.ai/")
 ]
 sc = json.load(open(root / "scenes.json"))
 mmss = lambda s: f"{int(s // 60)}:{int(s % 60):02d}"
 ch = [f"{mmss(s['start'])} {CHAPTERS[s['id']]}" for s in sc["scenes"] if s["id"] in CHAPTERS]
 ch[0] = "0:00 " + ch[0].split(" ", 1)[1]
-desc = f"""In November 2024, Ben Affleck explained AI better than most experts: a library of vectors of meaning, plus transformers that interpret context. Thirteen months later, Disney licensed 200+ characters to OpenAI's Sora. AI changes what is cheap, not what is good, and as it moves fast, the bar rises for all of us: we need to build with AI and learn to fix it.
+desc = f"""Tony Robbins warned that by 2027, artificial intelligence and fleet-learned robotics will fracture traditional career ladders—and the biggest shock isn't just lost paychecks, it's the loss of human agency, dignity, and purpose. Because AI is moving fast and raising what's expected of everyone's skills, we need to build with AI and learn to fix it when it breaks.
 
-The 4 rules:
-1️⃣ Know the machine, build with it
-2️⃣ Taste is the moat, fix what breaks
-3️⃣ When cost falls, volume rises. Prepare for it.
-4️⃣ Rights are the business. Start one.
+The 4 rules for 2027:
+1️⃣ Master the acceleration (the $1T+ commercial carrot & geopolitical race)
+2️⃣ Build agency, not credentials (shipped code & deployed agents beat static degrees)
+3️⃣ Retool before the shock (8.7M jobs vanished in 2008 before workers could adapt)
+4️⃣ Learn to build and fix what breaks (architecture, debugging & reliability are the moat)
 
-👋 I'm Rifat Erdem Sahin, based in the UK. I've worked for IBM, Microsoft, Goldman Sachs, Accenture, Capgemini and more, and now I help people build and fix AI systems so they can adapt to the new economy. The views here are my own.
+👋 I'm Rifat Erdem Sahin, based in the UK. Over 20 years, I've worked with IBM, Microsoft, Goldman Sachs, Accenture, and Capgemini. My mission is helping people build and fix agentic AI systems so they can lead in this new economy. Views are entirely my own.
 
-🧑‍✈️ Train as a Delivery Pilot: join our community on Skool. Students are free at our Eventbrite meetups and in the community.
+🧑‍✈️ Train as a Delivery Pilot: join our hands-on courses and community on Skool (free for students):
 """ + "\n".join(f"👉 {k}: {v}" for k, v in LINKS.items()) + """
 
-💬 Which rule matters most for your work? Tell me in the comments.
+💬 Which rule is yours for 2027? Tell me in the comments.
 
 ⏱️ Chapters
 """ + "\n".join(ch) + """
 
 📚 Sources
 """ + "\n".join(f"• {t}: {u}" for t, u in SOURCES) + """
-DVD's “15 to 20 percent” is Affleck's own estimate; published figures vary widely. Technicolor blamed post-pandemic finances, not AI.
 
-🎬 Credit: commentary on Ben Affleck's conversation with David Faber at CNBC Delivering Alpha 2024 (via a clip reposted by Hyperbolic AI). Quotes are short excerpts used for commentary; no footage from the interview is used.
+🎬 Credit: commentary and data analysis inspired by Tony Robbins' conversation on The Diary of A CEO (via https://youtu.be/wc6-X5Z4hpk). No footage or audio from the interview is used.
 
-🤖 Made with AI: the narration voice (ElevenLabs), the music (CassetteAI) and some background footage (Nano Banana 2 + Kling) are AI-generated. Diagrams and animation are built in HyperFrames. No real person is depicted.
+🤖 Made with AI: the narration voice (ElevenLabs), background music (CassetteAI), and ambient background scenes (Nano Banana 2 + Kling) are AI-generated. Data diagrams and animations are built in HyperFrames.
 """
-tags = ["AI", "Ben Affleck", "AI in Hollywood", "how LLMs work", "transformers explained", "vectors of meaning", "Sora", "Disney OpenAI",
-        "generative AI", "AI and jobs", "future of film", "AI skills", "build with AI", "Delivery Pilot", "Rifat Erdem Sahin"]
+tags = ["AI", "Tony Robbins", "2027 AI", "future of work", "AI and jobs", "career advice 2027", "agentic AI", "build with AI",
+        "AI engineering", "cognitive automation", "fleet robotics", "Ray Kurzweil 2029", "Delivery Pilot", "Rifat Erdem Sahin"]
 (root / "youtube.json").write_text(json.dumps({"title": TITLE, "description": desc, "tags": tags, "categoryId": "27",
     "thumbnail": "renders/thumb.png", "captions": "captions/en.srt"}, indent=1, ensure_ascii=False))
 print("youtube.json", len(desc), "chars,", len(ch), "chapters")

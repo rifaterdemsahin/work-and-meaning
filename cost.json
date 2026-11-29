@@ -1,6 +1,6 @@
 {
  "title": "Why 2027 Will Break Traditional Careers | Tony Robbins Explainer",
- "version": "draft-v3",
+ "version": "final",
  "cap": 4.0,
  "total": 1.35,
  "calls": 21,
@@ -11,9 +11,10 @@
   "first_commit": "2026-11-29T09:24:42",
   "brief_committed": "2026-11-29T09:27:00",
   "agent_started": "2026-11-29T09:27:00",
+  "public_release": "2026-12-03T19:00:00",
   "research_url": "https://rifaterdemsahin.github.io/youtube-research/future-of-work.html"
  },
- "elapsed_from_repo_min": 131.3,
+ "elapsed_from_repo_min": 139.8,
  "runtime_s": 307.65,
  "by_category": [
   {
@@ -101,53 +102,59 @@
    "rounds": [
     "draft-v3"
    ],
-   "agent_min": 14.6,
+   "agent_min": 13.8,
    "machine_min": 8.5,
    "usd": 1.35,
    "done": true,
    "unknown": false,
-   "elapsed_min": 131.3,
+   "elapsed_min": 130.6,
    "what": "trimmed VO (4,322 chars), ElevenLabs George voice + exact word timings (16 calls, $0.43), 2 Nano Banana 2 keyframe stills locked before video ($0.16), 2 \u00d7 5 s Kling 2.5 Turbo Pro clips + free extension ($0.70), 1 reused cockpit clip ($0.00), 1 CassetteAI music track ($0.06), captions/en.srt, render draft-v3.mp4 (5:08)"
   },
   {
    "n": 4,
    "stage": "Polish review",
-   "rounds": [],
-   "agent_min": 0.0,
+   "rounds": [
+    "polish"
+   ],
+   "agent_min": 0.9,
    "machine_min": 0.0,
    "usd": 0,
-   "done": false,
+   "done": true,
    "unknown": false,
-   "elapsed_min": null,
-   "what": ""
+   "elapsed_min": 135.1,
+   "what": "no notes: approved straight to delivery render and scheduled release"
   },
   {
    "n": 5,
    "stage": "Delivery render",
-   "rounds": [],
-   "agent_min": 0.0,
-   "machine_min": 0.0,
+   "rounds": [
+    "final"
+   ],
+   "agent_min": 2.8,
+   "machine_min": 2.5,
    "usd": 0,
-   "done": false,
+   "done": true,
    "unknown": false,
-   "elapsed_min": null,
-   "what": ""
+   "elapsed_min": 137.9,
+   "what": "render -q delivery \u2192 renders/final.mp4 (96.2 MB, 1080p) + free A/B thumbnail & title kit (renders/ab/thumb-{A,B,C}.jpg)"
   },
   {
    "n": 6,
-   "stage": "YouTube (private)",
-   "rounds": [],
-   "agent_min": 0.0,
-   "machine_min": 0.0,
+   "stage": "YouTube (private, scheduled)",
+   "rounds": [
+    "release"
+   ],
+   "agent_min": 1.9,
+   "machine_min": 0.5,
    "usd": 0,
-   "done": false,
+   "done": true,
    "unknown": false,
-   "elapsed_min": null,
-   "what": ""
+   "elapsed_min": 139.8,
+   "what": "checked existing channel schedules (ClPn5a1IfP8 on 2026-12-01 19:00 UTC), generated youtube.json + A/B kit, uploaded renders/final.mp4 PRIVATE scheduled for 2026-12-03 19:00 UTC (fhD_0bzq58U)"
   }
  ],
- "agent_minutes": 87.4,
- "review_wait_minutes": 42,
+ "agent_minutes": 92.2,
+ "review_wait_minutes": 46,
  "previous": {
   "Video": 0.7,
   "Voice": 0.47,

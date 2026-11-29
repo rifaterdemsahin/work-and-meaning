@@ -5,11 +5,13 @@
 | 📝 **Review + versions (local preview)** | [http://localhost:31000/](http://localhost:31000/) · [review.html](http://localhost:31000/review.html) |
 | ▶️ **Player** | [http://localhost:31000/player.html](http://localhost:31000/player.html) |
 | 🎙️ **Interactive Script & Diff** | [http://localhost:31000/script.html](http://localhost:31000/script.html) · [FINAL_SCRIPT.md](FINAL_SCRIPT.md) |
-| 🎬 **Draft MP4s** | [renders/draft-v3.mp4](http://localhost:31000/renders/draft-v3.mp4) (`5:08`, latest paid build) · [renders/draft-v2.mp4](http://localhost:31000/renders/draft-v2.mp4) (`6:09`) · [renders/draft-v1.mp4](http://localhost:31000/renders/draft-v1.mp4) (`6:07`) |
+| 🎬 **Final & Draft MP4s** | [renders/final.mp4](http://localhost:31000/renders/final.mp4) (`5:08`, 96.2 MB delivery) · [renders/draft-v3.mp4](http://localhost:31000/renders/draft-v3.mp4) · [renders/draft-v2.mp4](http://localhost:31000/renders/draft-v2.mp4) · [renders/draft-v1.mp4](http://localhost:31000/renders/draft-v1.mp4) |
+| 📺 **Scheduled YouTube Upload** | [https://youtu.be/fhD_0bzq58U](https://youtu.be/fhD_0bzq58U) · [Studio Edit](https://studio.youtube.com/video/fhD_0bzq58U/edit) · [Studio Claims](https://studio.youtube.com/video/fhD_0bzq58U/claims) (**Scheduled: 2026-12-03 19:00 UTC**) |
+| 🧪 **A/B Test Kit** | [pipeline.html#ab](http://localhost:31000/pipeline.html#ab) · [docs/AB_TEST.md](docs/AB_TEST.md) · [perf/ab.json](perf/ab.json) (`thumb-A.jpg`, `thumb-B.jpg`, `thumb-C.jpg` + 3 titles) |
 | 📺 **Source Video** | [Why 2027 Will Break Traditional Careers \| Tony Robbins](https://youtu.be/wc6-X5Z4hpk) |
 | 🧭 **Master Spec** | [MASTER_SPEC.md](MASTER_SPEC.md) |
 | 📐 **Video Spec** | [SPEC.md](SPEC.md) · 📝 [FEEDBACK.md](FEEDBACK.md) |
-| 📊 **Pipeline & Claims** | [pipeline.html](http://localhost:31000/pipeline.html) · [claims.html](http://localhost:31000/claims.html) · [cost.html](http://localhost:31000/cost.html) |
+| 📊 **Pipeline, Claims & Cost** | [pipeline.html](http://localhost:31000/pipeline.html) · [claims.html](http://localhost:31000/claims.html) · [cost.html](http://localhost:31000/cost.html) (`$1.35 / $4.00`) |
 
 ---
 
@@ -38,8 +40,23 @@ Core message embedded across all stages:
 | **Stage 2: Scripting & Read-through** | ✅ Complete | Authored 16-scene voiceover script (35–60 words/scene, hook in 12s, 4 rules, recap, CTA). | `scripts/vo.json`, [FINAL_SCRIPT.md](FINAL_SCRIPT.md) |
 | **Stage 3: Free Voiceover (Kokoro)** | ✅ Complete | Synthesized voiceover lines with Kokoro TTS (`bm_george`), measured exact scene durations. | `assets/vo-*.wav`, `assets/vo.durations.json` |
 | **Stage 4: Composition & Design System** | ✅ Complete | Built scenes in `scripts/scenes.py` using chart-paper & cockpit design system. | `index.html`, [player.html](player.html), `scenes.json` |
-| **Stage 5: QA & Initial Draft Render** | ✅ Complete | Passed `hyperframes check` (0 errors, 54/54 WCAG AA contrast). Rendered 1080p draft MP4. | [renders/draft-v1.mp4](renders/draft-v1.mp4) (6:07, 39.7 MB) |
-| **Stage 6: Review Suite & Spend Gate** | ✅ Complete | Generated review dashboard, cost tracker ($0 spent), pipeline tracker, and verified in Chrome. | [review.html](review.html), [pipeline.html](pipeline.html), [cost.html](cost.html) |
+| **Stage 5: QA & Initial Draft Render** | ✅ Complete | Passed `hyperframes check` (0 errors, 57/57 WCAG AA contrast). Rendered 1080p draft MP4s (`draft-v1`, `draft-v2`). | [renders/draft-v2.mp4](http://localhost:31000/renders/draft-v2.mp4) |
+| **Stage 6: Paid Build, Delivery & Scheduled Release** | ✅ Complete | Stage 3 Paid Build (`$1.35 / $4.00`), Delivery render (`final.mp4`), A/B test kit (3 thumbnails + 3 titles), and scheduled YouTube release (`fhD_0bzq58U`, **2026-12-03 19:00 UTC**). | [renders/final.mp4](http://localhost:31000/renders/final.mp4), [pipeline.html](http://localhost:31000/pipeline.html), [cost.html](http://localhost:31000/cost.html), [docs/AB_TEST.md](docs/AB_TEST.md) |
+
+---
+
+## 📅 Channel Release Schedule (Rifat Erdem Sahin | Master AI and Build The Future)
+
+Spaced ≥ 2 days apart in the UK evening slot (`19:00 UTC`):
+
+| Video ID | Privacy / State | Uploaded (UTC) | Scheduled Public (`publishAt`) | Title |
+|---|---|---|---|---|
+| **[`fhD_0bzq58U`](https://youtu.be/fhD_0bzq58U)** | ◷ **Private (Scheduled)** | `2026-11-29 11:42:52Z` | **`2026-12-03 19:00:00Z`** | **Why 2027 Will Break Traditional Careers: Tony Robbins' 4 Survival Rules** *(this repo)* |
+| **[`ClPn5a1IfP8`](https://youtu.be/ClPn5a1IfP8)** | ◷ **Private (Scheduled)** | `2026-11-29 07:50:09Z` | **`2026-12-01 19:00:00Z`** | **The Remix Engine: What Ben Affleck Got Right About AI** (`transformers`) |
+| [`mJn4_SS80xc`](https://youtu.be/mJn4_SS80xc) | ✅ Public | `2026-11-28 22:30:45Z` | Live | The 4 New Rules of the AI Economy (`november-2026-last-video`) |
+| [`6aq1oz-cKhQ`](https://youtu.be/6aq1oz-cKhQ) | ✅ Public | `2026-11-23 21:15:20Z` | Live | Reverse Engineer Any Video Into an AI-Ready Template \| Delivery Pilot |
+| [`6alMTPb2Xtk`](https://youtu.be/6alMTPb2Xtk) | ✅ Public | `2026-11-21 11:51:39Z` | Live | Rider, Driver or Pilot? How Junior Devs Ship 10× Faster |
+| [`_tYzckEn6O8`](https://youtu.be/_tYzckEn6O8) | ✅ Public | `2026-11-21 09:36:53Z` | Live | The UK Junior Dev Crash Is a J-Curve (And Here's the Upswing) |
 
 ---
 
