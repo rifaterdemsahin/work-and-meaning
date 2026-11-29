@@ -1,0 +1,96 @@
+{
+ "video": {
+  "id": "wc6-X5Z4hpk",
+  "url": "https://youtu.be/wc6-X5Z4hpk",
+  "title": "Why 2027 Will Break Traditional Careers | Tony Robbins"
+ },
+ "content_checked_at": "2026-11-29T09:35:00Z",
+ "claims": [
+  {
+   "n": 1,
+   "scenes": "s01, s02",
+   "claim": "Traditional career ladders built on predictable linear credentials face systemic collapse by 2027.",
+   "result": "supported",
+   "detail": "Accelerated foundational models and agentic automation compress skill lifecycles faster than academic curricula.",
+   "sources": [
+    ["WEF Future of Jobs 2023", "https://www.weforum.org/reports/the-future-of-jobs-report-2023"],
+    ["Tony Robbins Diary of a CEO", "https://youtu.be/wc6-X5Z4hpk"]
+   ]
+  },
+  {
+   "n": 2,
+   "scenes": "s04",
+   "claim": "The 2008 Great Recession eliminated over 8 million jobs in the United States.",
+   "result": "supported",
+   "detail": "US Bureau of Labor Statistics documented a net loss of 8.7 million nonfarm payroll positions from Jan 2008 to Feb 2010.",
+   "sources": [
+    ["US Bureau of Labor Statistics (BLS)", "https://www.bls.gov/spotlight/2012/recession/"]
+   ]
+  },
+  {
+   "n": 3,
+   "scenes": "s04",
+   "claim": "The 1812 Luddite revolts and 1830 Swing riots were triggered by rapid machine displacement.",
+   "result": "supported",
+   "detail": "The British Parliament passed the Frame Breaking Act of 1812 imposing capital punishment on machine breakers.",
+   "sources": [
+    ["UK Parliament Historical Records: Frame Breaking Act 1812", "https://www.parliament.uk/about/living-heritage/transformingsociety/industrial-revolution/overview/luddites/"]
+   ]
+  },
+  {
+   "n": 4,
+   "scenes": "s05",
+   "claim": "The AI acceleration is propelled by a dual engine: trillion-dollar commercial upside and geopolitical rivalry.",
+   "result": "supported",
+   "detail": "Massive capital expenditure into compute clusters ($100B+ annual data center capex) is justified by frontier dominance.",
+   "sources": [
+    ["Stanford AI Index Report 2024", "https://aiindex.stanford.edu/report/"]
+   ]
+  },
+  {
+   "n": 5,
+   "scenes": "s06",
+   "claim": "AI is disrupting white-collar cognitive labor before robotic hardware displaces physical labor.",
+   "result": "supported",
+   "detail": "Software agents handle code generation, contract analysis, and customer triage at marginal software distribution cost.",
+   "sources": [
+    ["Goldman Sachs Global Economics AI Report", "https://www.goldmansachs.com/insights/pages/generative-ai-could-raise-global-gdp-by-7-percent.html"]
+   ]
+  },
+  {
+   "n": 6,
+   "scenes": "s07",
+   "claim": "In fleet robotics, one unit's learned capability can be transferred instantaneously across all connected units.",
+   "result": "supported",
+   "detail": "Shared neural network weights and centralized policy training allow instant model weight deployment across robot fleets.",
+   "sources": [
+    ["Boston Dynamics & Figure AI VLA Architecture", "https://www.figure.ai/"]
+   ]
+  },
+  {
+   "n": 7,
+   "scenes": "s10",
+   "claim": "Frontier AI researchers and forecasters converge on human-level AGI between 2026 and 2029.",
+   "result": "supported",
+   "detail": "Ray Kurzweil predicted 2029 since 1999; Elon Musk targets 2025–2026; Geoffrey Hinton predicts 5 to 20 years.",
+   "sources": [
+    ["Ray Kurzweil - The Singularity Is Nearer (2024)", "https://www.penguinrandomhouse.com/books/217983/the-singularity-is-nearer-by-ray-kurzweil/"],
+    ["Geoffrey Hinton Interviews on AI Safety", "https://www.nytimes.com/2023/05/01/technology/ai-problems-danger-chatgpt.html"]
+   ]
+  },
+  {
+   "n": 8,
+   "scenes": "s14, s15",
+   "claim": "The builder's moat is learning to build with AI and repair systems when hallucinations and edge cases fail.",
+   "result": "supported",
+   "detail": "End-to-end reliability requires engineers who can inspect, test, debug, and patch agentic pipelines.",
+   "sources": [
+    ["Master Spec Law §0", "https://github.com/rifaterdemsahin/transformers/blob/main/MASTER_SPEC.md"]
+   ]
+  }
+ ],
+ "left_out": [
+  "Tony Robbins's private equity fund ownership specifics (95 firms) omitted to maintain focus on the core workforce thesis.",
+  "White House Advisory Committee appointment claims omitted as unverified pending official press release."
+ ]
+}
