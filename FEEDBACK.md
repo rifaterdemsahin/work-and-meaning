@@ -37,3 +37,12 @@ Carried-over rules and review rounds for the video. Process: [MASTER_SPEC.md](MA
 4. **[04:13.8] S12 · other · SHOULD**: Space bar should start and stop play in the player and review tool, and add to `MASTER_SPEC.md` → **Done**: fixed `Space` in both `review.html` and `player.template.html` (works even when the `<video>` or a button has focus) and documented in `MASTER_SPEC.md`.
 5. **[05:56.3] S16 · visual · SHOULD**: Update CTA to Skool (`https://www.skool.com/delivery-pilot-8938`) instead of GitHub, plus timecode-independent note option in the review tool → **Done**: updated `s16` visual and voiceover to `https://www.skool.com/delivery-pilot-8938`, and added `🌐 No timecode` checkbox (`G` shortcut) in `review.html`.
 6. **[Additional] Top Menu Script Page (`/script.html`)**: Added `🎙️ Script` (`/script.html`) to the top navigation bar across all pages (`review.html`, `player.html`, `script.html`, `pipeline.html`, `claims.html`, `cost.html`), showing the latest version, what changed, scene-level word diffs against the previous draft, clean read-through mode, and a synced feedback panel.
+
+### Draft v3 (2026-11-29) — Stage 3 Paid Build ($1.35 of $4.00 cap)
+
+- **Narration trimmed before TTS:** Compressed from 5,295 chars (792 words) to **4,322 chars (674 words)** across 16 scenes (saving ~18% on TTS and tightening pacing from 6:09 to 5:08).
+- **ElevenLabs Voice (`George`):** 16 calls (`$0.43`), with exact character/word timestamps (`assets/vo-NN.words.json`) driving `WORD_CUES` in `scripts/scenes.py` and `captions/en.srt`.
+- **Keyframes locked before video:** Generated 2 stills (`assets/media/s01.png`, `assets/media/s09.png`) with `fal-ai/nano-banana-2` (`$0.16`), visually verified for zero text/artifacts, then animated into 2 × 5 s clips with `fal-ai/kling-video/v2.5-turbo/pro/image-to-video` (`$0.70`) and extended to scene length (`19.1s`, `20.2s`) for free (`--extend`).
+- **Hero clip reuse:** Reused cockpit above clouds at dusk on `s16` CTA close from `november-2026-last-video` (`$0.00`, saved `$0.78`).
+- **Single music track:** Generated one 180 s documentary underscore with `cassetteai/music-generator` (`$0.06`), looped with a 6 s crossfade and side-chain ducked under the voice (`assets/music.mp3`, 305.0 s).
+- **Output:** `renders/draft-v3.mp4` (`5:07.65`, 307.65 s). Waiting for Stage 4 polish review.

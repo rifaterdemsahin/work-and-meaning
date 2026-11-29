@@ -54,8 +54,26 @@
      "id": "gate",
      "start": "2026-11-29T11:01:40",
      "end": "2026-11-29T11:04:00",
-     "what": "loaded fal-key-liquidation from Key Vault into session-only env file, verified live fal.ai pricing API, estimated Stage 3 paid build at $1.45 (under $4.00 cap)",
+     "what": "loaded fal key into session-only env file, verified live fal.ai pricing API, estimated Stage 3 paid build under $4.00 cap",
      "machine": {}
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "name": "Paid build",
+   "rounds": [
+    {
+     "id": "draft-v3",
+     "start": "2026-11-29T11:21:24",
+     "end": "2026-11-29T11:36:00",
+     "what": "trimmed VO (4,322 chars), ElevenLabs George voice + exact word timings (16 calls, $0.43), 2 Nano Banana 2 keyframe stills locked before video ($0.16), 2 × 5 s Kling 2.5 Turbo Pro clips + free extension ($0.70), 1 reused cockpit clip ($0.00), 1 CassetteAI music track ($0.06), captions/en.srt, render draft-v3.mp4 (5:08)",
+     "machine": {
+      "ElevenLabs voice (16 calls)": 65,
+      "Stills + music (3 calls)": 42,
+      "Kling clips + extension": 295,
+      "Draft v3 render (5:08 1080p)": 108
+     }
     }
    ]
   }
@@ -64,6 +82,10 @@
   {
    "after": "draft-v1",
    "minutes": 25
+  },
+  {
+   "after": "draft-v2",
+   "minutes": 17
   }
  ],
  "origin": {

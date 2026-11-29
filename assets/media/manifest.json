@@ -1,0 +1,21 @@
+{
+ "s01": {
+  "image_model": "fal-ai/nano-banana-2",
+  "image_prompt": "cinematic wide photograph of a modern glass skyscraper office floor at night, rows of empty ergonomic desks with glowing teal and burnt-orange data charts on ultra-wide monitors, deep navy shadows, moody atmospheric lighting, calm and serious documentary still, 16:9, no people, no text, no logos",
+  "image_url": "https://v3b.fal.media/files/b/0ab4678d/kYatIFYYOswrKQ9qikzpy_6zrevz6S.png",
+  "video_model": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+  "video_prompt": "very slow smooth camera push forward down the dark office aisle, monitor light reflecting softly on the glass and desks, calm cinematic motion, no people",
+  "seconds": "5"
+ },
+ "s09": {
+  "image_model": "fal-ai/nano-banana-2",
+  "image_prompt": "cinematic photograph of an empty dark studio room at night illuminated by a single glowing ultra-wide monitor and a warm amber desk lamp, an empty chair facing the screen, deep navy shadows with subtle teal rim lighting, quiet contemplative documentary still, 16:9, no people, no text, no logos",
+  "image_url": "https://v3b.fal.media/files/b/0ab4678f/AwRTlPuxpL9_EhOOFhBeb_KEBBEyYS.png",
+  "video_model": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+  "video_prompt": "slow gentle camera drift toward the glowing desk and empty chair, soft light flicker on the desk surface, calm atmospheric motion, no people",
+  "seconds": "5"
+ },
+ "s16": {
+  "reused_from": "../november-2026-last-video/assets/media/s09.mp4"
+ }
+}

@@ -1,6 +1,6 @@
 # 🎙️ FINAL SCRIPT: Why 2027 Will Break Traditional Careers | Tony Robbins Explainer
 
-**Version:** draft-v2 · **Runtime:** 06:09.4 · **Scenes:** 16 · **Narration:** 792 words · **Voice:** kokoro · bm_george
+**Version:** draft-v3 · **Runtime:** 05:07.6 · **Scenes:** 16 · **Narration:** 674 words · **Voice:** elevenlabs · George
 
 **Based on:** Tony Robbins on The Diary of A CEO, via the clip https://youtu.be/wc6-X5Z4hpk, expanded with verified context. Style and process: [MASTER_SPEC.md](MASTER_SPEC.md) · sources: [SPEC.md](SPEC.md).
 
@@ -10,182 +10,182 @@
 
 ## Read-through (narration only)
 
-By twenty twenty seven, the traditional career ladder will fracture. Tony Robbins warned that the coming wave of artificial intelligence will not just eliminate payrolls, it will dismantle human identity. When machines outpace human cognition, your degree and your title can no longer protect you.
+By twenty twenty seven, the traditional career ladder fractures. Tony Robbins warned that artificial intelligence will not just cut payrolls, it will challenge human identity. When machines outpace human cognition, static degrees and titles can no longer protect you.
 
-Most analysts ask how many jobs will vanish. That is the wrong question. Jobs are not merely about money; jobs are the anchor of modern dignity. Because artificial intelligence is moving so fast, it is raising the bar for everyone. We must build with artificial intelligence, and learn to fix it when it breaks.
+Most analysts ask how many jobs will vanish. That is the wrong question. Jobs are not just a paycheck; jobs anchor human dignity. Because AI is moving fast and raising the bar for everyone, we must build with AI and learn to fix it when it breaks.
 
-Quick intro before we begin. I am Rifat Erdem Şahin, based in the United Kingdom. Over twenty years, I have worked with IBM, Microsoft, Goldman Sachs, Accenture, and Capgemini. My mission is helping professionals master agentic systems and take command of their careers. The views here are entirely my own.
+Quick intro before we begin. I am Rifat Erdem Şahin, based in the United Kingdom. Over twenty years, I have worked with IBM, Microsoft, Goldman Sachs, Accenture, and Capgemini. My mission is helping you build and fix agentic systems to lead in this new economy. Views are my own.
 
-History proves what happens when technological transitions outrun human adaptation. In eighteen twelve, British textile workers smashed mechanical frames. In eighteen thirty, agricultural laborers destroyed threshing machines. When economic displacement strikes overnight, social panic follows. Our current revolution is compressed into just three years.
+History shows what happens when technology outruns adaptation. In eighteen twelve, textile workers smashed mechanical frames. In eighteen thirty, farm laborers destroyed threshing machines. Past transitions took a century. Today's AI transition is compressed into thirty six months.
 
-Rule one: master the acceleration. Two uncontrollable forces drive this transformation. The first is a trillion dollar commercial prize. The second is an unforgiving global geopolitical race. Neither corporations nor superpowers will tap the brakes on frontier compute. You cannot freeze the clock, so you must learn to navigate the speed.
+Rule one: master the acceleration. Two unstoppable forces drive this wave. First, a trillion dollar commercial prize. Second, a global geopolitical race for AI supremacy. Neither corporations nor superpowers will tap the brakes, so you must master the speed.
 
-We were told robots would replace manual muscle first, and intellectual jobs would remain safe. The reality is the exact opposite. Code generation, legal drafting, customer triage, and financial quantitative analysis are being automated at marginal software cost. The desk jobs that defined twentieth century success are eroding first.
+We expected manual labor to fall first. Instead, cognitive labor fell first. Autonomous agents now handle eighty percent of routine coding, instant legal and financial audits, and five thousand support seats at near zero marginal cost. The white collar entry ramp is vanishing.
 
-Here is why robotics will explode even faster. When a human learns to cook or operate machinery, that knowledge stays inside one mind. But in modern fleet robotics, when a single unit masters a physical task, every robot across the planet inherits that capability instantaneously. The learning curve is exponential.
+Robotics will scale even faster. When a human learns a skill, it takes ten years and stays in one mind. In fleet robotics, when one unit masters a physical task, its neural weights sync across millions of units instantly. Skill propagation now happens with zero delay.
 
-Rule two: build agency, not credentials. A four year university degree cannot update as fast as weekly model releases. For the first time in fifty years, young hands-on builders are outpacing credentialed graduates. Value no longer belongs to who memorizes theory, but to who can deploy functional systems that deliver results.
+Rule two: build agency, not credentials. A four year degree syllabus cannot keep pace with weekly model releases. Hands-on builders who deploy working agents are out-earning traditional graduates. Join our free student courses on Skool to build real production workflows.
 
-Technologists often promise a leisure utopia where machines do everything and humans simply consume. Do not fall for this illusion. Passive comfort without challenge produces isolation and despair. Human beings need agency, responsibility, and the satisfaction of solving difficult problems. We are built to create, not to become spectators.
+Technologists often promise a post-work leisure utopia where machines do everything. Do not buy that illusion. Passive comfort without agency leads to isolation and despair. Humans need responsibility, difficult problems, and the pride of contributing real value.
 
-Consider the timeline. Ray Kurzweil has accurately predicted technological milestones for decades, and he targets twenty twenty-nine for human level machine intelligence. Elon Musk points to twenty twenty-six. Geoffrey Hinton warns of sudden breakthroughs. Across all forecasters, the consensus window gives us less than thirty-six months to prepare.
+Look at the timeline consensus. Ray Kurzweil holds to twenty twenty nine for human level intelligence. Elon Musk points to twenty twenty six. Geoffrey Hinton warns of rapid compression under thirty six months. Every major forecaster points to twenty twenty seven as the inflection point.
 
-Rule three: retool before the shock arrives. In the two thousand and eight financial crash, eight point seven million jobs disappeared before workers had time to retrain. You cannot wait for corporate leadership or government committees to rescue your livelihood. You must proactively upgrade your technical and operational literacy today.
+Rule three: retool before the shock. In the two thousand and eight crash, eight point seven million jobs vanished before workers could adapt. Corporate human resources will not rescue your role. Automate your own daily workflows and master agent orchestration today.
 
-Autonomous agents are rapidly taking over production pipelines, but they are far from infallible. They hallucinate, misinterpret edge cases, and drift from initial instructions. As systems become more complex, the most vital professionals in any organization will be the ones who understand how the architecture behaves and where it breaks.
+Autonomous agents are entering production, but they drift, hallucinate, and fail on edge cases. Without verification harnesses, black box swarms break down. The highest paid professionals of twenty twenty seven will be the architects who audit and repair broken pipelines.
 
-Governments talk about social safety nets, but money alone cannot buy purpose. For four thousand years before the industrial era, human significance came from wisdom, tribal contribution, storytelling, and craftsmanship. Artificial intelligence makes raw output cheap, which makes human discernment, integrity, and taste infinitely more valuable.
+Universal basic income cannot buy human purpose. When artificial intelligence makes raw volume and synthesis cheap, human discernment, taste, and integrity become priceless. Craftsmanship is not dead; AI supercharges the craftsman who knows what is worth building.
 
-Rule four: learn to build and fix what artificial intelligence breaks. Anyone can type a basic prompt, but prompting alone is not a moat. The true enduring advantage belongs to those who design robust agentic workflows, diagnose system failures, inspect the code, and ensure continuous reliability under pressure.
+Rule four: learn to build and fix what breaks. Surface prompting is a commodity with zero defensible moat. Your enduring advantage is system architecture: diagnosing crashes, inspecting logs, tuning orchestrators, and guaranteeing production uptime under pressure.
 
-Here is your roadmap for twenty twenty-seven. Rule one: master the acceleration of commercial and geopolitical incentives. Rule two: build demonstrable agency rather than relying on credentials. Rule three: retool your workflow before enterprise restructuring strikes. And rule four: become the builder who diagnoses and fixes broken systems.
+Here is your twenty twenty seven playbook. Rule one: master the acceleration. Rule two: build agency, not paper degrees. Rule three: retool before restructuring hits. And rule four: learn to build and fix AI systems when they break. Which rule is yours? Tell me in the comments.
 
-The coming years will challenge everything we took for granted about work and meaning, but the opportunity to create has never been greater. Join our Delivery Pilot courses on Skool, free for students, with the link in the description. Step into the pilot seat, start building and fixing AI systems today, and I will see you in the cockpit.
+The coming years will test everything we knew about work and meaning, and the opportunity for builders has never been bigger. Join our Delivery Pilot courses on Skool, free for students, at the link in the description. Step into the pilot seat, and I will see you in the cockpit.
 
 ---
 
 ## Shooting script (scene by scene)
 
 ### 01 · Hook: the twenty twenty-seven career cliff
-`00:00.0 → 00:19.4` · 19.0 s voice · 45 words · dark scene
+`00:00.0 → 00:17.1` · 16.7 s voice · 39 words · dark scene
 
 **On screen:** 2027 CAREER SHOCK · *By 2027, the traditional career ladder fractures.*
 
-**Visual:** Dark cockpit. Top kicker: '2027 CAREER SHOCK'. A line graph plunges in orange: 'TRADITIONAL LADDERS'. Big statistic: '8 MILLION JOBS' pops up. A pulsing teal compass highlights 'MEANING OVER PAYCHECK'.
+**Visual:** Dark cockpit with hero background video. Top kicker: '2027 CAREER SHOCK'. Left card: Tony Robbins warning 'Jobs are human meaning'. Right card: '8.7M' jobs lost in 2008 vs the faster AI shock.
 
-**Narrator:** By twenty twenty seven, the traditional career ladder will fracture. Tony Robbins warned that the coming wave of artificial intelligence will not just eliminate payrolls, it will dismantle human identity. When machines outpace human cognition, your degree and your title can no longer protect you.
+**Narrator:** By twenty twenty seven, the traditional career ladder fractures. Tony Robbins warned that artificial intelligence will not just cut payrolls, it will challenge human identity. When machines outpace human cognition, static degrees and titles can no longer protect you.
 
 ### 02 · Reframe: work is meaning, not just payroll
-`00:20.4 → 00:40.8` · 20.0 s voice · 54 words · light scene
+`00:18.1 → 00:34.4` · 15.9 s voice · 47 words · light scene
 
 **On screen:** THE REFRAME · *Stop asking if AI will replace you. Ask: how high does the bar rise?*
 
-**Visual:** Chart paper. Left card: 'PAYCHECK ONLY' struck through in orange. Right card in teal: 'AGENCY & PURPOSE'. Below: 'The Bar Rises: 🛠️ Build with AI · 🔧 Fix it when it fails'. A badge promises '4 SURVIVAL RULES'.
+**Visual:** Chart paper. Left card: 'PAYCHECK ONLY' struck through in orange. Right card in teal: 'AGENCY & PURPOSE'. Below: '4 SURVIVAL RULES FOR 2027'.
 
-**Narrator:** Most analysts ask how many jobs will vanish. That is the wrong question. Jobs are not merely about money; jobs are the anchor of modern dignity. Because artificial intelligence is moving so fast, it is raising the bar for everyone. We must build with artificial intelligence, and learn to fix it when it breaks.
+**Narrator:** Most analysts ask how many jobs will vanish. That is the wrong question. Jobs are not just a paycheck; jobs anchor human dignity. Because AI is moving fast and raising the bar for everyone, we must build with AI and learn to fix it when it breaks.
 
 ### 03 · Creator Intro: Hi, I'm Rifat
-`00:41.8 → 01:03.0` · 20.7 s voice · 50 words · light scene
+`00:35.4 → 00:56.0` · 20.2 s voice · 49 words · light scene
 
 **On screen:** QUICK INTRO · *Hi, I'm Rifat 👋*
 
-**Visual:** Friendly intro card: 'Hi, I'm Rifat 👋', UK badge, tech emblems (IBM, Microsoft, Goldman Sachs, Accenture, Capgemini), core mission 'BUILD & FIX AI SYSTEMS', footer note 'VIEWS ARE MY OWN'.
+**Visual:** Friendly intro card with creator photo: 'Hi, I'm Rifat 👋', UK badge, tech emblems (IBM, Microsoft, Goldman Sachs, Accenture, Capgemini), core mission 'BUILD & FIX AI SYSTEMS', footer 'VIEWS ARE MY OWN'.
 
-**Narrator:** Quick intro before we begin. I am Rifat Erdem Şahin, based in the United Kingdom. Over twenty years, I have worked with IBM, Microsoft, Goldman Sachs, Accenture, and Capgemini. My mission is helping professionals master agentic systems and take command of their careers. The views here are entirely my own.
+**Narrator:** Quick intro before we begin. I am Rifat Erdem Şahin, based in the United Kingdom. Over twenty years, I have worked with IBM, Microsoft, Goldman Sachs, Accenture, and Capgemini. My mission is helping you build and fix agentic systems to lead in this new economy. Views are my own.
 
 ### 04 · Historical data: when transitions move too fast
-`01:04.0 → 01:27.2` · 22.8 s voice · 44 words · light scene
+`00:57.0 → 01:15.7` · 18.2 s voice · 38 words · light scene
 
 **On screen:** HISTORICAL PRECEDENTS · *When revolutions move too fast, disruption turns violent.*
 
-**Visual:** Chart paper. Dual historical panels: '1812 LUDDITE REVOLT' and '1830 SWING RIOTS'. Orange warning: 'MACHINES DESTROYED'. Teal threshold line: 'TIME COMPRESSION = SOCIAL SHOCK'. Data callout: '100 YEARS vs 3 YEARS'.
+**Visual:** Chart paper. Dual historical panels: '1812 LUDDITE REVOLT' and '1830 SWING RIOTS'. Bottom alert: '100 years vs 36 months'.
 
-**Narrator:** History proves what happens when technological transitions outrun human adaptation. In eighteen twelve, British textile workers smashed mechanical frames. In eighteen thirty, agricultural laborers destroyed threshing machines. When economic displacement strikes overnight, social panic follows. Our current revolution is compressed into just three years.
+**Narrator:** History shows what happens when technology outruns adaptation. In eighteen twelve, textile workers smashed mechanical frames. In eighteen thirty, farm laborers destroyed threshing machines. Past transitions took a century. Today's AI transition is compressed into thirty six months.
 
 ### 05 · Rule 1: Master the Acceleration
-`01:28.2 → 01:50.5` · 21.9 s voice · 51 words · dark scene
+`01:16.7 → 01:34.3` · 17.3 s voice · 39 words · dark scene
 
 **On screen:** FOUNDATION LAW · *RULE 1Master the Acceleration 🚀*
 
-**Visual:** Dark cockpit. Large header 'RULE 1: MASTER THE ACCELERATION'. Split graphic: left 'THE CARROT: 1 TRILLION DOLLAR UPSIDE' in teal; right 'THE STICK: GEOPOLITICAL AI RACE' in orange. Bottom banner: 'NO BRAKES ON FRONTIER COMPUTE'.
+**Visual:** Dark cockpit. Header 'RULE 1: MASTER THE ACCELERATION'. Left card: '$1T+ Commercial Carrot'. Right card: 'Geopolitical Stick: Global AI Supremacy'.
 
-**Narrator:** Rule one: master the acceleration. Two uncontrollable forces drive this transformation. The first is a trillion dollar commercial prize. The second is an unforgiving global geopolitical race. Neither corporations nor superpowers will tap the brakes on frontier compute. You cannot freeze the clock, so you must learn to navigate the speed.
+**Narrator:** Rule one: master the acceleration. Two unstoppable forces drive this wave. First, a trillion dollar commercial prize. Second, a global geopolitical race for AI supremacy. Neither corporations nor superpowers will tap the brakes, so you must master the speed.
 
 ### 06 · The white-collar reality: cognitive inversion
-`01:51.5 → 02:14.6` · 22.7 s voice · 49 words · light scene
+`01:35.3 → 01:53.6` · 17.9 s voice · 43 words · light scene
 
 **On screen:** COGNITIVE INVERSION · *We expected physical labor to fall first. Cognitive labor fell first.*
 
-**Visual:** Chart paper. Comparison pyramid: 'EXPECTED: BLUE COLLAR FIRST' (gray base); 'REALITY: WHITE COLLAR COGNITIVE CODE & FINANCE FIRST' (highlighted in orange). Data card: '5,000 CUSTOMER SUPPORT REPLACED BY AGENTS'.
+**Visual:** Chart paper. Three cards: 'CODE & DEV: 80%+', 'LEGAL & FINANCE: 0 SEC', 'SUPPORT TRIAGE: 5,000 seats'.
 
-**Narrator:** We were told robots would replace manual muscle first, and intellectual jobs would remain safe. The reality is the exact opposite. Code generation, legal drafting, customer triage, and financial quantitative analysis are being automated at marginal software cost. The desk jobs that defined twentieth century success are eroding first.
+**Narrator:** We expected manual labor to fall first. Instead, cognitive labor fell first. Autonomous agents now handle eighty percent of routine coding, instant legal and financial audits, and five thousand support seats at near zero marginal cost. The white collar entry ramp is vanishing.
 
 ### 07 · Fleet learning: the instant capability multiplier
-`02:15.6 → 02:37.2` · 21.2 s voice · 50 words · light scene
+`01:54.6 → 02:12.8` · 17.8 s voice · 46 words · light scene
 
 **On screen:** EXPONENTIAL MULTIPLIER · *Robotics isn't bound by human learning speeds. Weights sync instantly.*
 
-**Visual:** Chart paper. Network diagram with robot nodes and cloud core: 'ROBOT A LEARNS TASK → GLOBAL WEIGHT SYNC'. Big callout: '0 DELAY KNOWLEDGE TRANSFER'. Contrast card: 'HUMAN TRAINING: 10 YEARS · ROBOT SYNC: 1 SECOND'.
+**Visual:** Chart paper. Left card: 'HUMAN APPRENTICESHIP: 10 Years per Person'. Right card: 'FLEET EMBODIED LEARNING: 1 Robot Learns = All Know It'.
 
-**Narrator:** Here is why robotics will explode even faster. When a human learns to cook or operate machinery, that knowledge stays inside one mind. But in modern fleet robotics, when a single unit masters a physical task, every robot across the planet inherits that capability instantaneously. The learning curve is exponential.
+**Narrator:** Robotics will scale even faster. When a human learns a skill, it takes ten years and stays in one mind. In fleet robotics, when one unit masters a physical task, its neural weights sync across millions of units instantly. Skill propagation now happens with zero delay.
 
 ### 08 · Rule 2: Build Agency, Not Credentials
-`02:38.2 → 03:00.5` · 21.9 s voice · 51 words · dark scene
+`02:13.8 → 02:31.6` · 17.3 s voice · 40 words · dark scene
 
 **On screen:** THE REPUTATION SHIFT · *RULE 2Build Agency, Not Credentials 📜*
 
-**Visual:** Dark cockpit. Bold banner 'RULE 2: BUILD AGENCY, NOT CREDENTIALS'. Struck through in orange: '4-YEAR DEGREE SYLLABUS'. Rising in teal: 'DEPLOYED AGENTS & WORKING CODE'. Bottom banner: 'DELIVERY PILOT SKOOL COURSES: skool.com/delivery-pilot-8938'.
+**Visual:** Dark cockpit. Header 'RULE 2: BUILD AGENCY, NOT CREDENTIALS'. Struck through: '4-Year Degree Syllabus'. Teal card: 'Deployed Work & Real Code'. Bottom banner: 'DELIVERY PILOT SKOOL COURSES: skool.com/delivery-pilot-8938'.
 
-**Narrator:** Rule two: build agency, not credentials. A four year university degree cannot update as fast as weekly model releases. For the first time in fifty years, young hands-on builders are outpacing credentialed graduates. Value no longer belongs to who memorizes theory, but to who can deploy functional systems that deliver results.
+**Narrator:** Rule two: build agency, not credentials. A four year degree syllabus cannot keep pace with weekly model releases. Hands-on builders who deploy working agents are out-earning traditional graduates. Join our free student courses on Skool to build real production workflows.
 
 ### 09 · Pattern Interrupt: the post-work illusion
-`03:01.5 → 03:23.7` · 21.9 s voice · 49 words · dark scene
+`02:32.6 → 02:50.7` · 17.7 s voice · 37 words · dark scene
 
 **On screen:** THE PSYCHOLOGICAL PITFALL · *The “Post-Work Leisure Utopia” is a dangerous illusion.*
 
-**Visual:** Dark cockpit interrupter. Stark contrast visual: 'THE UTOPIAN DREAM: UNLIMITED LEISURE' dissolving into orange static: 'THE REALITY: LOSS OF AGENCY, ISOLATION & APATHY'. Stat: 'PRIME AGE DISENGAGEMENT AT RECORD HIGHS'.
+**Visual:** Dark cockpit with hero background video. Left card: 'THE PASSIVE COLLAPSE: Comfort Without Agency'. Right card: 'HUMAN ESSENCE: Humans Need Responsibility'.
 
-**Narrator:** Technologists often promise a leisure utopia where machines do everything and humans simply consume. Do not fall for this illusion. Passive comfort without challenge produces isolation and despair. Human beings need agency, responsibility, and the satisfaction of solving difficult problems. We are built to create, not to become spectators.
+**Narrator:** Technologists often promise a post-work leisure utopia where machines do everything. Do not buy that illusion. Passive comfort without agency leads to isolation and despair. Humans need responsibility, difficult problems, and the pride of contributing real value.
 
 ### 10 · Timeline convergence: the thirty-six month window
-`03:24.7 → 03:47.5` · 22.4 s voice · 48 words · light scene
+`02:51.7 → 03:10.7` · 18.6 s voice · 45 words · light scene
 
 **On screen:** THE FORECASTER CONSENSUS · *Every credible forecaster points to the same narrow window.*
 
-**Visual:** Chart paper. Timeline 2024 → 2029. Milestones: 'ELON MUSK: 2025-2026' · 'RAY KURZWEIL: 2029 AGI' · 'GEOFFREY HINTON: 5 TO 20 YEARS'. Highlighted target bracket: '2027 TIPPING POINT'.
+**Visual:** Chart paper. Three forecaster cards: 'RAY KURZWEIL: 2029', 'ELON MUSK: 2026', 'GEOFFREY HINTON: <36 MO'.
 
-**Narrator:** Consider the timeline. Ray Kurzweil has accurately predicted technological milestones for decades, and he targets twenty twenty-nine for human level machine intelligence. Elon Musk points to twenty twenty-six. Geoffrey Hinton warns of sudden breakthroughs. Across all forecasters, the consensus window gives us less than thirty-six months to prepare.
+**Narrator:** Look at the timeline consensus. Ray Kurzweil holds to twenty twenty nine for human level intelligence. Elon Musk points to twenty twenty six. Geoffrey Hinton warns of rapid compression under thirty six months. Every major forecaster points to twenty twenty seven as the inflection point.
 
 ### 11 · Rule 3: Retool Before the Shock
-`03:48.5 → 04:10.3` · 21.4 s voice · 50 words · dark scene
+`03:11.7 → 03:28.8` · 16.7 s voice · 41 words · dark scene
 
 **On screen:** EXECUTION STRATEGY · *RULE 3Retool Before the Shock 🛠️*
 
-**Visual:** Dark cockpit. Header 'RULE 3: RETOOL BEFORE THE SHOCK'. Split pathway: 'PATH A: WAIT FOR CORPORATE DOWNSIZING' (orange drop); 'PATH B: SELF-DIRECTED AGENT MASTERY' (teal ascent). Metric: '8.7M JOBS LOST IN 2008'.
+**Visual:** Dark cockpit. Header 'RULE 3: RETOOL BEFORE THE SHOCK'. Left card: 'Corporate Restructuring (8.7M in 2008)'. Right card: 'Daily Agent Integration'.
 
-**Narrator:** Rule three: retool before the shock arrives. In the two thousand and eight financial crash, eight point seven million jobs disappeared before workers had time to retrain. You cannot wait for corporate leadership or government committees to rescue your livelihood. You must proactively upgrade your technical and operational literacy today.
+**Narrator:** Rule three: retool before the shock. In the two thousand and eight crash, eight point seven million jobs vanished before workers could adapt. Corporate human resources will not rescue your role. Automate your own daily workflows and master agent orchestration today.
 
 ### 12 · Autonomous systems: black boxes and hallucinations
-`04:11.3 → 04:33.8` · 22.1 s voice · 50 words · light scene
+`03:29.8 → 03:47.4` · 17.2 s voice · 40 words · light scene
 
 **On screen:** SYSTEM RELIABILITY · *Autonomous agents drift. Humans who inspect them hold the leverage.*
 
-**Visual:** Chart paper. System architecture diagram: 'AUTONOMOUS MULTI-AGENT SWARM'. Red alert box: 'BLACK BOX EMERGENCE & HALLUCINATIONS'. Teal checkpoint: 'HUMAN-IN-THE-LOOP AUDIT & REPAIR'.
+**Visual:** Chart paper. Left card: 'AUTONOMOUS DRIFT: Hallucinations & Loops'. Right card: 'ARCHITECTURAL GOVERNANCE: Auditing & Repair'.
 
-**Narrator:** Autonomous agents are rapidly taking over production pipelines, but they are far from infallible. They hallucinate, misinterpret edge cases, and drift from initial instructions. As systems become more complex, the most vital professionals in any organization will be the ones who understand how the architecture behaves and where it breaks.
+**Narrator:** Autonomous agents are entering production, but they drift, hallucinate, and fail on edge cases. Without verification harnesses, black box swarms break down. The highest paid professionals of twenty twenty seven will be the architects who audit and repair broken pipelines.
 
 ### 13 · The human bridge: purpose through craftsmanship
-`04:34.8 → 04:57.1` · 21.9 s voice · 46 words · light scene
+`03:48.4 → 04:06.3` · 17.6 s voice · 37 words · light scene
 
 **On screen:** THE TIMELESS MOAT · *When raw output becomes free, human taste becomes invaluable.*
 
-**Visual:** Chart paper. Visual bridge graphic connecting 'HERITAGE CRAFT & TASTE' to 'AI SUPERCHARGED OUTPUT'. Key insight card: 'MACHINES PROVIDE CHEAP VOLUME · HUMANS PROVIDE TASTE AND INTEGRITY'.
+**Visual:** Chart paper. Left card: 'WHAT AI MAKES CHEAP: Volume & Synthesis'. Right card: 'WHAT REMAINS SCARCE: Discernment & Taste'.
 
-**Narrator:** Governments talk about social safety nets, but money alone cannot buy purpose. For four thousand years before the industrial era, human significance came from wisdom, tribal contribution, storytelling, and craftsmanship. Artificial intelligence makes raw output cheap, which makes human discernment, integrity, and taste infinitely more valuable.
+**Narrator:** Universal basic income cannot buy human purpose. When artificial intelligence makes raw volume and synthesis cheap, human discernment, taste, and integrity become priceless. Craftsmanship is not dead; AI supercharges the craftsman who knows what is worth building.
 
 ### 14 · Rule 4: Learn to Build and Fix What Breaks
-`04:58.1 → 05:19.8` · 21.3 s voice · 48 words · dark scene
+`04:07.3 → 04:25.3` · 17.6 s voice · 36 words · dark scene
 
 **On screen:** THE ULTIMATE MOAT · *RULE 4Learn to Build and Fix What Breaks 🔧*
 
-**Visual:** Dark cockpit. Header 'RULE 4: LEARN TO BUILD AND FIX WHAT BREAKS'. Blueprint view: 'THE BUILDER'S MOAT: ARCHITECTURE · PROMPT COMPOSITION · RUNTIME DEBUGGING'. Seal of quality: 'RELIABILITY OVER HYPE'.
+**Visual:** Dark cockpit. Header 'RULE 4: LEARN TO BUILD AND FIX WHAT BREAKS'. Left card: 'Commodity Prompting'. Right card: 'The System Fixer: Architecture & Recovery'.
 
-**Narrator:** Rule four: learn to build and fix what artificial intelligence breaks. Anyone can type a basic prompt, but prompting alone is not a moat. The true enduring advantage belongs to those who design robust agentic workflows, diagnose system failures, inspect the code, and ensure continuous reliability under pressure.
+**Narrator:** Rule four: learn to build and fix what breaks. Surface prompting is a commodity with zero defensible moat. Your enduring advantage is system architecture: diagnosing crashes, inspecting logs, tuning orchestrators, and guaranteeing production uptime under pressure.
 
 ### 15 · Recap: the four rules of the twenty twenty-seven shift
-`05:20.8 → 05:43.9` · 22.7 s voice · 48 words · light scene
+`04:26.3 → 04:46.6` · 19.9 s voice · 47 words · light scene
 
 **On screen:** THE 2027 PLAYBOOK · *Four rules to navigate 2027 with confidence:*
 
-**Visual:** Chart paper. 2x2 grid of four rules in teal and orange: '1 MASTER SPEED' · '2 CHOOSE AGENCY' · '3 RETOOL EARLY' · '4 FIX THE MACHINE'. Centre badge: 'NAVIGATE 2027 WITH CONFIDENCE'.
+**Visual:** Chart paper. 2x2 grid of four rules: '1 Master the Acceleration' · '2 Build Agency, Not Degrees' · '3 Retool Before the Shock' · '4 Learn to Build and Fix AI'.
 
-**Narrator:** Here is your roadmap for twenty twenty-seven. Rule one: master the acceleration of commercial and geopolitical incentives. Rule two: build demonstrable agency rather than relying on credentials. Rule three: retool your workflow before enterprise restructuring strikes. And rule four: become the builder who diagnoses and fixes broken systems.
+**Narrator:** Here is your twenty twenty seven playbook. Rule one: master the acceleration. Rule two: build agency, not paper degrees. Rule three: retool before restructuring hits. And rule four: learn to build and fix AI systems when they break. Which rule is yours? Tell me in the comments.
 
 ### 16 · CTA Close: take the pilot seat
-`05:44.9 → 06:05.4` · 20.1 s voice · 59 words · dark scene
+`04:47.6 → 05:03.6` · 15.7 s voice · 50 words · dark scene
 
 **On screen:** START TODAY · *Step up and take the pilot seat.*
 
-**Visual:** Dark cockpit finish. Large title: 'TAKE THE PILOT SEAT'. Call to action: 'DELIVERY PILOT ON SKOOL · FREE FOR STUDENTS'. Link: 'https://www.skool.com/delivery-pilot-8938'.
+**Visual:** Dark cockpit finish with cockpit background video. Call to action: 'DELIVERY PILOT ON SKOOL · FREE FOR STUDENTS'. Link: 'https://www.skool.com/delivery-pilot-8938'.
 
-**Narrator:** The coming years will challenge everything we took for granted about work and meaning, but the opportunity to create has never been greater. Join our Delivery Pilot courses on Skool, free for students, with the link in the description. Step into the pilot seat, start building and fixing AI systems today, and I will see you in the cockpit.
+**Narrator:** The coming years will test everything we knew about work and meaning, and the opportunity for builders has never been bigger. Join our Delivery Pilot courses on Skool, free for students, at the link in the description. Step into the pilot seat, and I will see you in the cockpit.

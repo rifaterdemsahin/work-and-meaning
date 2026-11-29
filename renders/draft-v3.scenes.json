@@ -1,0 +1,85 @@
+{
+ "total": 307.65,
+ "scenes": [
+  {
+   "id": "s01",
+   "start": 0.0,
+   "label": "01 \u00b7 Hook: the twenty twenty-seven career cliff"
+  },
+  {
+   "id": "s02",
+   "start": 18.12,
+   "label": "02 \u00b7 Reframe: work is meaning, not just payroll"
+  },
+  {
+   "id": "s03",
+   "start": 35.43,
+   "label": "03 \u00b7 Creator Intro: Hi, I'm Rifat"
+  },
+  {
+   "id": "s04",
+   "start": 57.02,
+   "label": "04 \u00b7 Historical data: when transitions move too fast"
+  },
+  {
+   "id": "s05",
+   "start": 76.65,
+   "label": "05 \u00b7 Rule 1: Master the Acceleration"
+  },
+  {
+   "id": "s06",
+   "start": 95.32,
+   "label": "06 \u00b7 The white-collar reality: cognitive inversion"
+  },
+  {
+   "id": "s07",
+   "start": 114.64,
+   "label": "07 \u00b7 Fleet learning: the instant capability multiplier"
+  },
+  {
+   "id": "s08",
+   "start": 133.83,
+   "label": "08 \u00b7 Rule 2: Build Agency, Not Credentials"
+  },
+  {
+   "id": "s09",
+   "start": 152.55,
+   "label": "09 \u00b7 Pattern Interrupt: the post-work illusion"
+  },
+  {
+   "id": "s10",
+   "start": 171.69,
+   "label": "10 \u00b7 Timeline convergence: the thirty-six month window"
+  },
+  {
+   "id": "s11",
+   "start": 191.66,
+   "label": "11 \u00b7 Rule 3: Retool Before the Shock"
+  },
+  {
+   "id": "s12",
+   "start": 209.78,
+   "label": "12 \u00b7 Autonomous systems: black boxes and hallucinations"
+  },
+  {
+   "id": "s13",
+   "start": 228.39,
+   "label": "13 \u00b7 The human bridge: purpose through craftsmanship"
+  },
+  {
+   "id": "s14",
+   "start": 247.34,
+   "label": "14 \u00b7 Rule 4: Learn to Build and Fix What Breaks"
+  },
+  {
+   "id": "s15",
+   "start": 266.29,
+   "label": "15 \u00b7 Recap: the four rules of the twenty twenty-seven shift"
+  },
+  {
+   "id": "s16",
+   "start": 287.6,
+   "label": "16 \u00b7 CTA Close: take the pilot seat"
+  }
+ ]
+}

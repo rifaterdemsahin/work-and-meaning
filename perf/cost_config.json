@@ -12,14 +12,24 @@
  },
  "savings": [
   [
-   "Phase 1 & 2 free drafts first (Kokoro TTS)",
-   "All 16 scenes voiced and refined across draft-v1 and draft-v2 locally with Kokoro bm_george before any paid fal.ai call.",
-   0.53
+   "Reused cockpit hero clip on s16 CTA close",
+   "Copied cockpit above clouds at dusk from november-2026-last-video instead of paying for a new still + Kling clip.",
+   0.78
   ],
   [
-   "HTML/SVG data cards in Phase 1",
-   "Zero paid image or Kling video spend until script, pacing, and layout passed the Stage 2 spend gate.",
-   0.92
+   "5 s Kling clips + free scene extension (--extend)",
+   "Generated two 5 s Kling clips (s01, s09) and stretched them to 19–20 s with a free 4K last-frame push instead of full-scene video generation.",
+   2.05
+  ],
+  [
+   "Trimmed narration before ElevenLabs TTS",
+   "Compressed narration from 5,295 to 4,322 characters before the paid voice pass.",
+   0.10
+  ],
+  [
+   "Single looped music track (--single)",
+   "Generated one 180 s CassetteAI track looped with a 6 s crossfade instead of 4 separate act tracks + 8 SFX.",
+   0.24
   ]
  ]
 }

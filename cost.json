@@ -1,10 +1,10 @@
 {
  "title": "Why 2027 Will Break Traditional Careers | Tony Robbins Explainer",
- "version": "draft-v2",
+ "version": "draft-v3",
  "cap": 4.0,
- "total": 0,
- "calls": 0,
- "per_minute": 0.0,
+ "total": 1.35,
+ "calls": 21,
+ "per_minute": 0.263,
  "origin": {
   "repo": "rifaterdemsahin/work-and-meaning",
   "repo_created": "2026-11-29T09:24:41",
@@ -13,9 +13,46 @@
   "agent_started": "2026-11-29T09:27:00",
   "research_url": "https://rifaterdemsahin.github.io/youtube-research/future-of-work.html"
  },
- "elapsed_from_repo_min": 99.3,
- "runtime_s": 369.42,
- "by_category": [],
+ "elapsed_from_repo_min": 131.3,
+ "runtime_s": 307.65,
+ "by_category": [
+  {
+   "step": "Video",
+   "name": "Kling 2.5 turbo pro video",
+   "calls": 2,
+   "units": 10.0,
+   "unit": "second",
+   "unit_price": 0.07,
+   "cost": 0.7
+  },
+  {
+   "step": "Voice",
+   "name": "ElevenLabs voice",
+   "calls": 16,
+   "units": 4.322000000000001,
+   "unit": "1k characters",
+   "unit_price": 0.1,
+   "cost": 0.4321999999999999
+  },
+  {
+   "step": "Stills",
+   "name": "Nano Banana 2 stills",
+   "calls": 2,
+   "units": 2.0,
+   "unit": "image",
+   "unit_price": 0.08,
+   "cost": 0.16
+  },
+  {
+   "step": "Music",
+   "name": "CassetteAI music",
+   "calls": 1,
+   "units": 3.0,
+   "unit": "minute",
+   "unit_price": 0.02,
+   "cost": 0.06
+  }
+ ],
  "stages": [
   {
    "n": 0,
@@ -56,19 +93,21 @@
    "done": true,
    "unknown": false,
    "elapsed_min": 99.3,
-   "what": "loaded fal-key-liquidation from Key Vault into session-only env file, verified live fal.ai pricing API, estimated Stage 3 paid build at $1.45 (under $4.00 cap)"
+   "what": "loaded fal key into session-only env file, verified live fal.ai pricing API, estimated Stage 3 paid build under $4.00 cap"
   },
   {
    "n": 3,
    "stage": "Paid build",
-   "rounds": [],
-   "agent_min": 0.0,
-   "machine_min": 0.0,
-   "usd": 0,
-   "done": false,
+   "rounds": [
+    "draft-v3"
+   ],
+   "agent_min": 14.6,
+   "machine_min": 8.5,
+   "usd": 1.35,
+   "done": true,
    "unknown": false,
-   "elapsed_min": null,
-   "what": ""
+   "elapsed_min": 131.3,
+   "what": "trimmed VO (4,322 chars), ElevenLabs George voice + exact word timings (16 calls, $0.43), 2 Nano Banana 2 keyframe stills locked before video ($0.16), 2 \u00d7 5 s Kling 2.5 Turbo Pro clips + free extension ($0.70), 1 reused cockpit clip ($0.00), 1 CassetteAI music track ($0.06), captions/en.srt, render draft-v3.mp4 (5:08)"
   },
   {
    "n": 4,
@@ -107,8 +146,8 @@
    "what": ""
   }
  ],
- "agent_minutes": 72.8,
- "review_wait_minutes": 25,
+ "agent_minutes": 87.4,
+ "review_wait_minutes": 42,
  "previous": {
   "Video": 0.7,
   "Voice": 0.47,
@@ -118,16 +157,258 @@
  "previous_total": 1.39,
  "savings": [
   [
-   "Phase 1 & 2 free drafts first (Kokoro TTS)",
-   "All 16 scenes voiced and refined across draft-v1 and draft-v2 locally with Kokoro bm_george before any paid fal.ai call.",
-   0.53
+   "Reused cockpit hero clip on s16 CTA close",
+   "Copied cockpit above clouds at dusk from november-2026-last-video instead of paying for a new still + Kling clip.",
+   0.78
   ],
   [
-   "HTML/SVG data cards in Phase 1",
-   "Zero paid image or Kling video spend until script, pacing, and layout passed the Stage 2 spend gate.",
-   0.92
+   "5 s Kling clips + free scene extension (--extend)",
+   "Generated two 5 s Kling clips (s01, s09) and stretched them to 19\u201320 s with a free 4K last-frame push instead of full-scene video generation.",
+   2.05
+  ],
+  [
+   "Trimmed narration before ElevenLabs TTS",
+   "Compressed narration from 5,295 to 4,322 characters before the paid voice pass.",
+   0.1
+  ],
+  [
+   "Single looped music track (--single)",
+   "Generated one 180 s CassetteAI track looped with a 6 s crossfade instead of 4 separate act tracks + 8 SFX.",
+   0.24
   ]
  ],
- "log": [],
+ "log": [
+  {
+   "at": "2026-11-29T11:23:26",
+   "endpoint": "fal-ai/elevenlabs/tts/multilingual-v2",
+   "name": "ElevenLabs voice",
+   "step": "Voice",
+   "units": 0.267,
+   "unit": "1k characters",
+   "unit_price": 0.1,
+   "cost": 0.0267,
+   "seconds": 4.1
+  },
+  {
+   "at": "2026-11-29T11:23:32",
+   "endpoint": "fal-ai/elevenlabs/tts/multilingual-v2",
+   "name": "ElevenLabs voice",
+   "step": "Voice",
+   "units": 0.247,
+   "unit": "1k characters",
+   "unit_price": 0.1,
+   "cost": 0.0247,
+   "seconds": 4.1
+  },
+  {
+   "at": "2026-11-29T11:23:38",
+   "endpoint": "fal-ai/elevenlabs/tts/multilingual-v2",
+   "name": "ElevenLabs voice",
+   "step": "Voice",
+   "units": 0.279,
+   "unit": "1k characters",
+   "unit_price": 0.1,
+   "cost": 0.0279,
+   "seconds": 4.1
+  },
+  {
+   "at": "2026-11-29T11:23:44",
+   "endpoint": "fal-ai/elevenlabs/tts/multilingual-v2",
+   "name": "ElevenLabs voice",
+   "step": "Voice",
+   "units": 0.282,
+   "unit": "1k characters",
+   "unit_price": 0.1,
+   "cost": 0.0282,
+   "seconds": 4.1
+  },
+  {
+   "at": "2026-11-29T11:23:50",
+   "endpoint": "fal-ai/elevenlabs/tts/multilingual-v2",
+   "name": "ElevenLabs voice",
+   "step": "Voice",
+   "units": 0.258,
+   "unit": "1k characters",
+   "unit_price": 0.1,
+   "cost": 0.0258,
+   "seconds": 4.1
+  },
+  {
+   "at": "2026-11-29T11:23:55",
+   "endpoint": "fal-ai/elevenlabs/tts/multilingual-v2",
+   "name": "ElevenLabs voice",
+   "step": "Voice",
+   "units": 0.277,
+   "unit": "1k characters",
+   "unit_price": 0.1,
+   "cost": 0.0277,
+   "seconds": 4.2
+  },
+  {
+   "at": "2026-11-29T11:24:01",
+   "endpoint": "fal-ai/elevenlabs/tts/multilingual-v2",
+   "name": "ElevenLabs voice",
+   "step": "Voice",
+   "units": 0.268,
+   "unit": "1k characters",
+   "unit_price": 0.1,
+   "cost": 0.0268,
+   "seconds": 4.1
+  },
+  {
+   "at": "2026-11-29T11:24:08",
+   "endpoint": "fal-ai/elevenlabs/tts/multilingual-v2",
+   "name": "ElevenLabs voice",
+   "step": "Voice",
+   "units": 0.271,
+   "unit": "1k characters",
+   "unit_price": 0.1,
+   "cost": 0.0271,
+   "seconds": 4.0
+  },
+  {
+   "at": "2026-11-29T11:24:13",
+   "endpoint": "fal-ai/elevenlabs/tts/multilingual-v2",
+   "name": "ElevenLabs voice",
+   "step": "Voice",
+   "units": 0.263,
+   "unit": "1k characters",
+   "unit_price": 0.1,
+   "cost": 0.0263,
+   "seconds": 4.1
+  },
+  {
+   "at": "2026-11-29T11:24:19",
+   "endpoint": "fal-ai/elevenlabs/tts/multilingual-v2",
+   "name": "ElevenLabs voice",
+   "step": "Voice",
+   "units": 0.287,
+   "unit": "1k characters",
+   "unit_price": 0.1,
+   "cost": 0.0287,
+   "seconds": 4.0
+  },
+  {
+   "at": "2026-11-29T11:24:25",
+   "endpoint": "fal-ai/elevenlabs/tts/multilingual-v2",
+   "name": "ElevenLabs voice",
+   "step": "Voice",
+   "units": 0.266,
+   "unit": "1k characters",
+   "unit_price": 0.1,
+   "cost": 0.0266,
+   "seconds": 4.0
+  },
+  {
+   "at": "2026-11-29T11:24:30",
+   "endpoint": "fal-ai/elevenlabs/tts/multilingual-v2",
+   "name": "ElevenLabs voice",
+   "step": "Voice",
+   "units": 0.272,
+   "unit": "1k characters",
+   "unit_price": 0.1,
+   "cost": 0.0272,
+   "seconds": 4.1
+  },
+  {
+   "at": "2026-11-29T11:24:36",
+   "endpoint": "fal-ai/elevenlabs/tts/multilingual-v2",
+   "name": "ElevenLabs voice",
+   "step": "Voice",
+   "units": 0.264,
+   "unit": "1k characters",
+   "unit_price": 0.1,
+   "cost": 0.0264,
+   "seconds": 4.0
+  },
+  {
+   "at": "2026-11-29T11:24:42",
+   "endpoint": "fal-ai/elevenlabs/tts/multilingual-v2",
+   "name": "ElevenLabs voice",
+   "step": "Voice",
+   "units": 0.264,
+   "unit": "1k characters",
+   "unit_price": 0.1,
+   "cost": 0.0264,
+   "seconds": 4.0
+  },
+  {
+   "at": "2026-11-29T11:24:48",
+   "endpoint": "fal-ai/elevenlabs/tts/multilingual-v2",
+   "name": "ElevenLabs voice",
+   "step": "Voice",
+   "units": 0.278,
+   "unit": "1k characters",
+   "unit_price": 0.1,
+   "cost": 0.0278,
+   "seconds": 4.0
+  },
+  {
+   "at": "2026-11-29T11:24:55",
+   "endpoint": "fal-ai/elevenlabs/tts/multilingual-v2",
+   "name": "ElevenLabs voice",
+   "step": "Voice",
+   "units": 0.279,
+   "unit": "1k characters",
+   "unit_price": 0.1,
+   "cost": 0.0279,
+   "seconds": 4.1
+  },
+  {
+   "at": "2026-11-29T11:25:07",
+   "endpoint": "fal-ai/nano-banana-2",
+   "name": "Nano Banana 2 stills",
+   "step": "Stills",
+   "units": 1.0,
+   "unit": "image",
+   "unit_price": 0.08,
+   "cost": 0.08,
+   "seconds": 10.7
+  },
+  {
+   "at": "2026-11-29T11:25:23",
+   "endpoint": "fal-ai/nano-banana-2",
+   "name": "Nano Banana 2 stills",
+   "step": "Stills",
+   "units": 1.0,
+   "unit": "image",
+   "unit_price": 0.08,
+   "cost": 0.08,
+   "seconds": 14.1
+  },
+  {
+   "at": "2026-11-29T11:25:43",
+   "endpoint": "cassetteai/music-generator",
+   "name": "CassetteAI music",
+   "step": "Music",
+   "units": 3.0,
+   "unit": "minute",
+   "unit_price": 0.02,
+   "cost": 0.06,
+   "seconds": 17.4
+  },
+  {
+   "at": "2026-11-29T11:28:01",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "name": "Kling 2.5 turbo pro video",
+   "step": "Video",
+   "units": 5.0,
+   "unit": "second",
+   "unit_price": 0.07,
+   "cost": 0.35,
+   "seconds": 88.9
+  },
+  {
+   "at": "2026-11-29T11:31:24",
+   "endpoint": "fal-ai/kling-video/v2.5-turbo/pro/image-to-video",
+   "name": "Kling 2.5 turbo pro video",
+   "step": "Video",
+   "units": 5.0,
+   "unit": "second",
+   "unit_price": 0.07,
+   "cost": 0.35,
+   "seconds": 198.5
+  }
+ ],
  "generated": "2026-11-29"
 }

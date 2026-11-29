@@ -1,0 +1,523 @@
+1
+00:00:00,446 --> 00:00:01,863
+By twenty twenty seven,
+
+2
+00:00:01,863 --> 00:00:04,079
+the traditional career ladder fractures.
+
+3
+00:00:04,371 --> 00:00:07,157
+Tony Robbins warned that artificial intelligence
+
+4
+00:00:07,157 --> 00:00:08,909
+will not just cut payrolls,
+
+5
+00:00:08,933 --> 00:00:10,894
+it will challenge human identity.
+
+6
+00:00:11,255 --> 00:00:13,704
+When machines outpace human cognition,
+
+7
+00:00:13,763 --> 00:00:16,155
+static degrees and titles can no longer
+
+8
+00:00:16,155 --> 00:00:17,001
+protect you.
+
+9
+00:00:18,566 --> 00:00:21,491
+Most analysts ask how many jobs will vanish.
+
+10
+00:00:21,782 --> 00:00:23,244
+That is the wrong question.
+
+11
+00:00:23,698 --> 00:00:26,252
+Jobs are not just a paycheck; jobs anchor
+
+12
+00:00:26,252 --> 00:00:27,447
+human dignity.
+
+13
+00:00:27,622 --> 00:00:29,944
+Because AI is moving fast and raising the
+
+14
+00:00:29,944 --> 00:00:32,475
+bar for everyone, we must build with AI
+
+15
+00:00:32,475 --> 00:00:34,355
+and learn to fix it when it breaks.
+
+16
+00:00:35,900 --> 00:00:37,803
+Quick intro before we begin.
+
+17
+00:00:38,605 --> 00:00:40,370
+I am Rifat Erdem Şahin,
+
+18
+00:00:40,370 --> 00:00:42,052
+based in the United Kingdom.
+
+19
+00:00:42,413 --> 00:00:45,060
+Over twenty years, I have worked with IBM,
+
+20
+00:00:45,060 --> 00:00:47,742
+Microsoft, Goldman Sachs, Accenture,
+
+21
+00:00:47,742 --> 00:00:48,890
+and Capgemini.
+
+22
+00:00:49,251 --> 00:00:51,225
+My mission is helping you build and fix
+
+23
+00:00:51,225 --> 00:00:54,312
+agentic systems to lead in this new economy.
+
+24
+00:00:54,673 --> 00:00:55,926
+Views are my own.
+
+25
+00:00:57,490 --> 00:00:59,777
+History shows what happens when technology
+
+26
+00:00:59,777 --> 00:01:01,436
+outruns adaptation.
+
+27
+00:01:01,669 --> 00:01:04,165
+In eighteen twelve, textile workers smashed
+
+28
+00:01:04,165 --> 00:01:05,511
+mechanical frames.
+
+29
+00:01:05,640 --> 00:01:08,078
+In eighteen thirty, farm laborers destroyed
+
+30
+00:01:08,078 --> 00:01:09,273
+threshing machines.
+
+31
+00:01:09,634 --> 00:01:11,723
+Past transitions took a century.
+
+32
+00:01:11,956 --> 00:01:14,254
+Today's AI transition is compressed into
+
+33
+00:01:14,254 --> 00:01:15,554
+thirty six months.
+
+34
+00:01:17,096 --> 00:01:17,978
+Rule one:
+
+35
+00:01:18,002 --> 00:01:19,638
+master the acceleration.
+
+36
+00:01:19,697 --> 00:01:22,250
+Two unstoppable forces drive this wave.
+
+37
+00:01:22,425 --> 00:01:24,863
+First, a trillion dollar commercial prize.
+
+38
+00:01:24,991 --> 00:01:27,789
+Second, a global geopolitical race for AI
+
+39
+00:01:27,789 --> 00:01:28,740
+supremacy.
+
+40
+00:01:29,194 --> 00:01:31,342
+Neither corporations nor superpowers will
+
+41
+00:01:31,342 --> 00:01:34,197
+tap the brakes, so you must master the speed.
+
+42
+00:01:35,766 --> 00:01:38,331
+We expected manual labor to fall first.
+
+43
+00:01:38,460 --> 00:01:40,851
+Instead, cognitive labor fell first.
+
+44
+00:01:41,142 --> 00:01:43,510
+Autonomous agents now handle eighty percent
+
+45
+00:01:43,510 --> 00:01:46,413
+of routine coding, instant legal and financial
+
+46
+00:01:46,413 --> 00:01:48,828
+audits, and five thousand support seats
+
+47
+00:01:48,828 --> 00:01:50,893
+at near zero marginal cost.
+
+48
+00:01:51,184 --> 00:01:53,482
+The white collar entry ramp is vanishing.
+
+49
+00:01:55,110 --> 00:01:57,466
+Robotics will scale even faster.
+
+50
+00:01:57,757 --> 00:01:59,371
+When a human learns a skill,
+
+51
+00:01:59,371 --> 00:02:02,051
+it takes ten years and stays in one mind.
+
+52
+00:02:02,343 --> 00:02:04,839
+In fleet robotics, when one unit masters
+
+53
+00:02:04,839 --> 00:02:07,405
+a physical task, its neural weights sync
+
+54
+00:02:07,405 --> 00:02:09,528
+across millions of units instantly.
+
+55
+00:02:09,819 --> 00:02:12,037
+Skill propagation now happens with zero
+
+56
+00:02:12,037 --> 00:02:12,756
+delay.
+
+57
+00:02:14,288 --> 00:02:15,193
+Rule two:
+
+58
+00:02:15,252 --> 00:02:17,666
+build agency, not credentials.
+
+59
+00:02:17,899 --> 00:02:19,861
+A four year degree syllabus cannot keep
+
+60
+00:02:19,861 --> 00:02:21,857
+pace with weekly model releases.
+
+61
+00:02:22,148 --> 00:02:24,470
+Hands-on builders who deploy working agents
+
+62
+00:02:24,470 --> 00:02:26,605
+are out-earning traditional graduates.
+
+63
+00:02:26,966 --> 00:02:29,474
+Join our free student courses on Skool to
+
+64
+00:02:29,474 --> 00:02:31,423
+build real production workflows.
+
+65
+00:02:33,008 --> 00:02:35,249
+Technologists often promise a post-work
+
+66
+00:02:35,249 --> 00:02:38,278
+leisure utopia where machines do everything.
+
+67
+00:02:38,569 --> 00:02:40,170
+Do not buy that illusion.
+
+68
+00:02:40,299 --> 00:02:42,865
+Passive comfort without agency leads to
+
+69
+00:02:42,865 --> 00:02:44,547
+isolation and despair.
+
+70
+00:02:44,839 --> 00:02:48,100
+Humans need responsibility, difficult problems,
+
+71
+00:02:48,124 --> 00:02:50,538
+and the pride of contributing real value.
+
+72
+00:02:52,148 --> 00:02:54,040
+Look at the timeline consensus.
+
+73
+00:02:54,331 --> 00:02:56,711
+Ray Kurzweil holds to twenty twenty nine
+
+74
+00:02:56,711 --> 00:02:58,451
+for human level intelligence.
+
+75
+00:02:58,812 --> 00:03:01,482
+Elon Musk points to twenty twenty six.
+
+76
+00:03:01,773 --> 00:03:04,153
+Geoffrey Hinton warns of rapid compression
+
+77
+00:03:04,153 --> 00:03:05,754
+under thirty six months.
+
+78
+00:03:06,045 --> 00:03:08,123
+Every major forecaster points to twenty
+
+79
+00:03:08,123 --> 00:03:10,526
+twenty seven as the inflection point.
+
+80
+00:03:12,118 --> 00:03:13,046
+Rule three:
+
+81
+00:03:13,070 --> 00:03:14,660
+retool before the shock.
+
+82
+00:03:15,021 --> 00:03:16,808
+In the two thousand and eight crash,
+
+83
+00:03:16,808 --> 00:03:18,794
+eight point seven million jobs vanished
+
+84
+00:03:18,794 --> 00:03:20,430
+before workers could adapt.
+
+85
+00:03:20,884 --> 00:03:23,101
+Corporate human resources will not rescue
+
+86
+00:03:23,101 --> 00:03:23,890
+your role.
+
+87
+00:03:24,343 --> 00:03:26,863
+Automate your own daily workflows and master
+
+88
+00:03:26,863 --> 00:03:28,696
+agent orchestration today.
+
+89
+00:03:30,226 --> 00:03:32,548
+Autonomous agents are entering production,
+
+90
+00:03:32,548 --> 00:03:34,197
+but they drift, hallucinate,
+
+91
+00:03:34,197 --> 00:03:35,972
+and fail on edge cases.
+
+92
+00:03:36,426 --> 00:03:38,992
+Without verification harnesses, black box
+
+93
+00:03:38,992 --> 00:03:40,442
+swarms break down.
+
+94
+00:03:40,733 --> 00:03:42,719
+The highest paid professionals of twenty
+
+95
+00:03:42,719 --> 00:03:44,971
+twenty seven will be the architects who
+
+96
+00:03:44,971 --> 00:03:47,315
+audit and repair broken pipelines.
+
+97
+00:03:48,825 --> 00:03:51,263
+Universal basic income cannot buy human
+
+98
+00:03:51,263 --> 00:03:52,005
+purpose.
+
+99
+00:03:52,296 --> 00:03:54,781
+When artificial intelligence makes raw volume
+
+100
+00:03:54,781 --> 00:03:57,497
+and synthesis cheap, human discernment,
+
+101
+00:03:57,497 --> 00:03:59,981
+taste, and integrity become priceless.
+
+102
+00:04:00,342 --> 00:04:03,720
+Craftsmanship is not dead; AI supercharges
+
+103
+00:04:03,720 --> 00:04:06,227
+the craftsman who knows what is worth building.
+
+104
+00:04:07,798 --> 00:04:08,749
+Rule four:
+
+105
+00:04:08,808 --> 00:04:10,978
+learn to build and fix what breaks.
+
+106
+00:04:11,269 --> 00:04:13,615
+Surface prompting is a commodity with zero
+
+107
+00:04:13,615 --> 00:04:14,810
+defensible moat.
+
+108
+00:04:15,101 --> 00:04:18,014
+Your enduring advantage is system architecture:
+
+109
+00:04:18,073 --> 00:04:20,615
+diagnosing crashes, inspecting logs,
+
+110
+00:04:20,615 --> 00:04:23,611
+tuning orchestrators, and guaranteeing production
+
+111
+00:04:23,611 --> 00:04:25,154
+uptime under pressure.
+
+112
+00:04:26,760 --> 00:04:29,092
+Here is your twenty twenty seven playbook.
+
+113
+00:04:29,267 --> 00:04:30,092
+Rule one:
+
+114
+00:04:30,092 --> 00:04:31,681
+master the acceleration.
+
+115
+00:04:31,973 --> 00:04:32,890
+Rule two:
+
+116
+00:04:32,890 --> 00:04:35,455
+build agency, not paper degrees.
+
+117
+00:04:35,746 --> 00:04:36,685
+Rule three:
+
+118
+00:04:36,709 --> 00:04:38,961
+retool before restructuring hits.
+
+119
+00:04:39,055 --> 00:04:40,122
+And rule four:
+
+120
+00:04:40,123 --> 00:04:42,607
+learn to build and fix AI systems when they
+
+121
+00:04:42,607 --> 00:04:43,280
+break.
+
+122
+00:04:43,455 --> 00:04:44,754
+Which rule is yours?
+
+123
+00:04:45,208 --> 00:04:46,531
+Tell me in the comments.
+
+124
+00:04:48,058 --> 00:04:49,846
+The coming years will test everything we
+
+125
+00:04:49,846 --> 00:04:51,505
+knew about work and meaning,
+
+126
+00:04:51,564 --> 00:04:53,631
+and the opportunity for builders has never
+
+127
+00:04:53,631 --> 00:04:54,535
+been bigger.
+
+128
+00:04:54,896 --> 00:04:57,439
+Join our Delivery Pilot courses on Skool,
+
+129
+00:04:57,439 --> 00:05:00,073
+free for students, at the link in the description.
+
+130
+00:05:00,434 --> 00:05:01,851
+Step into the pilot seat,
+
+131
+00:05:01,851 --> 00:05:03,522
+and I will see you in the cockpit.

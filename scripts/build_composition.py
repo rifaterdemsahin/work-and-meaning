@@ -13,7 +13,7 @@ VO_LEAD = 0.4      # voice starts this long after the scene's cut
 GAP = 1.0          # breath between voice lines
 OVERLAP = 0.7      # wipe transition overlap
 END_HOLD = 3.0
-VO_VOL = 0.63      # Phase 1 Kokoro level: mean ≈ −22 dB with no music bed (0.9 measured −18.9 dB in draft-v1 QA)
+VO_VOL = 0.9 if (root / "assets/music.mp3").exists() else 0.63  # Phase 2 with music bed uses 0.9; Phase 1 Kokoro solo uses 0.63 (≈ −22 dB)
 
 # ---------------------------------------------------------------- scenes
 # anims: (selector inside scene, kind, fraction of VO, extra)

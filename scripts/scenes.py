@@ -14,7 +14,8 @@ def rule_banner(n, title):
 S = []
 
 # 01 ── HOOK: the twenty twenty-seven career cliff (dark) ──────────────────────
-S.append(dict(id="s01", dark=True, rule=0, kick="2027 CAREER SHOCK", html="""
+S.append(dict(id="s01", dark=True, rule=0, kick="2027 CAREER SHOCK", media={"kind": "bg"}, html="""
+<div class="bgshade"></div>
 <div class="h">By <strong>2027</strong>, the traditional career ladder fractures.</div>
 <div class="card q1" style="left:96px;top:340px;width:760px;height:490px;border-color:#E5470E">
   <div class="mono or" style="font-size:28px">⚠️ TONY ROBBINS WARNING</div>
@@ -171,7 +172,8 @@ S.append(dict(id="s08", dark=True, rule=2, kick="THE REPUTATION SHIFT", html=rul
 """, anims=[(".c-cred", "rise", 0.15, None), (".c-agen", "rise", 0.45, None), (".skool-ban", "rise", 0.72, None)]))
 
 # 09 ── PATTERN INTERRUPT: the post-work illusion (dark) ──────────────────────
-S.append(dict(id="s09", dark=True, rule=2, kick="THE PSYCHOLOGICAL PITFALL", html="""
+S.append(dict(id="s09", dark=True, rule=2, kick="THE PSYCHOLOGICAL PITFALL", media={"kind": "bg"}, html="""
+<div class="bgshade"></div>
 <div class="h" style="font-size:68px;max-width:1600px">The “Post-Work Leisure Utopia” is a <em>dangerous illusion</em>.</div>
 <div class="card p1" style="left:96px;top:360px;width:820px;height:460px;border-color:#E5470E">
   <div class="mono or" style="font-size:28px">🎮 THE PASSIVE COLLAPSE</div>
@@ -300,7 +302,8 @@ S.append(dict(id="s15", dark=False, rule=5, kick="THE 2027 PLAYBOOK", html="""
 """, anims=[(".r1", "pop", 0.15, None), (".r2", "pop", 0.35, None), (".r3", "pop", 0.55, None), (".r4", "pop", 0.75, None)]))
 
 # 16 ── CTA CLOSE: take the pilot seat (dark) ─────────────────────────────────
-S.append(dict(id="s16", dark=True, rule=5, kick="START TODAY", html="""
+S.append(dict(id="s16", dark=True, rule=5, kick="START TODAY", media={"kind": "bg"}, html="""
+<div class="bgshade"></div>
 <div class="h" style="font-size:72px">Step up and take the <strong>pilot seat</strong>.</div>
 <div class="card c-cta" style="left:96px;top:340px;width:1728px;height:480px;border-color:#0BB5A4">
   <div class="mono tl" style="font-size:28px">🎓 DELIVERY PILOT ON SKOOL · FREE FOR STUDENTS</div>
@@ -312,3 +315,37 @@ S.append(dict(id="s16", dark=True, rule=5, kick="START TODAY", html="""
   </div>
 </div>
 """, anims=[(".c-cta", "rise", 0.1, None)]))
+
+# ── word cues: reveal on the spoken word (resolved from ElevenLabs character timestamps in Phase 2)
+WORD_CUES = {
+ "s01": {".q1": "w:robbins", ".arr": "w:identity", ".q2": "w:machines", ".c1": "w:machines"},
+ "s02": {".c-left": "w:paycheck", ".c-right": "w:dignity", ".promise": "w:fix"},
+ "s03": {".avatar": "w:rifat", ".fullname": "w:united", ".worked": "w:twenty", ".k1": "w:ibm", ".k2": "w:microsoft", ".k3": "w:goldman",
+         ".k4": "w:accenture", ".k5": "w:capgemini", ".more": "w:capgemini", ".c3": "w:build", ".mission": "w:lead", ".own-views": "w:views"},
+ "s04": {".h1": "w:twelve", ".h2": "w:thirty", ".sub-alert": "w:compressed"},
+ "s05": {".c-carrot": "w:trillion", ".c-stick": "w:geopolitical"},
+ "s06": {".f1": "w:eighty", ".f2": "w:legal", ".f3": "w:five"},
+ "s07": {".r1": "w:ten", ".r2": "w:fleet", ".sub-alert": "w:zero"},
+ "s08": {".c-cred": "w:four", ".c-agen": "w:builders", ".skool-ban": "w:skool"},
+ "s09": {".p1": "w:passive", ".p2": "w:responsibility"},
+ "s10": {".t1": "w:kurzweil", ".t2": "w:musk", ".t3": "w:hinton"},
+ "s11": {".b-wait": "w:eight", ".b-build": "w:automate"},
+ "s12": {".a1": "w:drift", ".a2": "w:architects", ".sub-alert": "w:repair"},
+ "s13": {".c1": "w:cheap", ".c2": "w:discernment", ".sub-alert": "w:craftsman"},
+ "s14": {".c-prompt": "w:commodity", ".c-fixer": "w:architecture"},
+ "s15": {".r1": "w:acceleration", ".r2": "w:agency", ".r3": "w:retool", ".r4": "w:fix"},
+ "s16": {".c-cta": "w:join"}
+}
+
+for _sc in S:
+    _map = WORD_CUES.get(_sc["id"], {})
+    _seen = {}
+    _new = []
+    for sel, kind, cue, extra in _sc["anims"]:
+        c = _map.get(sel)
+        if isinstance(c, list):
+            i = _seen.get(sel, 0)
+            _seen[sel] = i + 1
+            c = c[i] if i < len(c) else None
+        _new.append((sel, kind, c or cue, extra))
+    _sc["anims"] = _new

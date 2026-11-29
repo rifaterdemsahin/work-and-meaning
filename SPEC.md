@@ -2,17 +2,28 @@
 
 > Style, pipeline and rules: see [MASTER_SPEC.md](MASTER_SPEC.md). This file holds only what is specific to this video.
 
-**Phase:** Phase 1, stage 1 (free drafts). **Engine:** Kokoro TTS (`bm_george`).
-**Review & Preview:** [http://localhost:31000/](http://localhost:31000/) · [review.html](http://localhost:31000/review.html)
+**Phase:** Phase 2, stage 3 (paid build complete → stage 4 polish review). **Engine:** ElevenLabs TTS (`George` with exact word timestamps).
+**Review & Preview:** [http://localhost:31000/](http://localhost:31000/) · [review.html](http://localhost:31000/review.html) · [script.html](http://localhost:31000/script.html) · [cost.html](http://localhost:31000/cost.html)
 
 ---
 
-## 0. Versions
+## 0. Versions & Spend Table
 
-| Version | Date | Runtime | What changed |
-|---|---|---|---|
-| **draft-v2** | 2026-11-29 | 6:09 (369.4 s) | Applied 5 creator notes + script page: S03 creator photo (`assets/rifat erdem sahin.jpeg`), S08 Skool courses banner, S16 Skool CTA (`https://www.skool.com/delivery-pilot-8938`), JKL + Space playback controls, timecode-independent note option, and interactive `/script.html` page in top menu. |
-| **draft-v1** | 2026-11-29 | 6:07 (367.7 s) | Initial draft: 16 scenes, Kokoro voiceover, HyperFrames chart-paper & cockpit composition, full data sourcing and review tools. |
+| Version | Date | Runtime | Spend | What changed |
+|---|---|---|---|---|
+| **draft-v3** | 2026-11-29 | 5:08 (307.7 s) | **$1.35** / $4.00 | Stage 3 paid build: trimmed VO (4,322 chars, 674 words), ElevenLabs `George` voice + exact word cues ($0.43), 2 Nano Banana 2 stills ($0.16), 2 × 5 s Kling 2.5 Turbo Pro clips on `s01` & `s09` + free `--extend` ($0.70), reused cockpit clip on `s16` ($0.00), 1 CassetteAI music track looped & ducked ($0.06), word-timed `captions/en.srt`. |
+| **draft-v2** | 2026-11-29 | 6:09 (369.4 s) | $0.00 | Applied 5 creator notes + script page: S03 creator photo (`assets/rifat erdem sahin.jpeg`), S08 Skool courses banner, S16 Skool CTA (`https://www.skool.com/delivery-pilot-8938`), JKL + Space playback controls, timecode-independent note option, and interactive `/script.html` page in top menu. |
+| **draft-v1** | 2026-11-29 | 6:07 (367.7 s) | $0.00 | Initial draft: 16 scenes, Kokoro voiceover, HyperFrames chart-paper & cockpit composition, full data sourcing and review tools. |
+
+### Stage 3 Paid Build Spend Breakdown (`perf/fal_calls.jsonl` → `/cost.html`)
+
+| Category | Model / Endpoint | Calls | Units | Unit Price | Cost (USD) |
+|---|---|---|---|---|---|
+| **Video** | `fal-ai/kling-video/v2.5-turbo/pro/image-to-video` | 2 | 10.00 s (`s01`, `s09` × 5 s + free `--extend`; `s16` reused free) | $0.07 / s | **$0.70** |
+| **Voice** | `fal-ai/elevenlabs/tts/multilingual-v2` (`George`) | 16 | 4.322k characters (674 words across 16 scenes) | $0.10 / 1k chars | **$0.43** |
+| **Stills** | `fal-ai/nano-banana-2` | 2 | 2 images (`s01.png`, `s09.png`, locked before video) | $0.08 / image | **$0.16** |
+| **Music** | `cassetteai/music-generator` (`--single`) | 1 | 3.00 min (180 s track, crossfade-looped & ducked to 307.7 s) | $0.02 / min | **$0.06** |
+| **Total** | **21 logged fal.ai calls** | **21** | **66% under $4.00 cap ($2.65 remaining)** | | **$1.35** |
 
 ---
 

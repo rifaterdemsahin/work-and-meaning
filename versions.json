@@ -1,6 +1,6 @@
 {
- "current": "draft-v2",
- "stage": 3,
+ "current": "draft-v3",
+ "stage": 4,
  "stages": [
   {
    "n": 1,
@@ -52,6 +52,21 @@
   }
  ],
  "versions": [
+  {
+   "id": "draft-v3",
+   "date": "2026-11-29",
+   "runtime": "5:08",
+   "mp4": "/renders/draft-v3.mp4",
+   "scenes": "/renders/draft-v3.scenes.json",
+   "vo": "/renders/draft-v3.vo.json",
+   "changes": [
+    "Stage 3 Paid Build ($1.35 of $4.00 cap): trimmed narration to 4,322 chars (674 words) before TTS",
+    "ElevenLabs George voiceover across 16 scenes with exact character/word timestamps ($0.43)",
+    "2 Nano Banana 2 keyframe stills locked before video ($0.16) + 2 × 5 s Kling 2.5 Turbo Pro motion clips on s01 and s09 with free scene extension ($0.70)",
+    "Reused cockpit dusk hero video on s16 CTA close ($0.00)",
+    "1 CassetteAI documentary underscore music track (180 s looped & side-chain ducked to 5:08, $0.06) + word-timed SRT captions (captions/en.srt)"
+   ]
+  },
   {
    "id": "draft-v2",
    "date": "2026-11-29",
