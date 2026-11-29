@@ -58,6 +58,8 @@ S = [
   "done" if yt.get("result") == "pass" else "todo", [L("Claims page", "/claims.html")] + ([L("Studio claims", f"https://studio.youtube.com/video/{vid}/claims")] if vid else []), [], "agent"),
  ("Release", "🤖", "Tick “Altered or synthetic content”", ("Studio shows “AI use: Yes” (label added)." if MAN.get("synthetic_content_ticked") else "The API doesn't confirm it: set Yes in Studio → Details → Show more → AI use."), "done" if MAN.get("synthetic_content_ticked") else "todo",
   [L("Studio", studio)] if studio else [], [], "creator"),
+ ("Release", "📌", "Pinned comment ready (+ Paste & Pin on YouTube)", ("Pinned on YouTube." if MAN.get("pinned_comment_done") else "3 ready-to-copy variants on /comment.html (Skool link + 4 rules question). YouTube API blocks pinning/private comments: click Copy & Open YouTube → Paste → ⋮ → Pin."),
+  "done" if ex("comment.html") else "todo", [L("Pinned Comment Kit", "/comment.html")] + ([L("Watch Page", f"https://youtu.be/{vid}")] if vid else []), [], "agent + creator"),
  ("A/B test", "🧪", "A/B kit ready: 3 thumbnails + 3 titles", "1280×720 JPGs under 2 MB, free (keyframes already paid for).", "done" if ex("renders/ab/thumb-C.jpg") and AB else "todo",
   [L("A/B guide", "/docs/AB_TEST.md")], [f"/renders/ab/thumb-{t['id']}.jpg" for t in AB.get("thumbnails", [])], "agent"),
  ("A/B test", "📤", "Upload the variants to Test & Compare",
@@ -170,7 +172,7 @@ ol.titles button{{margin-left:8px;font:600 11px 'JetBrains Mono',monospace;backg
 .note{{font-size:12px;color:var(--muted);margin-top:8px}}
 </style></head><body>
 <header><div class="brand">🛤️ Pipeline · {E(TITLE)}</div>
-<div class="links"><a href="/">📝 Review</a><a href="/player.html">▶️ Player</a><a href="/script.html">🎙️ Script</a><a class="on" href="/pipeline.html">🛤️ Pipeline</a><a href="/claims.html">🔎 Claims</a><a href="/cost.html">💸 Cost</a><a href="/SPEC.md" target="_blank">📐 Spec</a></div></header>
+<div class="links"><a href="/">📝 Review</a><a href="/player.html">▶️ Player</a><a href="/script.html">🎙️ Script</a><a href="/comment.html">📌 Comment</a><a class="on" href="/pipeline.html">🛤️ Pipeline</a><a href="/claims.html">🔎 Claims</a><a href="/cost.html">💸 Cost</a><a href="/SPEC.md" target="_blank">📐 Spec</a></div></header>
 <main>
 <div><h1>From research to A/B test: what's done, what's left</h1>
 <p class="lead">Each step's status comes from the files it produces, so it can't drift; the Studio-only steps are ticked in perf/pipeline_status.json.{f' Spend so far ${COST.get("total", 0):.2f}.' if COST else ''}</p></div>

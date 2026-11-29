@@ -265,5 +265,6 @@ try:
     runpy.run_path(str(root / "scripts/make_pipeline.py"))  # pipeline page: done / remaining
     runpy.run_path(str(root / "scripts/make_final_script.py"))  # FINAL_SCRIPT.md
     runpy.run_path(str(root / "scripts/make_script.py"))    # interactive /script.html page with diff + feedback
+    runpy.run_path(str(root / "scripts/make_comment.py"))   # pinned comment kit (/comment.html)
 except Exception as _e:
     print("  ! cost page not built:", _e)

@@ -163,6 +163,7 @@ page = f"""<!DOCTYPE html>
     <a href="/">📝 Review</a>
     <a href="/player.html">▶️ Player</a>
     <a class="on" href="/script.html">🎙️ Script</a>
+    <a href="/comment.html">📌 Comment</a>
     <a href="/pipeline.html">🛤️ Pipeline</a>
     <a href="/claims.html">🔎 Claims</a>
     <a href="/cost.html">💸 Cost</a>

@@ -5,6 +5,7 @@
 | 📝 **Review + versions (local preview)** | [http://localhost:31000/](http://localhost:31000/) · [review.html](http://localhost:31000/review.html) |
 | ▶️ **Player** | [http://localhost:31000/player.html](http://localhost:31000/player.html) |
 | 🎙️ **Interactive Script & Diff** | [http://localhost:31000/script.html](http://localhost:31000/script.html) · [FINAL_SCRIPT.md](FINAL_SCRIPT.md) |
+| 📌 **Pinned Comment Kit** | [http://localhost:31000/comment.html](http://localhost:31000/comment.html) · [perf/comment.json](perf/comment.json) (3 Skool + 4-Rule variants with 1-click Copy & Open YouTube) |
 | 🎬 **Final & Draft MP4s** | [renders/final.mp4](http://localhost:31000/renders/final.mp4) (`5:08`, 96.2 MB delivery) · [renders/draft-v3.mp4](http://localhost:31000/renders/draft-v3.mp4) · [renders/draft-v2.mp4](http://localhost:31000/renders/draft-v2.mp4) · [renders/draft-v1.mp4](http://localhost:31000/renders/draft-v1.mp4) |
 | 📺 **Scheduled YouTube Upload** | [https://youtu.be/RJZX44-IFBs](https://youtu.be/RJZX44-IFBs) · [Studio Edit](https://studio.youtube.com/video/RJZX44-IFBs/edit) · [Studio Claims](https://studio.youtube.com/video/RJZX44-IFBs/claims) (**Scheduled: 2026-12-03 19:00 UTC**) |
 | 🧪 **A/B Test Kit** | [pipeline.html#ab](http://localhost:31000/pipeline.html#ab) · [docs/AB_TEST.md](docs/AB_TEST.md) · [perf/ab.json](perf/ab.json) (`thumb-A.jpg`, `thumb-B.jpg`, `thumb-C.jpg` + 3 titles) |
