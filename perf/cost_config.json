@@ -1,6 +1,25 @@
 {
-  "title": "Why 2027 Will Break Traditional Careers | Tony Robbins Explainer",
-  "app": "work-and-meaning",
-  "cap": 4.0,
-  "currency": "USD"
+ "title": "Why 2027 Will Break Traditional Careers | Tony Robbins Explainer",
+ "app": "work-and-meaning",
+ "cap": null,
+ "currency": "USD",
+ "previous_label": "transformers (previous video)",
+ "previous": {
+  "Video": 0.70,
+  "Voice": 0.47,
+  "Stills": 0.16,
+  "Music + other": 0.06
+ },
+ "savings": [
+  [
+   "Phase 1 free draft first (Kokoro TTS)",
+   "All 16 scenes voiced locally with Kokoro bm_george before any paid fal.ai call.",
+   0.47
+  ],
+  [
+   "HTML/SVG data cards in Phase 1",
+   "Zero paid image or Kling video spend until script, pacing, and layout pass the spend gate.",
+   0.92
+  ]
+ ]
 }

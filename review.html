@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>📝 Review · The Remix Engine: What Ben Affleck Got Right About AI</title>
+<title>📝 Review · Why 2027 Will Break Traditional Careers | Tony Robbins Explainer</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Outfit:wght@700;800&display=swap" rel="stylesheet">
 <style>
@@ -36,7 +36,11 @@
   .form{padding:16px;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
   .form-top{display:flex;gap:8px;align-items:center}
   .stamp{font:600 14px 'JetBrains Mono',monospace;color:#070b14;background:var(--teal);border-radius:6px;padding:4px 8px;cursor:pointer;white-space:nowrap}
+  .stamp.indep{background:rgba(255,255,255,.12);color:var(--ink);border:1px dashed var(--teal)}
   .stamp[title]{cursor:pointer}
+  .indep-lbl{display:inline-flex;align-items:center;gap:5px;font:600 12px 'JetBrains Mono',monospace;color:var(--muted);cursor:pointer;white-space:nowrap;user-select:none;padding:4px 8px;border-radius:6px;border:1px solid var(--line);background:var(--panel2)}
+  .indep-lbl:hover{border-color:var(--teal);color:var(--ink)}
+  .indep-lbl input{accent-color:var(--teal);cursor:pointer}
   select,textarea,button{font:inherit;color:var(--ink)}
   select{background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:6px 8px;font-size:13px}
   textarea{background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:10px;font-size:14px;line-height:1.45;resize:vertical;min-height:84px}
@@ -94,7 +98,7 @@
 </head>
 <body>
 <header>
-  <div class="brand">📝 Review · The Remix Engine: What Ben Affleck Got Right About AI</div>
+  <div class="brand">📝 Review · Why 2027 Will Break Traditional Careers | Tony Robbins Explainer</div>
   <div class="links">
     <select id="vsel" class="vsel" title="Versions: notes are kept per version"></select>
     <button class="btn primary" id="stagesBtn" title="What happens next">🗺️ Stages</button>
@@ -116,13 +120,14 @@
     <div class="now"><span class="tc" id="nowTc">00:00.0</span><span class="scene-name" id="nowScene"></span></div>
     <div class="vo-line" id="nowLine"></div>
     <details class="hist" id="histBox" open><summary>🕘 Previous changes (what each version changed)</summary><div id="hist"></div></details>
-    <div class="keys"><b>N</b> new note at playhead · <b>Space</b> play/pause (outside text box) · <b>←/→</b> ±2 s · <b>,/.</b> ±1 frame · <b>Ctrl/⌘+Enter</b> save note</div>
+    <div class="keys"><b>N</b> new note · <b>G</b> general note (no timecode) · <b>Space</b> / <b>K</b> play/pause · <b>J</b> / <b>L</b> −5 s / +5 s · <b>←/→</b> ±2 s · <b>,/.</b> ±1 frame · <b>Ctrl/⌘+Enter</b> save</div>
   </section>
 
   <aside>
     <div class="form">
-      <div class="form-top">
+      <div class="form-top" style="flex-wrap:wrap">
         <span class="stamp" id="formTc" title="Click to re-stamp at the current playhead">00:00.0</span>
+        <label class="indep-lbl" title="Timecode-independent note (applies to the whole video or review tool)"><input type="checkbox" id="noTc"> 🌐 No timecode</label>
         <select id="cat">
           <option value="visual">🎨 Visual</option>
           <option value="voice">🎙️ Voice</option>
@@ -245,7 +250,7 @@ function drawTimeline() {
     tl.appendChild(d);
   });
   const colors = {visual: "#0bb5a4", voice: "#7aa2ff", script: "#f2c14e", timing: "#e5470e", fact: "#ff7ab6", other: "#8fa3b0"};
-  notes.forEach(n => {
+  notes.filter(n => !n.noTc && n.t != null).forEach(n => {
     const m = document.createElement("div");
     m.className = "mk"; m.style.left = (n.t / total * 100) + "%"; m.style.background = colors[n.cat] || "#fff";
     m.title = fmt(n.t) + " · " + n.text.slice(0, 80);
@@ -258,51 +263,59 @@ function drawTimeline() {
 function moveHead() { const h = $("head"); if (h) h.style.left = (vid.currentTime / total * 100) + "%"; }
 tl.addEventListener("click", e => { const r = tl.getBoundingClientRect(); seek((e.clientX - r.left) / r.width * total); });
 
+function syncStampUi() {
+  const indep = $("noTc").checked;
+  $("formTc").textContent = indep ? "🌐 GENERAL" : fmt(stampT);
+  $("formTc").classList.toggle("indep", indep);
+}
+$("noTc").addEventListener("change", syncStampUi);
+
 function seek(t) { vid.currentTime = Math.max(0, Math.min(total, t)); updateNow(); }
 function updateNow() {
   const t = vid.currentTime, s = sceneAt(t);
   $("nowTc").textContent = fmt(t);
   $("nowScene").textContent = s.label || "";
   $("nowLine").textContent = lines[s.id] || "";
-  if (!editingId && document.activeElement !== $("txt")) { stampT = t; $("formTc").textContent = fmt(t); }
+  if (!editingId && document.activeElement !== $("txt")) { stampT = t; syncStampUi(); }
   moveHead();
 }
 vid.addEventListener("timeupdate", updateNow);
 vid.addEventListener("seeked", updateNow);
 
-function startNote() {
-  vid.pause(); stampT = vid.currentTime; $("formTc").textContent = fmt(stampT);
+function startNote(general = false) {
+  vid.pause(); stampT = vid.currentTime; $("noTc").checked = !!general; syncStampUi();
   $("txt").focus();
 }
-$("txt").addEventListener("focus", () => { if (!editingId) { vid.pause(); stampT = vid.currentTime; $("formTc").textContent = fmt(stampT); } });
-$("formTc").onclick = () => { stampT = vid.currentTime; $("formTc").textContent = fmt(stampT); };
+$("txt").addEventListener("focus", () => { if (!editingId) { vid.pause(); stampT = vid.currentTime; syncStampUi(); } });
+$("formTc").onclick = () => { $("noTc").checked = false; stampT = vid.currentTime; syncStampUi(); };
 
 function saveNote() {
   const text = $("txt").value.trim();
   if (!text) { $("txt").focus(); return; }
-  const s = sceneAt(stampT);
+  const noTc = $("noTc").checked;
+  const s = noTc ? {id: "all", label: "General (timecode-independent)"} : sceneAt(stampT);
   if (editingId) {
     const n = notes.find(x => x.id === editingId);
-    Object.assign(n, {t: stampT, scene: s.id, sceneLabel: s.label, cat: $("cat").value, prio: $("prio").value, text});
+    Object.assign(n, {noTc, t: noTc ? null : +stampT.toFixed(2), scene: s.id, sceneLabel: s.label, cat: $("cat").value, prio: $("prio").value, text});
     editingId = null; $("cancelBtn").hidden = true; $("saveBtn").textContent = "＋ Add note";
     toast("Note updated");
   } else {
-    notes.push({id: Date.now().toString(36), t: +stampT.toFixed(2), scene: s.id, sceneLabel: s.label, cat: $("cat").value, prio: $("prio").value, text, created: new Date().toISOString()});
-    toast("Note added at " + fmt(stampT));
+    notes.push({id: Date.now().toString(36), noTc, t: noTc ? null : +stampT.toFixed(2), scene: s.id, sceneLabel: s.label, cat: $("cat").value, prio: $("prio").value, text, created: new Date().toISOString()});
+    toast(noTc ? "General note added" : "Note added at " + fmt(stampT));
   }
-  $("txt").value = ""; save(); renderList(); drawTimeline(); $("txt").blur(); updateNow();
+  $("txt").value = ""; $("noTc").checked = false; save(); renderList(); drawTimeline(); $("txt").blur(); updateNow();
 }
 $("saveBtn").onclick = saveNote;
-$("cancelBtn").onclick = () => { editingId = null; $("txt").value = ""; $("cancelBtn").hidden = true; $("saveBtn").textContent = "＋ Add note"; updateNow(); };
+$("cancelBtn").onclick = () => { editingId = null; $("txt").value = ""; $("noTc").checked = false; $("cancelBtn").hidden = true; $("saveBtn").textContent = "＋ Add note"; updateNow(); };
 $("txt").addEventListener("keydown", e => { if (e.key === "Enter" && (e.metaKey || e.ctrlKey)) { e.preventDefault(); saveNote(); } if (e.key === "Escape") $("txt").blur(); });
 
 function renderList() {
-  notes.sort((a, b) => a.t - b.t);
+  notes.sort((a, b) => (a.noTc ? -1 : a.t) - (b.noTc ? -1 : b.t));
   $("count").textContent = notes.length + (notes.length === 1 ? " NOTE" : " NOTES");
   const list = $("list");
-  if (!notes.length) { list.innerHTML = '<div class="empty">No notes yet.<br>Play the video, press <b>N</b> (or click the box above) where something should change, type, and press <b>⌘/Ctrl+Enter</b>.<br><br>When you’re done, hit <b>📋 Copy for Claude</b> and paste it in the chat.</div>'; return; }
+  if (!notes.length) { list.innerHTML = '<div class="empty">No notes yet.<br>Play the video, press <b>N</b> for a timecoded note or <b>G</b> for a general (timecode-independent) note, type, and press <b>⌘/Ctrl+Enter</b>.<br><br>When you’re done, hit <b>📋 Copy for Claude</b> and paste it in the chat.</div>'; return; }
   list.innerHTML = notes.map(n => `<div class="note c-${n.cat}" data-id="${n.id}">
-    <div class="meta"><span class="t">${fmt(n.t)}</span><span>${n.scene.toUpperCase()}</span><span class="cat">${catIcon[n.cat] || ""} ${n.cat}</span><span class="cat">${prioLabel[n.prio] || ""}</span>
+    <div class="meta"><span class="t">${n.noTc ? "🌐 GENERAL" : fmt(n.t)}</span><span>${(n.scene || "ALL").toUpperCase()}</span><span class="cat">${catIcon[n.cat] || ""} ${n.cat}</span><span class="cat">${prioLabel[n.prio] || ""}</span>
     <span class="x"><button data-act="edit" title="Edit">✎</button><button data-act="del" title="Delete">✕</button></span></div>
     <div class="txt">${esc(n.text)}</div></div>`).join("");
 }
@@ -312,18 +325,19 @@ $("list").addEventListener("click", e => {
   const act = e.target.dataset.act;
   if (act === "del") { notes = notes.filter(x => x !== n); save(); renderList(); drawTimeline(); toast("Deleted"); return; }
   if (act === "edit") {
-    editingId = n.id; stampT = n.t; $("formTc").textContent = fmt(n.t); $("cat").value = n.cat; $("prio").value = n.prio; $("txt").value = n.text;
-    $("cancelBtn").hidden = false; $("saveBtn").textContent = "✔ Update note"; seek(n.t); vid.pause(); $("txt").focus(); return;
+    editingId = n.id; $("noTc").checked = !!n.noTc; stampT = n.t || vid.currentTime; syncStampUi(); $("cat").value = n.cat; $("prio").value = n.prio; $("txt").value = n.text;
+    $("cancelBtn").hidden = false; $("saveBtn").textContent = "✔ Update note"; if (!n.noTc && n.t != null) seek(n.t); vid.pause(); $("txt").focus(); return;
   }
-  seek(n.t); highlight(n.id);
+  if (!n.noTc && n.t != null) seek(n.t); highlight(n.id);
 });
 function highlight(id) { document.querySelectorAll(".note").forEach(el => el.classList.toggle("active", el.dataset.id === id)); const el = document.querySelector(`.note[data-id="${id}"]`); if (el) el.scrollIntoView({block: "nearest"}); }
 
 function toMarkdown() {
   const out = [`## Feedback on ${VERSION} (${notes.length} notes)`, ""];
   notes.forEach((n, i) => {
-    out.push(`${i + 1}. **[${fmt(n.t)}] ${n.scene.toUpperCase()} · ${n.cat} · ${prioLabel[n.prio]}**: ${n.text.replace(/\n+/g, " / ")}`);
-    const line = lines[n.scene]; if (line) out.push(`   > scene line: "${line.slice(0, 140)}${line.length > 140 ? "…" : ""}"`);
+    const loc = n.noTc ? `[GENERAL] ALL` : `[${fmt(n.t)}] ${(n.scene || "?").toUpperCase()}`;
+    out.push(`${i + 1}. **${loc} · ${n.cat} · ${prioLabel[n.prio]}**: ${n.text.replace(/\n+/g, " / ")}`);
+    if (!n.noTc) { const line = lines[n.scene]; if (line) out.push(`   > scene line: "${line.slice(0, 140)}${line.length > 140 ? "…" : ""}"`); }
   });
   return out.join("\n");
 }
@@ -352,10 +366,14 @@ $("clearBtn").onclick = () => {
 
 document.addEventListener("keydown", e => {
   if (!$("stagesModal").hidden) { if (e.key === "Escape") closeStages(); return; }
-  const typing = ["TEXTAREA", "INPUT", "SELECT"].includes(document.activeElement.tagName);
+  const tag = (document.activeElement && document.activeElement.tagName) || "";
+  const typing = ["TEXTAREA", "INPUT", "SELECT"].includes(tag) && document.activeElement.type !== "checkbox";
   if (typing) return;
-  if (e.key === "n" || e.key === "N") { e.preventDefault(); startNote(); }
-  else if (e.code === "Space" && document.activeElement !== vid) { e.preventDefault(); vid.paused ? vid.play() : vid.pause(); }
+  if (e.key === "n" || e.key === "N") { e.preventDefault(); startNote(false); }
+  else if (e.key === "g" || e.key === "G") { e.preventDefault(); startNote(true); }
+  else if (e.code === "Space" || e.key === "k" || e.key === "K") { e.preventDefault(); vid.paused ? vid.play() : vid.pause(); }
+  else if (e.key === "j" || e.key === "J") { e.preventDefault(); seek(vid.currentTime - 5); }
+  else if (e.key === "l" || e.key === "L") { e.preventDefault(); seek(vid.currentTime + 5); }
   else if (e.key === "ArrowRight") { e.preventDefault(); seek(vid.currentTime + 2); }
   else if (e.key === "ArrowLeft") { e.preventDefault(); seek(vid.currentTime - 2); }
   else if (e.key === ".") { vid.pause(); seek(vid.currentTime + 1 / FPS); }

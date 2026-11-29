@@ -15,7 +15,7 @@
     "id": "s03",
     "label": "Creator Intro: Hi, I'm Rifat",
     "visual": "Friendly intro card: 'Hi, I'm Rifat 👋', UK badge, tech emblems (IBM, Microsoft, Goldman Sachs, Accenture, Capgemini), core mission 'BUILD & FIX AI SYSTEMS', footer note 'VIEWS ARE MY OWN'.",
-    "text": "Quick intro before we begin. I am Rifat Erdem Sahin, based in the United Kingdom. Over twenty years, I have worked with IBM, Microsoft, Goldman Sachs, Accenture, and Capgemini. My mission is helping professionals master agentic systems and take command of their careers. The views here are entirely my own."
+    "text": "Quick intro before we begin. I am Rifat Erdem Şahin, based in the United Kingdom. Over twenty years, I have worked with IBM, Microsoft, Goldman Sachs, Accenture, and Capgemini. My mission is helping professionals master agentic systems and take command of their careers. The views here are entirely my own."
   },
   {
     "id": "s04",
@@ -44,7 +44,7 @@
   {
     "id": "s08",
     "label": "Rule 2: Build Agency, Not Credentials",
-    "visual": "Dark cockpit. Bold banner 'RULE 2: BUILD AGENCY, NOT CREDENTIALS'. Struck through in orange: '4-YEAR DEGREE SYLLABUS'. Rising in teal: 'DEPLOYED AGENTS & WORKING CODE'. Metric: 'HIGH SCHOOL BUILDERS OUT-HIRING GRADS'.",
+    "visual": "Dark cockpit. Bold banner 'RULE 2: BUILD AGENCY, NOT CREDENTIALS'. Struck through in orange: '4-YEAR DEGREE SYLLABUS'. Rising in teal: 'DEPLOYED AGENTS & WORKING CODE'. Bottom banner: 'DELIVERY PILOT SKOOL COURSES: skool.com/delivery-pilot-8938'.",
     "text": "Rule two: build agency, not credentials. A four year university degree cannot update as fast as weekly model releases. For the first time in fifty years, young hands-on builders are outpacing credentialed graduates. Value no longer belongs to who memorizes theory, but to who can deploy functional systems that deliver results."
   },
   {
@@ -92,7 +92,7 @@
   {
     "id": "s16",
     "label": "CTA Close: take the pilot seat",
-    "visual": "Dark cockpit finish. Large title: 'TAKE THE PILOT SEAT'. Call to action: 'SUBSCRIBE & BUILD WITH US'. Links and pointers: 'github.com/rifaterdemsahin · LIVE REVIEW PLAYER'. Channel badge: 'RIFAT ERDEM SAHIN'.",
-    "text": "The coming years will challenge everything we took for granted about work and meaning, but the opportunity to create has never been greater. Do not wait for permission. Step into the pilot seat, start building with artificial intelligence today, and subscribe to join us as we master the future together."
+    "visual": "Dark cockpit finish. Large title: 'TAKE THE PILOT SEAT'. Call to action: 'DELIVERY PILOT ON SKOOL · FREE FOR STUDENTS'. Link: 'https://www.skool.com/delivery-pilot-8938'.",
+    "text": "The coming years will challenge everything we took for granted about work and meaning, but the opportunity to create has never been greater. Join our Delivery Pilot courses on Skool, free for students, with the link in the description. Step into the pilot seat, start building and fixing AI systems today, and I will see you in the cockpit."
   }
 ]

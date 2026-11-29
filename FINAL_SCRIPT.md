@@ -1,6 +1,6 @@
 # 🎙️ FINAL SCRIPT: Why 2027 Will Break Traditional Careers | Tony Robbins Explainer
 
-**Version:** draft-v1 · **Runtime:** 06:07.7 · **Scenes:** 16 · **Narration:** 783 words · **Voice:** kokoro · bm_george
+**Version:** draft-v1 · **Runtime:** 06:09.4 · **Scenes:** 16 · **Narration:** 792 words · **Voice:** kokoro · bm_george
 
 **Based on:** Tony Robbins on The Diary of A CEO, via the clip https://youtu.be/wc6-X5Z4hpk, expanded with verified context. Style and process: [MASTER_SPEC.md](MASTER_SPEC.md) · sources: [SPEC.md](SPEC.md).
 
@@ -14,7 +14,7 @@ By twenty twenty seven, the traditional career ladder will fracture. Tony Robbin
 
 Most analysts ask how many jobs will vanish. That is the wrong question. Jobs are not merely about money; jobs are the anchor of modern dignity. Because artificial intelligence is moving so fast, it is raising the bar for everyone. We must build with artificial intelligence, and learn to fix it when it breaks.
 
-Quick intro before we begin. I am Rifat Erdem Sahin, based in the United Kingdom. Over twenty years, I have worked with IBM, Microsoft, Goldman Sachs, Accenture, and Capgemini. My mission is helping professionals master agentic systems and take command of their careers. The views here are entirely my own.
+Quick intro before we begin. I am Rifat Erdem Şahin, based in the United Kingdom. Over twenty years, I have worked with IBM, Microsoft, Goldman Sachs, Accenture, and Capgemini. My mission is helping professionals master agentic systems and take command of their careers. The views here are entirely my own.
 
 History proves what happens when technological transitions outrun human adaptation. In eighteen twelve, British textile workers smashed mechanical frames. In eighteen thirty, agricultural laborers destroyed threshing machines. When economic displacement strikes overnight, social panic follows. Our current revolution is compressed into just three years.
 
@@ -40,7 +40,7 @@ Rule four: learn to build and fix what artificial intelligence breaks. Anyone ca
 
 Here is your roadmap for twenty twenty-seven. Rule one: master the acceleration of commercial and geopolitical incentives. Rule two: build demonstrable agency rather than relying on credentials. Rule three: retool your workflow before enterprise restructuring strikes. And rule four: become the builder who diagnoses and fixes broken systems.
 
-The coming years will challenge everything we took for granted about work and meaning, but the opportunity to create has never been greater. Do not wait for permission. Step into the pilot seat, start building with artificial intelligence today, and subscribe to join us as we master the future together.
+The coming years will challenge everything we took for granted about work and meaning, but the opportunity to create has never been greater. Join our Delivery Pilot courses on Skool, free for students, with the link in the description. Step into the pilot seat, start building and fixing AI systems today, and I will see you in the cockpit.
 
 ---
 
@@ -71,7 +71,7 @@ The coming years will challenge everything we took for granted about work and me
 
 **Visual:** Friendly intro card: 'Hi, I'm Rifat 👋', UK badge, tech emblems (IBM, Microsoft, Goldman Sachs, Accenture, Capgemini), core mission 'BUILD & FIX AI SYSTEMS', footer note 'VIEWS ARE MY OWN'.
 
-**Narrator:** Quick intro before we begin. I am Rifat Erdem Sahin, based in the United Kingdom. Over twenty years, I have worked with IBM, Microsoft, Goldman Sachs, Accenture, and Capgemini. My mission is helping professionals master agentic systems and take command of their careers. The views here are entirely my own.
+**Narrator:** Quick intro before we begin. I am Rifat Erdem Şahin, based in the United Kingdom. Over twenty years, I have worked with IBM, Microsoft, Goldman Sachs, Accenture, and Capgemini. My mission is helping professionals master agentic systems and take command of their careers. The views here are entirely my own.
 
 ### 04 · Historical data: when transitions move too fast
 `01:04.0 → 01:27.2` · 22.8 s voice · 44 words · light scene
@@ -85,7 +85,7 @@ The coming years will challenge everything we took for granted about work and me
 ### 05 · Rule 1: Master the Acceleration
 `01:28.2 → 01:50.5` · 21.9 s voice · 51 words · dark scene
 
-**On screen:** FOUNDATION LAW · *Two unstoppable forces guarantee exponential velocity.*
+**On screen:** FOUNDATION LAW · *RULE 1Master the Acceleration 🚀*
 
 **Visual:** Dark cockpit. Large header 'RULE 1: MASTER THE ACCELERATION'. Split graphic: left 'THE CARROT: 1 TRILLION DOLLAR UPSIDE' in teal; right 'THE STICK: GEOPOLITICAL AI RACE' in orange. Bottom banner: 'NO BRAKES ON FRONTIER COMPUTE'.
 
@@ -112,9 +112,9 @@ The coming years will challenge everything we took for granted about work and me
 ### 08 · Rule 2: Build Agency, Not Credentials
 `02:38.2 → 03:00.5` · 21.9 s voice · 51 words · dark scene
 
-**On screen:** THE REPUTATION SHIFT · *Static diplomas are losing. Working systems win.*
+**On screen:** THE REPUTATION SHIFT · *RULE 2Build Agency, Not Credentials 📜*
 
-**Visual:** Dark cockpit. Bold banner 'RULE 2: BUILD AGENCY, NOT CREDENTIALS'. Struck through in orange: '4-YEAR DEGREE SYLLABUS'. Rising in teal: 'DEPLOYED AGENTS & WORKING CODE'. Metric: 'HIGH SCHOOL BUILDERS OUT-HIRING GRADS'.
+**Visual:** Dark cockpit. Bold banner 'RULE 2: BUILD AGENCY, NOT CREDENTIALS'. Struck through in orange: '4-YEAR DEGREE SYLLABUS'. Rising in teal: 'DEPLOYED AGENTS & WORKING CODE'. Bottom banner: 'DELIVERY PILOT SKOOL COURSES: skool.com/delivery-pilot-8938'.
 
 **Narrator:** Rule two: build agency, not credentials. A four year university degree cannot update as fast as weekly model releases. For the first time in fifty years, young hands-on builders are outpacing credentialed graduates. Value no longer belongs to who memorizes theory, but to who can deploy functional systems that deliver results.
 
@@ -139,7 +139,7 @@ The coming years will challenge everything we took for granted about work and me
 ### 11 · Rule 3: Retool Before the Shock
 `03:48.5 → 04:10.3` · 21.4 s voice · 50 words · dark scene
 
-**On screen:** EXECUTION STRATEGY · *Do not wait for leadership. Retool your workflow today.*
+**On screen:** EXECUTION STRATEGY · *RULE 3Retool Before the Shock 🛠️*
 
 **Visual:** Dark cockpit. Header 'RULE 3: RETOOL BEFORE THE SHOCK'. Split pathway: 'PATH A: WAIT FOR CORPORATE DOWNSIZING' (orange drop); 'PATH B: SELF-DIRECTED AGENT MASTERY' (teal ascent). Metric: '8.7M JOBS LOST IN 2008'.
 
@@ -166,7 +166,7 @@ The coming years will challenge everything we took for granted about work and me
 ### 14 · Rule 4: Learn to Build and Fix What Breaks
 `04:58.1 → 05:19.8` · 21.3 s voice · 48 words · dark scene
 
-**On screen:** THE ULTIMATE MOAT · *Prompting is a commodity. Fixing systems is the career.*
+**On screen:** THE ULTIMATE MOAT · *RULE 4Learn to Build and Fix What Breaks 🔧*
 
 **Visual:** Dark cockpit. Header 'RULE 4: LEARN TO BUILD AND FIX WHAT BREAKS'. Blueprint view: 'THE BUILDER'S MOAT: ARCHITECTURE · PROMPT COMPOSITION · RUNTIME DEBUGGING'. Seal of quality: 'RELIABILITY OVER HYPE'.
 
@@ -182,10 +182,10 @@ The coming years will challenge everything we took for granted about work and me
 **Narrator:** Here is your roadmap for twenty twenty-seven. Rule one: master the acceleration of commercial and geopolitical incentives. Rule two: build demonstrable agency rather than relying on credentials. Rule three: retool your workflow before enterprise restructuring strikes. And rule four: become the builder who diagnoses and fixes broken systems.
 
 ### 16 · CTA Close: take the pilot seat
-`05:44.9 → 06:03.7` · 18.4 s voice · 50 words · dark scene
+`05:44.9 → 06:05.4` · 20.1 s voice · 59 words · dark scene
 
 **On screen:** START TODAY · *Step up and take the pilot seat.*
 
-**Visual:** Dark cockpit finish. Large title: 'TAKE THE PILOT SEAT'. Call to action: 'SUBSCRIBE & BUILD WITH US'. Links and pointers: 'github.com/rifaterdemsahin · LIVE REVIEW PLAYER'. Channel badge: 'RIFAT ERDEM SAHIN'.
+**Visual:** Dark cockpit finish. Large title: 'TAKE THE PILOT SEAT'. Call to action: 'DELIVERY PILOT ON SKOOL · FREE FOR STUDENTS'. Link: 'https://www.skool.com/delivery-pilot-8938'.
 
-**Narrator:** The coming years will challenge everything we took for granted about work and meaning, but the opportunity to create has never been greater. Do not wait for permission. Step into the pilot seat, start building with artificial intelligence today, and subscribe to join us as we master the future together.
+**Narrator:** The coming years will challenge everything we took for granted about work and meaning, but the opportunity to create has never been greater. Join our Delivery Pilot courses on Skool, free for students, with the link in the description. Step into the pilot seat, start building and fixing AI systems today, and I will see you in the cockpit.

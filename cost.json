@@ -1,13 +1,20 @@
 {
  "title": "Why 2027 Will Break Traditional Careers | Tony Robbins Explainer",
  "version": "draft-v1",
- "cap": 4.0,
+ "cap": null,
  "total": 0,
  "calls": 0,
  "per_minute": 0.0,
- "origin": {},
- "elapsed_from_repo_min": 0,
- "runtime_s": 367.7,
+ "origin": {
+  "repo": "rifaterdemsahin/work-and-meaning",
+  "repo_created": "2026-11-29T09:24:41",
+  "first_commit": "2026-11-29T09:24:42",
+  "brief_committed": "2026-11-29T09:27:00",
+  "agent_started": "2026-11-29T09:27:00",
+  "research_url": "https://rifaterdemsahin.github.io/youtube-research/future-of-work.html"
+ },
+ "elapsed_from_repo_min": 24.9,
+ "runtime_s": 369.42,
  "by_category": [],
  "stages": [
   {
@@ -20,19 +27,21 @@
    "done": false,
    "unknown": true,
    "elapsed_min": null,
-   "what": ""
+   "what": "Reverse response marketing: the youtube-research project (Outlier Scout) ranks videos in my field by response (views \u00f7 subscribers); I watch the top ones and pick one I can use (Why 2027 Will Break Traditional Careers | Tony Robbins, wc6-X5Z4hpk). Done before the repo exists, so not timed."
   },
   {
    "n": 1,
    "stage": "Draft rounds",
-   "rounds": [],
-   "agent_min": 0.0,
-   "machine_min": 0.0,
+   "rounds": [
+    "draft-v1"
+   ],
+   "agent_min": 24.9,
+   "machine_min": 6.0,
    "usd": 0,
-   "done": false,
+   "done": true,
    "unknown": false,
-   "elapsed_min": null,
-   "what": ""
+   "elapsed_min": 24.9,
+   "what": "repo created + prompt \u2192 download + whisper (wc6-X5Z4hpk), verify 8 claims, script 16 scenes, Kokoro voice (bm_george), compose, QA check (0 errors, -21.9 dB), render draft-v1.mp4 (6:07), build review/cost/claims/pipeline suite"
   },
   {
    "n": 2,
@@ -95,11 +104,27 @@
    "what": ""
   }
  ],
- "agent_minutes": 0.0,
+ "agent_minutes": 24.9,
  "review_wait_minutes": 0,
- "previous": {},
- "previous_total": 0,
- "savings": [],
+ "previous": {
+  "Video": 0.7,
+  "Voice": 0.47,
+  "Stills": 0.16,
+  "Music + other": 0.06
+ },
+ "previous_total": 1.39,
+ "savings": [
+  [
+   "Phase 1 free draft first (Kokoro TTS)",
+   "All 16 scenes voiced locally with Kokoro bm_george before any paid fal.ai call.",
+   0.47
+  ],
+  [
+   "HTML/SVG data cards in Phase 1",
+   "Zero paid image or Kling video spend until script, pacing, and layout pass the spend gate.",
+   0.92
+  ]
+ ],
  "log": [],
  "generated": "2026-11-29"
 }

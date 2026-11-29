@@ -1,0 +1,48 @@
+{
+ "note": "Clock starts at the GitHub repo creation (origin.repo_created). Agent time = start to the shipped commit of each round (the first round starts at repo creation, so it includes the creator writing the brief). Machine = long jobs inside it. Elapsed = time from repo creation to the end of the stage. Stage 0 (research) happens before the repo exists and is not logged. Times UTC.",
+ "stages": [
+  {
+   "n": 0,
+   "name": "Research · reverse response marketing",
+   "unknown": true,
+   "rounds": [],
+   "what": "Reverse response marketing: the youtube-research project (Outlier Scout) ranks videos in my field by response (views ÷ subscribers); I watch the top ones and pick one I can use (Why 2027 Will Break Traditional Careers | Tony Robbins, wc6-X5Z4hpk). Done before the repo exists, so not timed.",
+   "links": [
+    [
+     "Research: future of work",
+     "https://rifaterdemsahin.github.io/youtube-research/future-of-work.html"
+    ],
+    [
+     "youtube-research repo",
+     "https://github.com/rifaterdemsahin/youtube-research"
+    ]
+   ]
+  },
+  {
+   "n": 1,
+   "name": "Draft rounds",
+   "rounds": [
+    {
+     "id": "draft-v1",
+     "start": "2026-11-29T09:24:41",
+     "end": "2026-11-29T09:49:38",
+     "what": "repo created + prompt → download + whisper (wc6-X5Z4hpk), verify 8 claims, script 16 scenes, Kokoro voice (bm_george), compose, QA check (0 errors, -21.9 dB), render draft-v1.mp4 (6:07), build review/cost/claims/pipeline suite",
+     "machine": {
+      "Ingest + Whisper": 120,
+      "Kokoro voice (16 scenes)": 115,
+      "Draft render (6:07 1080p)": 125
+     }
+    }
+   ]
+  }
+ ],
+ "review_waits": [],
+ "origin": {
+  "repo": "rifaterdemsahin/work-and-meaning",
+  "repo_created": "2026-11-29T09:24:41",
+  "first_commit": "2026-11-29T09:24:42",
+  "brief_committed": "2026-11-29T09:27:00",
+  "agent_started": "2026-11-29T09:27:00",
+  "research_url": "https://rifaterdemsahin.github.io/youtube-research/future-of-work.html"
+ }
+}

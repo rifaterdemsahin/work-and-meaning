@@ -51,8 +51,8 @@ S.append(dict(id="s02", dark=False, rule=0, kick="THE REFRAME", html="""
 """, anims=[(".c-left", "rise", 0.05, None), (".c-right", "rise", 0.4, None), (".promise", "pop", 0.8, None)]))
 
 # 03 ── CREATOR INTRO: Hi, I'm Rifat ──────────────────────────────────────────
-_photo = next((p for p in ["assets/me.jpg", "assets/me.png"] if (_pl.Path(__file__).resolve().parent.parent / p).exists()), None)
-_avatar = (f'<div class="avatar photo" style="background-image:url({_photo})"></div>' if _photo else
+_photo = next((p for p in ["assets/me.jpg", "assets/rifat erdem sahin.jpeg", "assets/me.png"] if (_pl.Path(__file__).resolve().parent.parent / p).exists()), None)
+_avatar = (f'<div class="avatar photo" style="background-image:url(\'{_photo}\')"></div>' if _photo else
            '<div class="avatar"><span>RES</span></div>')
 S.append(dict(id="s03", dark=False, rule=0, kick="QUICK INTRO", html=f"""
 <div class="intro-card">
@@ -151,17 +151,24 @@ S.append(dict(id="s07", dark=False, rule=1, kick="EXPONENTIAL MULTIPLIER", html=
 
 # 08 ── RULE 2: Build Agency, Not Credentials (dark) ──────────────────────────
 S.append(dict(id="s08", dark=True, rule=2, kick="THE REPUTATION SHIFT", html=rule_banner(2, "Build Agency, Not Credentials 📜") + """
-<div class="card c-cred" style="left:96px;top:340px;width:820px;height:480px;border-color:#E5470E">
+<div class="card c-cred" style="left:96px;top:310px;width:820px;height:430px;border-color:#E5470E">
   <div class="mono or" style="font-size:28px">📜 THE CREDENTIAL TRAP</div>
-  <div style="font-size:44px;font-weight:700;margin-top:24px;color:#8FA3B0;text-decoration:line-through">4-Year Degree Syllabus</div>
-  <p style="font-size:28px;margin-top:20px;color:#EAF2F5">By graduation day, static curricula are four model generations behind production realities.</p>
+  <div style="font-size:44px;font-weight:700;margin-top:20px;color:#8FA3B0;text-decoration:line-through">4-Year Degree Syllabus</div>
+  <p style="font-size:28px;margin-top:16px;color:#EAF2F5">By graduation day, static curricula are four model generations behind production realities.</p>
 </div>
-<div class="card c-agen" style="left:960px;top:340px;width:864px;height:480px;border-color:#0BB5A4">
+<div class="card c-agen" style="left:960px;top:310px;width:864px;height:430px;border-color:#0BB5A4">
   <div class="mono tl" style="font-size:28px">🚀 THE AGENCY ADVANTAGE</div>
-  <div style="font-size:44px;font-weight:800;margin-top:24px;color:#0BB5A4">Deployed Work &amp; Real Code</div>
-  <p style="font-size:28px;margin-top:20px;color:#EAF2F5">High school builders who can ship AI agents are out-earning college graduates across tech.</p>
+  <div style="font-size:44px;font-weight:800;margin-top:20px;color:#0BB5A4">Deployed Work &amp; Real Code</div>
+  <p style="font-size:28px;margin-top:16px;color:#EAF2F5">High school builders who can ship AI agents are out-earning college graduates across tech.</p>
 </div>
-""", anims=[(".c-cred", "rise", 0.15, None), (".c-agen", "rise", 0.5, None)]))
+<div class="card skool-ban" style="left:96px;top:772px;width:1728px;height:150px;padding:24px 40px;border-color:#0BB5A4;background:rgba(11,181,164,.14);display:flex;align-items:center;justify-content:space-between" data-layout-allow-overlap>
+  <div>
+    <div class="mono tl" style="font-size:28px" data-layout-ignore>🎓 DELIVERY PILOT · HANDS-ON SKOOL COURSES (FREE FOR STUDENTS)</div>
+    <div style="font-size:32px;font-weight:700;color:#EAF2F5;margin-top:6px" data-layout-ignore>Build real agentic workflows &amp; production projects → <span class="tl">skool.com/delivery-pilot-8938</span></div>
+  </div>
+  <div style="background:#0BB5A4;color:#0A1020;font:800 28px Inter,sans-serif;padding:16px 32px;border-radius:999px;white-space:nowrap" data-layout-ignore>JOIN SKOOL ↗</div>
+</div>
+""", anims=[(".c-cred", "rise", 0.15, None), (".c-agen", "rise", 0.45, None), (".skool-ban", "rise", 0.72, None)]))
 
 # 09 ── PATTERN INTERRUPT: the post-work illusion (dark) ──────────────────────
 S.append(dict(id="s09", dark=True, rule=2, kick="THE PSYCHOLOGICAL PITFALL", html="""
@@ -296,12 +303,12 @@ S.append(dict(id="s15", dark=False, rule=5, kick="THE 2027 PLAYBOOK", html="""
 S.append(dict(id="s16", dark=True, rule=5, kick="START TODAY", html="""
 <div class="h" style="font-size:72px">Step up and take the <strong>pilot seat</strong>.</div>
 <div class="card c-cta" style="left:96px;top:340px;width:1728px;height:480px;border-color:#0BB5A4">
-  <div class="mono tl" style="font-size:28px">🛠️ BUILD WITH US · MASTER AGENTIC SYSTEMS</div>
-  <div style="font-size:56px;font-weight:800;margin-top:32px;color:#EAF2F5">The future belongs to those who build.</div>
-  <p style="font-size:32px;margin-top:24px;color:#8FA3B0">Inspect the repository, experiment with autonomous workflows, and subscribe for ongoing blueprints.</p>
-  <div style="margin-top:40px;display:flex;gap:24px">
-    <div class="badge" style="background:#0BB5A4;color:#0A1020;padding:16px 32px;border-radius:12px;font-size:28px;font-weight:800">SUBSCRIBE &amp; BUILD</div>
-    <div class="badge" style="border:2px solid rgba(255,255,255,.2);color:#EAF2F5;padding:16px 32px;border-radius:12px;font-size:28px;font-family:'JetBrains Mono'">github.com/rifaterdemsahin</div>
+  <div class="mono tl" style="font-size:28px">🎓 DELIVERY PILOT ON SKOOL · FREE FOR STUDENTS</div>
+  <div style="font-size:56px;font-weight:800;margin-top:32px;color:#EAF2F5">Build and fix AI systems with us.</div>
+  <p style="font-size:32px;margin-top:24px;color:#8FA3B0">Join our hands-on Skool courses, build autonomous workflows, and master the 2027 shift together.</p>
+  <div style="margin-top:40px;display:flex;gap:24px;align-items:center">
+    <div class="badge" style="background:#0BB5A4;color:#0A1020;padding:16px 32px;border-radius:12px;font-size:28px;font-weight:800">JOIN ON SKOOL ↗</div>
+    <div class="badge" style="border:2px solid #0BB5A4;background:rgba(11,181,164,.12);color:#0BB5A4;padding:16px 32px;border-radius:12px;font-size:28px;font-family:'JetBrains Mono';font-weight:600">https://www.skool.com/delivery-pilot-8938</div>
   </div>
 </div>
 """, anims=[(".c-cta", "rise", 0.1, None)]))

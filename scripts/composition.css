@@ -20,7 +20,7 @@ html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:var(--p
 .card h3{font:800 56px/1.05 Outfit,sans-serif;margin-bottom:18px}
 .card p{font:500 32px/1.35 Inter,sans-serif;color:#4A5568;margin-top:10px}
 .num{font:400 120px/1 'Archivo Black',sans-serif;letter-spacing:-.03em}
-.org{color:var(--orange)}.tl{color:var(--teal)}.gr{color:var(--grey)}
+.org,.or{color:var(--orange)}.tl{color:var(--teal)}.gr{color:var(--grey)}
 svg{overflow:visible}
 .stamp{position:absolute;right:120px;top:110px;padding:20px 44px;border:8px solid var(--orange);color:var(--orange);font:400 110px/1 'Archivo Black',sans-serif;transform:rotate(-6deg);border-radius:16px}
 .strike .bar{position:absolute;left:-10px;right:-10px;top:50%;height:22px;background:var(--orange)}
@@ -44,8 +44,8 @@ svg{overflow:visible}
 .rules .r{display:flex;align-items:center;gap:40px;font:800 68px/1.05 Outfit,sans-serif}
 .rules .n{display:inline-flex;width:100px;height:100px;border-radius:50%;background:var(--teal);color:#0A1020;align-items:center;justify-content:center;font:400 56px 'Archivo Black',sans-serif}
 
-.card .mono.org{color:#C2410C}
-.dark .card .mono.org{color:var(--orange)}
+.card .mono.org,.card .mono.or{color:#C2410C}
+.dark .card .mono.org,.dark .card .mono.or{color:var(--orange)}
 
 /* ── v2 components ── */
 .rule-banner{position:absolute;left:96px;top:116px;display:flex;align-items:center;gap:36px}
@@ -166,6 +166,3 @@ svg{overflow:visible}
 .chip.gap{border-color:var(--orange);color:#C2410C;font-family:'JetBrains Mono',monospace;letter-spacing:.08em}
 .dark .chip.gap{color:var(--orange);border-color:var(--orange)}
 .chip.cav{max-width:744px}
-
-/* transformers v3: full-frame hero media behind these dark scenes (media kind "bg") */
-#s02.scene,#s15.scene{background-color:transparent}

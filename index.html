@@ -29,7 +29,7 @@ html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:var(--p
 .card h3{font:800 56px/1.05 Outfit,sans-serif;margin-bottom:18px}
 .card p{font:500 32px/1.35 Inter,sans-serif;color:#4A5568;margin-top:10px}
 .num{font:400 120px/1 'Archivo Black',sans-serif;letter-spacing:-.03em}
-.org{color:var(--orange)}.tl{color:var(--teal)}.gr{color:var(--grey)}
+.org,.or{color:var(--orange)}.tl{color:var(--teal)}.gr{color:var(--grey)}
 svg{overflow:visible}
 .stamp{position:absolute;right:120px;top:110px;padding:20px 44px;border:8px solid var(--orange);color:var(--orange);font:400 110px/1 'Archivo Black',sans-serif;transform:rotate(-6deg);border-radius:16px}
 .strike .bar{position:absolute;left:-10px;right:-10px;top:50%;height:22px;background:var(--orange)}
@@ -53,8 +53,8 @@ svg{overflow:visible}
 .rules .r{display:flex;align-items:center;gap:40px;font:800 68px/1.05 Outfit,sans-serif}
 .rules .n{display:inline-flex;width:100px;height:100px;border-radius:50%;background:var(--teal);color:#0A1020;align-items:center;justify-content:center;font:400 56px 'Archivo Black',sans-serif}
 
-.card .mono.org{color:#C2410C}
-.dark .card .mono.org{color:var(--orange)}
+.card .mono.org,.card .mono.or{color:#C2410C}
+.dark .card .mono.org,.dark .card .mono.or{color:var(--orange)}
 
 /* ── v2 components ── */
 .rule-banner{position:absolute;left:96px;top:116px;display:flex;align-items:center;gap:36px}
@@ -176,13 +176,10 @@ svg{overflow:visible}
 .dark .chip.gap{color:var(--orange);border-color:var(--orange)}
 .chip.cav{max-width:744px}
 
-/* transformers v3: full-frame hero media behind these dark scenes (media kind "bg") */
-#s02.scene,#s15.scene{background-color:transparent}
-
 </style>
 </head>
 <body>
-<div id="root" data-composition-id="main" data-start="0" data-duration="367.7" data-width="1920" data-height="1080">
+<div id="root" data-composition-id="main" data-start="0" data-duration="369.42" data-width="1920" data-height="1080">
 <section id="s01" class="scene clip dark" data-start="0.0" data-duration="21.09" data-track-index="0" data-track-kind="graphics">
 <div class="kick">2027 CAREER SHOCK</div><div class="h">By <strong>2027</strong>, the traditional career ladder fractures.</div>
 <div class="card q1" style="left:96px;top:340px;width:760px;height:490px;border-color:#E5470E">
@@ -218,7 +215,7 @@ svg{overflow:visible}
 </section>
 <section id="s03" class="scene clip" data-start="41.82" data-duration="22.84" data-track-index="0" data-track-kind="graphics">
 <div class="kick">QUICK INTRO</div><div class="intro-card">
-  <div class="avatar"><span>RES</span></div>
+  <div class="avatar photo" style="background-image:url('assets/me.jpg')"></div>
   <div class="intro-text">
     <div class="hi">Hi, I'm <span class="tl">Rifat</span> <span class="wave">👋</span></div>
     <div class="fullname">Rifat Erdem Sahin · 📍 United Kingdom</div>
@@ -301,15 +298,22 @@ svg{overflow:visible}
 </section>
 <section id="s08" class="scene clip dark" data-start="158.19" data-duration="23.97" data-track-index="1" data-track-kind="graphics">
 <div class="kick">THE REPUTATION SHIFT</div><div class="rule-banner"><span class="rn">RULE 2</span><span class="rt">Build Agency, Not Credentials 📜</span></div>
-<div class="card c-cred" style="left:96px;top:340px;width:820px;height:480px;border-color:#E5470E">
+<div class="card c-cred" style="left:96px;top:310px;width:820px;height:430px;border-color:#E5470E">
   <div class="mono or" style="font-size:28px">📜 THE CREDENTIAL TRAP</div>
-  <div style="font-size:44px;font-weight:700;margin-top:24px;color:#8FA3B0;text-decoration:line-through">4-Year Degree Syllabus</div>
-  <p style="font-size:28px;margin-top:20px;color:#EAF2F5">By graduation day, static curricula are four model generations behind production realities.</p>
+  <div style="font-size:44px;font-weight:700;margin-top:20px;color:#8FA3B0;text-decoration:line-through">4-Year Degree Syllabus</div>
+  <p style="font-size:28px;margin-top:16px;color:#EAF2F5">By graduation day, static curricula are four model generations behind production realities.</p>
 </div>
-<div class="card c-agen" style="left:960px;top:340px;width:864px;height:480px;border-color:#0BB5A4">
+<div class="card c-agen" style="left:960px;top:310px;width:864px;height:430px;border-color:#0BB5A4">
   <div class="mono tl" style="font-size:28px">🚀 THE AGENCY ADVANTAGE</div>
-  <div style="font-size:44px;font-weight:800;margin-top:24px;color:#0BB5A4">Deployed Work &amp; Real Code</div>
-  <p style="font-size:28px;margin-top:20px;color:#EAF2F5">High school builders who can ship AI agents are out-earning college graduates across tech.</p>
+  <div style="font-size:44px;font-weight:800;margin-top:20px;color:#0BB5A4">Deployed Work &amp; Real Code</div>
+  <p style="font-size:28px;margin-top:16px;color:#EAF2F5">High school builders who can ship AI agents are out-earning college graduates across tech.</p>
+</div>
+<div class="card skool-ban" style="left:96px;top:772px;width:1728px;height:150px;padding:24px 40px;border-color:#0BB5A4;background:rgba(11,181,164,.14);display:flex;align-items:center;justify-content:space-between" data-layout-allow-overlap>
+  <div>
+    <div class="mono tl" style="font-size:28px" data-layout-ignore>🎓 DELIVERY PILOT · HANDS-ON SKOOL COURSES (FREE FOR STUDENTS)</div>
+    <div style="font-size:32px;font-weight:700;color:#EAF2F5;margin-top:6px" data-layout-ignore>Build real agentic workflows &amp; production projects → <span class="tl">skool.com/delivery-pilot-8938</span></div>
+  </div>
+  <div style="background:#0BB5A4;color:#0A1020;font:800 28px Inter,sans-serif;padding:16px 32px;border-radius:999px;white-space:nowrap" data-layout-ignore>JOIN SKOOL ↗</div>
 </div><div class="tracker" data-layout-allow-overlap><span class="pill done">1 ACCELERATE</span><span class="pill on">2 AGENCY</span><span class="pill">3 RETOOL</span><span class="pill">4 FIX</span></div>
 </section>
 <section id="s09" class="scene clip dark" data-start="181.46" data-duration="23.97" data-track-index="0" data-track-kind="graphics">
@@ -429,15 +433,15 @@ svg{overflow:visible}
   </div>
 </div><div class="tracker" data-layout-allow-overlap><span class="pill on">1 ACCELERATE</span><span class="pill on">2 AGENCY</span><span class="pill on">3 RETOOL</span><span class="pill on">4 FIX</span></div>
 </section>
-<section id="s16" class="scene clip dark" data-start="344.95" data-duration="22.75" data-track-index="1" data-track-kind="graphics">
+<section id="s16" class="scene clip dark" data-start="344.95" data-duration="24.47" data-track-index="1" data-track-kind="graphics">
 <div class="kick">START TODAY</div><div class="h" style="font-size:72px">Step up and take the <strong>pilot seat</strong>.</div>
 <div class="card c-cta" style="left:96px;top:340px;width:1728px;height:480px;border-color:#0BB5A4">
-  <div class="mono tl" style="font-size:28px">🛠️ BUILD WITH US · MASTER AGENTIC SYSTEMS</div>
-  <div style="font-size:56px;font-weight:800;margin-top:32px;color:#EAF2F5">The future belongs to those who build.</div>
-  <p style="font-size:32px;margin-top:24px;color:#8FA3B0">Inspect the repository, experiment with autonomous workflows, and subscribe for ongoing blueprints.</p>
-  <div style="margin-top:40px;display:flex;gap:24px">
-    <div class="badge" style="background:#0BB5A4;color:#0A1020;padding:16px 32px;border-radius:12px;font-size:28px;font-weight:800">SUBSCRIBE &amp; BUILD</div>
-    <div class="badge" style="border:2px solid rgba(255,255,255,.2);color:#EAF2F5;padding:16px 32px;border-radius:12px;font-size:28px;font-family:'JetBrains Mono'">github.com/rifaterdemsahin</div>
+  <div class="mono tl" style="font-size:28px">🎓 DELIVERY PILOT ON SKOOL · FREE FOR STUDENTS</div>
+  <div style="font-size:56px;font-weight:800;margin-top:32px;color:#EAF2F5">Build and fix AI systems with us.</div>
+  <p style="font-size:32px;margin-top:24px;color:#8FA3B0">Join our hands-on Skool courses, build autonomous workflows, and master the 2027 shift together.</p>
+  <div style="margin-top:40px;display:flex;gap:24px;align-items:center">
+    <div class="badge" style="background:#0BB5A4;color:#0A1020;padding:16px 32px;border-radius:12px;font-size:28px;font-weight:800">JOIN ON SKOOL ↗</div>
+    <div class="badge" style="border:2px solid #0BB5A4;background:rgba(11,181,164,.12);color:#0BB5A4;padding:16px 32px;border-radius:12px;font-size:28px;font-family:'JetBrains Mono';font-weight:600">https://www.skool.com/delivery-pilot-8938</div>
   </div>
 </div><div class="tracker" data-layout-allow-overlap><span class="pill on">1 ACCELERATE</span><span class="pill on">2 AGENCY</span><span class="pill on">3 RETOOL</span><span class="pill on">4 FIX</span></div>
 </section>
@@ -456,7 +460,7 @@ svg{overflow:visible}
 <audio id="vo13" class="clip" src="assets/vo-13.wav" data-start="275.21" data-duration="21.89" data-track-index="20" data-volume="0.63"></audio>
 <audio id="vo14" class="clip" src="assets/vo-14.wav" data-start="298.5" data-duration="21.31" data-track-index="21" data-volume="0.63"></audio>
 <audio id="vo15" class="clip" src="assets/vo-15.wav" data-start="321.21" data-duration="22.74" data-track-index="20" data-volume="0.63"></audio>
-<audio id="vo16" class="clip" src="assets/vo-16.wav" data-start="345.35" data-duration="18.35" data-track-index="21" data-volume="0.63"></audio>
+<audio id="vo16" class="clip" src="assets/vo-16.wav" data-start="345.35" data-duration="20.07" data-track-index="21" data-volume="0.63"></audio>
 </div>
 <script>
 gsap.registerPlugin(MotionPathPlugin);
@@ -465,8 +469,8 @@ const master=gsap.timeline({paused:true});
 let tl=master;
 const q=s=>{const m=s.split("@");const a=Array.from(document.querySelectorAll(m[0]));return m.length>1?[a[+m[1]]]:a};
 const T={"s01": 0.0, "s02": 20.39, "s03": 41.82, "s04": 63.96, "s05": 88.19, "s06": 111.5, "s07": 135.58, "s08": 158.19, "s09": 181.46, "s10": 204.73, "s11": 228.51, "s12": 251.31, "s13": 274.81, "s14": 298.1, "s15": 320.81, "s16": 344.95};
-const N={"s01": 18.99, "s02": 20.03, "s03": 20.74, "s04": 22.83, "s05": 21.91, "s06": 22.68, "s07": 21.21, "s08": 21.87, "s09": 21.87, "s10": 22.38, "s11": 21.4, "s12": 22.1, "s13": 21.89, "s14": 21.31, "s15": 22.74, "s16": 18.35};
-const D={"s01": 21.09, "s02": 22.13, "s03": 22.84, "s04": 24.93, "s05": 24.01, "s06": 24.78, "s07": 23.31, "s08": 23.97, "s09": 23.97, "s10": 24.48, "s11": 23.5, "s12": 24.2, "s13": 23.99, "s14": 23.41, "s15": 24.84, "s16": 22.75};
+const N={"s01": 18.99, "s02": 20.03, "s03": 20.74, "s04": 22.83, "s05": 21.91, "s06": 22.68, "s07": 21.21, "s08": 21.87, "s09": 21.87, "s10": 22.38, "s11": 21.4, "s12": 22.1, "s13": 21.89, "s14": 21.31, "s15": 22.74, "s16": 20.07};
+const D={"s01": 21.09, "s02": 22.13, "s03": 22.84, "s04": 24.93, "s05": 24.01, "s06": 24.78, "s07": 23.31, "s08": 23.97, "s09": 23.97, "s10": 24.48, "s11": 23.5, "s12": 24.2, "s13": 23.99, "s14": 23.41, "s15": 24.84, "s16": 24.47};
 const ids=Object.keys(T);
 const SC={};
 ids.forEach(id=>{SC[id]=gsap.timeline()});
@@ -537,7 +541,8 @@ rise("#s07 .r2",9.94);
 fade("#s07 .sub-alert",17.37);
 tl=SC.s08;
 rise("#s08 .c-cred",3.68);
-rise("#s08 .c-agen",11.34);
+rise("#s08 .c-agen",10.24);
+rise("#s08 .skool-ban",16.15);
 tl=SC.s09;
 rise("#s09 .p1",2.59);
 rise("#s09 .p2",11.34);
@@ -565,7 +570,7 @@ pop("#s15 .r2",8.36);
 pop("#s15 .r3",12.91);
 pop("#s15 .r4",17.45);
 tl=SC.s16;
-rise("#s16 .c-cta",2.24);
+rise("#s16 .c-cta",2.41);
 ids.forEach(id=>{master.add(SC[id],T[id])});
 window.__timelines["main"]=master;
 </script>

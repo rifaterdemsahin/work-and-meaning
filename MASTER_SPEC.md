@@ -257,11 +257,12 @@ Before every commit, scan for leaked keys: `grep -rIl "<key prefix>" . --exclude
 | Role | Face | Size |
 |---|---|---|
 | Headline `.h` | Outfit 800, −2% tracking, 1.04 line-height | 84 px, top 120 px, max-width 1700 px |
-| Kicker `.kick` | JetBrains Mono 600, +14% tracking, caps, orange (teal on dark) | 26 px, top 64 px |
+| Kicker `.kick` | JetBrains Mono 600, +14% tracking, caps, orange (teal on dark) | **28 px** (clears 28 px reading floor), top 64 px |
 | Big numbers `.num` / `.big` | Archivo Black, −3% tracking | 90–300 px |
 | Body `.sub`, card `p` | Inter 500 | 32–36 px |
 | Labels `.mono` | JetBrains Mono 600 caps | **≥ 28 px** |
 | Source line `.src` | JetBrains Mono 500, grey, bottom 40 px | 28 px |
+| Accent classes | `.org` / `.or` (orange, `#C2410C` on white cards), `.tl` (teal), `.gr` (grey) | support both `.org` and `.or` so agents never lose accent colour |
 
 Headline emphasis: `<em>` = orange word, `<strong>` = teal word. One emphasised phrase per headline.
 
@@ -377,7 +378,7 @@ Client: `scripts/fal_client.py` (stdlib queue client: submit → poll → downlo
 | Engine | **Kokoro** (local, free): `make_vo.py` default | **ElevenLabs George via fal**: `make_vo.py --engine elevenlabs --paid`, or the creator's voice clone |
 | Voice | `bm_george` (British male), speed 1.0 | `George` (British storyteller) or the creator's own voice |
 | Word timings | estimated (word position ÷ words × line length) | exact (ElevenLabs character timestamps) |
-| Level | track `data-volume="0.9"`, mean ≈ −22 dB, peak ≈ −5 dB | same |
+| Level | Phase 1: `VO_VOL = 0.63` (`data-volume="0.63"`), mean ≈ −22 dB, peak ≈ −5 dB (with no music bed, `0.9` lands too hot at −19 dB) | Phase 2: `data-volume="0.9"` with side-chain ducked music bed, mean ≈ −22 dB |
 | Music | none (judge the story, not the polish) | 4 act cues, crossfaded 3 s, side-chain ducked (ratio 6, release 600 ms), bed at about −30 LUFS under a −18 LUFS voice |
 | SFX | auto-placed by cue kind: wipe → whoosh .18 · pop → thud .32 · count → tick .22 · bars → swell .2 · plane ride → jet .28 · strike → marker .3 · rule banner → chime .3 | |
 
@@ -450,7 +451,11 @@ S.append(dict(
    - `text_box_overflow` / `canvas_overflow` → shrink that number or widen its card.
 2. `npx hyperframes snapshot --at <each scene at 90% of its length>` → read the contact sheet: no collisions, no off-frame paths, every number readable, labels not crossing lines.
 3. After the render: `ffprobe` (h264 + aac, expected duration), one extracted frame, `ffmpeg -af volumedetect` (mean ≈ −22 dB).
-4. Live: `curl` the player, `/review.html`, the MP4 (`video/mp4`) and one WAV (`audio/wav`) for 200.
+4. Live: `curl` the player, `/review.html`, `/cost.html`, `/claims.html`, `/pipeline.html`, the MP4 (`video/mp4`) and one WAV (`audio/wav`) for 200.
+5. **Telemetry & Suite Gate (`perf/` contract):**
+   - `perf/stages.json` **must exist** with `origin.repo` (`owner/repo`), `origin.repo_created` (from `gh api repos/<owner>/<repo> --jq .created_at`), and the active round's `start`, `end`, `what`, and `machine` job seconds. Verify `cost.json` has `agent_minutes > 0` and `pipeline.html` marks *Repo + brief* and *Draft rounds* as `DONE`.
+   - `perf/cost_config.json` **must leave `"cap": null` in Phase 1** (setting a numeric cap before Stage 2 falsely marks the Spend Gate as `DONE` on `/pipeline.html`).
+   - Run a regex audit for dead or unstyled classes (`org` vs `or`, scene-specific transparent overrides in `composition.css`) and confirm `w:word` cues are used in `scenes.py` rather than raw float fractions wherever possible.
 
 ---
 
@@ -544,11 +549,13 @@ neon, glow, lens flares, particles · purple/blue gradients, glass cards · ever
 
 **Phase 1 · free**
 - [ ] New repo; copy `MASTER_SPEC.md`, `scripts/`, `player.template.html`, `review.html` + `versions.json` (from transformers, §10 step 0), `performance.html`, `thumbnails.html`, `nginx.conf`, `Dockerfile`, `.dockerignore`, `.gitignore`, `package.json`, `hyperframes.json`, `CLAUDE.md`; set the `fly.toml` app name
+- [ ] **Clean carried-over state immediately:** remove any scene-specific CSS at the bottom of `scripts/composition.css` (e.g. `#s02.scene,#s15.scene{background-color:transparent}`); reset `perf/cost_config.json` with `"cap": null` and `previous` set to the last video's breakdown; initialize `perf/stages.json` with `origin.repo` and `origin.repo_created` (`gh api repos/<owner>/<repo> --jq .created_at`)
 - [ ] Download and transcribe the source (§1.1 steps 1–2)
-- [ ] Write `SPEC.md` (source, thesis, scene table, ASR fixes, sources to verify)
-- [ ] Write `scripts/vo.json` (§4) → `make_vo.py` (Kokoro)
-- [ ] Write the scenes and `WORD_CUES` in `scripts/scenes.py` (§3.5 components, §6 cues), with `.broll` placeholders for future footage → build
-- [ ] QA gate (§8) → render `draft-v1.mp4` → commit, push, `fly apps create`, `fly deploy`
+- [ ] Write `SPEC.md` (source, thesis, scene table, ASR fixes, sources to verify) and `perf/claims.json` (every claim mapped to scenes and primary source URLs)
+- [ ] Write `scripts/vo.json` (§4: numbers as words, `Şahin` with cedilla for Turkish pronunciation, core message in scene 2 + recap + CTA) → `make_vo.py` (Kokoro)
+- [ ] Write the scenes in `scripts/scenes.py` (§3.5 components: vary visual grammar across bars, count-ups, SVG paths, strike & replace, cards, and `.broll` placeholders; use `"w:word"` cues from the start so Phase 2 ElevenLabs word timings snap in automatically) → build
+- [ ] Log Stage 1 round start/end and machine job durations in `perf/stages.json` → re-run `build_composition.py` so `cost.html`, `claims.html`, and `pipeline.html` reflect exact telemetry
+- [ ] QA gate (§8, including telemetry gate §8.5) → render `draft-v1.mp4` → commit, push, `fly apps create`, `fly deploy`
 - [ ] Review loop (§10) until the script, structure and layout are approved
 
 **💳 Gate (§1.2):** explicit go-ahead, a budget, a `FAL_KEY`
@@ -602,3 +609,11 @@ Lessons from later videos built on this kit. Each entry says whether this repo's
 - **Pipeline page** (`/pipeline.html`): 17/21 steps done; remaining = tick AI content, upload the A/B variants (3 free thumbnails + 3 titles), go public (scheduled), apply the winner.
 - **A/B check** (`check_ab.py`): the creator uploaded 3 thumbnails + 3 titles; Studio says Ineligible until public (normal); AI use = Yes; **title 3 holds thumbnail C's description instead of the planned title** → flagged "needs fix" on the pipeline. Fixing it deletes and recreates the experiment, so it waits for the creator.
 - **A/B fixed** on the creator's go-ahead: recreated as Title and thumbnail (A+1, B+2, C+3) with the planned title 3; Set test → Save → reload verified; `check_ab.py`: no issues; still scheduled.
+
+**work-and-meaning, "Why 2027 Will Break Traditional Careers | Tony Robbins" (2026-11-29, draft-v1 execution audit)** · [repo](https://github.com/rifaterdemsahin/work-and-meaning):
+- **Fast end-to-end Phase 1 (~25 min repo → draft-v1):** YouTube `wc6-X5Z4hpk` (11:31) downloaded and Whisper-transcribed, 8 claims verified against primary sources (BLS, WEF, UK Parliament 1812 records, Stanford AI Index, Goldman Sachs, Kurzweil/Hinton), 16-scene Kokoro `bm_george` voiceover generated, 0 errors on `hyperframes check` (54/54 WCAG AA contrast), and `renders/draft-v1.mp4` rendered at 6:07 (367.7 s, −21.9 dB mean volume with `VO_VOL = 0.63`).
+- **`perf/stages.json` must be initialized in Phase 1:** `make_cost.py` and `make_pipeline.py` read `perf/stages.json` for `origin.repo`, `origin.repo_created`, and stage round timings. Leaving `perf/stages.json` missing caused `/cost.html` to report `0 min` agent time and `/pipeline.html` to mark "1. Repo + brief" as `REMAINING`. Added §8.5 telemetry gate and §12 initialization step.
+- **Do not set `"cap": 4.0` in `perf/cost_config.json` before Stage 2:** `make_pipeline.py` checks `if CFG.get("cap")` to decide whether Stage 2 (Spend Gate) is `DONE`. Setting `"cap": 4.0` during Phase 1 falsely marked the Spend Gate as `DONE` before the creator approved a budget. Always keep `"cap": null` in Phase 1.
+- **Support both `.org` and `.or` for orange accents in `composition.css`:** `scenes.py` used `.mono.or` while `composition.css` only defined `.org` and `.card .mono.org`, causing orange card kickers to fall back to default ink/text colour without throwing a `hyperframes check` error. Both `.org` and `.or` are now aliased in `composition.css` (§3.2).
+- **Strip leftover `#sNN.scene{background-color:transparent}` rules when copying the kit:** `composition.css` still carried `#s02.scene,#s15.scene{background-color:transparent}` at the bottom from `transformers` v3 hero background video. Removed and added as an explicit step in §12.
+- **Visual component diversity & `"w:word"` cues:** 14 of 16 scenes in `draft-v1` relied on 2-card or 3-card layouts and float-fraction cues (`0.15`, `0.45`). Future drafts should mix the full §3.5 visual vocabulary (`.bars`, `.hbars`, `.receipt`, `.bill`, SVG line charts with `.emo` riders, `.broll` slots) and use `"w:word"` cues in Phase 1 so Phase 2 ElevenLabs character timestamps snap in with zero scene edits.
