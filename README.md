@@ -21,9 +21,9 @@ Using the **Master Spec**:
 **[https://github.com/rifaterdemsahin/transformers/blob/main/MASTER_SPEC.md](https://github.com/rifaterdemsahin/transformers/blob/main/MASTER_SPEC.md)**.
 
 ### Goal & Execution Law
-Execute the master spec to reach the **initial draft (draft-v1)** in the "Chart-Paper Explainer" video style (16:9, 1080p, voice-led data explainer with light chart paper for data and dark cockpit for pivotal turns).
+Execute the master spec to reach the **initial draft (draft-v1)** in the "Chart-Paper Explainer" video style (16:9, 1920×1080, 30 fps, voice-led data explainer with light chart paper for analytical data and dark cockpit for turning points, rules, and close).
 
-Core message embedded in all stages:
+Core message embedded across all stages:
 > **AI is moving fast and raising what's expected of everyone's skills: we need to build with AI and learn to fix it.**
 
 ---
@@ -32,13 +32,22 @@ Core message embedded in all stages:
 
 | Stage | Status | Description | Deliverables |
 |---|---|---|---|
-| **Stage 0: Research & Source Intake** | ✅ In Progress | Ingest source video `wc6-X5Z4hpk`, extract audio, transcribe with Whisper. | `transcripts/wc6-X5Z4hpk.*` |
-| **Stage 1: Reverse-Engineering & SPEC** | ⏳ Pending | Extract single thesis, data claims, numbers, source verification. | `SPEC.md`, `claims.json` |
-| **Stage 2: Scripting & Read-through** | ⏳ Pending | Write scene-by-scene script (35–60 words/scene, hook in 12s, rules, CTA). | `scripts/vo.json`, `FINAL_SCRIPT.md` |
-| **Stage 3: Free Voiceover (Kokoro)** | ⏳ Pending | Synthesize voiceover lines with Kokoro TTS, measure scene durations. | `assets/vo-*.wav`, `vo.durations.json` |
-| **Stage 4: Composition & Design System** | ⏳ Pending | Construct scenes in `scenes.py`, compile HyperFrames HTML & web player. | `index.html`, `player.html`, `scenes.json` |
-| **Stage 5: QA & Initial Draft Render** | ⏳ Pending | HyperFrames validation, scene frame snapshots, render draft-v1 MP4. | `renders/draft-v1.mp4` |
-| **Stage 6: Review Suite & Spend Gate** | ⏳ Pending | Local review tools (review UI, pipeline, cost log), verify in Google Chrome. | `review.html`, `pipeline.html`, `cost.html` |
+| **Stage 0: Research & Source Intake** | ✅ Complete | Ingested source video `wc6-X5Z4hpk`, extracted audio, and transcribed with Whisper. | `transcripts/wc6-X5Z4hpk.{txt,srt,vtt,json,tsv}` |
+| **Stage 1: Reverse-Engineering & SPEC** | ✅ Complete | Extracted single thesis, claims, numbers, and primary sources into video spec. | [SPEC.md](SPEC.md), `perf/claims.json` |
+| **Stage 2: Scripting & Read-through** | ✅ Complete | Authored 16-scene voiceover script (35–60 words/scene, hook in 12s, 4 rules, recap, CTA). | `scripts/vo.json`, [FINAL_SCRIPT.md](FINAL_SCRIPT.md) |
+| **Stage 3: Free Voiceover (Kokoro)** | ✅ Complete | Synthesized voiceover lines with Kokoro TTS (`bm_george`), measured exact scene durations. | `assets/vo-*.wav`, `assets/vo.durations.json` |
+| **Stage 4: Composition & Design System** | ✅ Complete | Built scenes in `scripts/scenes.py` using chart-paper & cockpit design system. | `index.html`, [player.html](player.html), `scenes.json` |
+| **Stage 5: QA & Initial Draft Render** | ✅ Complete | Passed `hyperframes check` (0 errors, 54/54 WCAG AA contrast). Rendered 1080p draft MP4. | [renders/draft-v1.mp4](renders/draft-v1.mp4) (6:07, 39.7 MB) |
+| **Stage 6: Review Suite & Spend Gate** | ✅ Complete | Generated review dashboard, cost tracker ($0 spent), pipeline tracker, and verified in Chrome. | [review.html](review.html), [pipeline.html](pipeline.html), [cost.html](cost.html) |
+
+---
+
+## 🧭 Four Rules of the 2027 Shift
+
+1. **Rule 1: Master the Acceleration** — Understand the dual engines: the $1T commercial carrot and the geopolitical AI race.
+2. **Rule 2: Build Agency, Not Credentials** — 4-year degree syllabi lag production models; shipped code and deployed agents win.
+3. **Rule 3: Retool Before the Shock** — 8.7 million jobs were lost in 2008 before workers could adapt; proactively automate today.
+4. **Rule 4: Learn to Build and Fix What Breaks** — Surface prompting is a commodity; system architecture, debugging, and production recovery are the moat.
 
 ---
 
@@ -48,10 +57,13 @@ Run local server on port > 30000:
 ```bash
 python3 -m http.server 31000
 ```
+
 Open in Google Chrome:
 ```bash
-open -a "Google Chrome" http://localhost:31000
+open -a "Google Chrome" http://localhost:31000/review.html
+open -a "Google Chrome" http://localhost:31000/player.html
 ```
+
 Rebuild pipeline:
 ```bash
 python3 scripts/make_vo.py && python3 scripts/build_composition.py && python3 scripts/make_final_script.py
