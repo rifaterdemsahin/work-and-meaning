@@ -4,6 +4,7 @@ Paste into scripts/scenes.py as the LAST scene; rename the id to the last sNN; c
 S.append(dict(id="s15", dark=True, rule=0, kick="", media={"kind": "bg"}, html="""
 <div class="bgshade light"></div>
 <div class="cta c-cta">
+  <div class="skl" style="display:inline-block;background:#FFFFFF;border-radius:22px;padding:16px 34px;margin-bottom:22px"><img src="assets/media/src/logo-skool.png" style="height:72px;display:block"></div>
   <div class="cta-kicker mono">🎓 DELIVERY PILOT ON SKOOL</div>
   <div class="cta-title">Build &amp; fix AI</div>
   <div class="cta-sub">Free for students · link in the description</div>
